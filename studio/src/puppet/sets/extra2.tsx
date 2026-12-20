@@ -1,0 +1,117 @@
+/** Vietnamese homes & streets (second batch), countryside, fairy tale, undersea, sky. */
+import React from "react";
+import { BAMBOO, BAMBOO_D, BLUE, Bar, Blobs, Bricks, C, CLOTH, CREAM, DARK, E, Flame, GOLD, GREEN, INK, L, LEAF, LEAF_D, LEAF_L, Legs, METAL, METAL_D, NAVY, ORANGE, P,
+  PAPER, PINK, Planks, type PropDef, PURPLE, R, RED, RED_D, Roof, STONE, STONE_D, STONE_L, STRAW, Steam, TERRA, Tyre, WATER, WHITE, WOOD, WOOD_D, WOOD_L, Weave,
+  Wheel, YELLOW, range, rep } from "./kit";
+
+const BARK = "#7A5232";
+
+export const EXTRA2: Record<string, PropDef> = {
+  // Vietnamese home
+  "wood-stove": { d: "old Vietnamese firewood kitchen hearth with a soot-black pot (bếp củi)", r: "beside", g: { w: 460, h: 360 },
+    b: (t) => <g>{R(-220, -120, 440, 120, "#9A8A7A", 6)}{rep([-120, 120], (x) => <g>{P(`M ${x - 60} -120 L ${x + 60} -120 L ${x + 50} -200 L ${x - 50} -200 Z`, "#2A2220", 5)}<Flame t={t + x} x={x} y={-120} k={0.35} /></g>)}{P("M -190 -200 Q -180 -300 -120 -300 Q -60 -300 -50 -200 Z", "#1E1A1A")}{Steam(t, -120, -310, 0.8)}{Bar("M 160 -20 L 260 -60 M 170 -40 L 260 -100", WOOD_D, 10)}</g> },
+  "dish-cupboard": { d: "wooden dish cupboard with screened doors (chạn bát)", r: "bg_furniture", g: { w: 380, h: 560 },
+    b: () => <g>{R(-180, -520, 360, 480, WOOD, 6)}{rep([-150, 10], (x) => <g>{R(x, -490, 140, 200, "#C9B894", 4, 5)}{rep(range(6), (i) => L(`M ${x + 10 + i * 22} -480 L ${x + 10 + i * 22} -300`, 2, WOOD_D))}</g>)}{R(-160, -260, 320, 180, WOOD_D, 4, 5)}{rep([-80, 0, 80], (x) => E(x, -320, 26, 8, WHITE, 3))}{Legs([-160, 160], -40, WOOD_D, 12)}</g> },
+  "wooden-trunk": { d: "old lacquered wooden trunk / chest (rương)", r: "seat", g: { w: 420, h: 240, seat: 220 },
+    b: () => <g>{R(-200, -220, 400, 200, "#7A221C", 8)}{R(-200, -220, 400, 40, "#5A1814", 8, 6)}{rep([-160, 160], (x) => R(x - 14, -220, 28, 200, GOLD, 2, 4))}{R(-30, -170, 60, 50, GOLD, 6, 4)}{Legs([-170, 170], -20, "#3A1210", 10)}</g> },
+  "bamboo-blind": { d: "rolled bamboo blind hanging over a doorway (mành tre)", r: "noblock", g: { w: 420, h: 720 },
+    b: () => <g>{R(-200, -720, 400, 30, WOOD_D, 4, 5)}{R(-190, -690, 380, 420, BAMBOO, 2, 5)}{rep(range(20), (i) => L(`M -190 ${-680 + i * 21} L 190 ${-680 + i * 21}`, 2, BAMBOO_D))}{R(-200, -290, 400, 40, BAMBOO_D, 20, 5)}</g> },
+  "iron-gate": { d: "folding iron security gate of a shop house (cửa sắt kéo)", r: "bg_furniture", g: { w: 760, h: 760 },
+    b: () => <g>{R(-380, -760, 760, 760, "#5A6470", 4)}{rep(range(14), (i) => L(`M ${-350 + i * 54} -740 L ${-350 + i * 54} -10`, 6, "#3A424C"))}{rep(range(13), (i) => L(`M ${-350 + i * 54} -560 L ${-296 + i * 54} -380 M ${-296 + i * 54} -560 L ${-350 + i * 54} -380`, 3, "#3A424C"))}</g> },
+  "wealth-god-altar": { d: "small floor shrine for the God of Wealth in a shop (bàn thờ thần tài)", r: "beside", g: { w: 300, h: 360 },
+    b: (t) => <g>{R(-130, -260, 260, 260, RED, 6)}{R(-100, -230, 200, 150, "#7A1818", 4, 5)}{C(0, -160, 30, GOLD, 4)}{R(-150, -280, 300, 30, GOLD, 4, 5)}{rep([-80, 80], (x) => <g>{R(x - 10, -330, 20, 50, CREAM, 3, 3)}<Flame t={t + x} x={x} y={-332} k={0.1} /></g>)}</g> },
+  "window-curtains": { d: "window with curtains on the wall", r: "noblock", g: { w: 460, h: 760 },
+    b: (_t, _v, night) => <g>{R(-180, -680, 360, 320, night ? "#182244" : "#BFE3F0", 4)}{night && <>
+      {C(-90, -610, 4, "#FFF6D0", 0)}{C(20, -580, 3.5, "#FFF6D0", 0)}{C(-40, -470, 3.5, "#FFF6D0", 0)}{C(90, -620, 22, "#FFF3C8", 0)}<circle cx={99} cy={-626} r={19} fill="#182244" />
+    </>}{L("M 0 -680 L 0 -360 M -180 -520 L 180 -520", 8, WOOD)}{Bar("M -230 -700 L 230 -700", WOOD_D, 8)}{P("M -230 -700 L -110 -700 Q -150 -500 -100 -320 L -220 -320 Z", "#C8507A")}{P("M 230 -700 L 110 -700 Q 150 -500 100 -320 L 220 -320 Z", "#C8507A")}</g> },
+  "ceiling-fan": { d: "ceiling fan turning", r: "noblock", g: { w: 560, h: 1000 },
+    b: (t) => <g>{L("M 0 -1000 L 0 -880", 6)}{E(0, -870, 50, 24, WHITE)}<g transform={`translate(0 -870) scale(1 0.25) rotate(${(t * 500) % 360})`}>{rep([0, 120, 240], (a) => <ellipse cx={150} cy={0} rx={140} ry={34} fill={WOOD} stroke={INK} strokeWidth={14} transform={`rotate(${a})`} />)}</g></g> },
+  "wall-map": { d: "big map hanging on the wall (classroom / war room)", r: "noblock", g: { w: 560, h: 760 },
+    b: () => <g>{R(-240, -720, 480, 330, "#E8DCC2", 4)}{P("M -180 -660 Q -100 -700 -40 -640 Q 0 -580 -60 -520 Q -140 -480 -190 -560 Z M 40 -600 Q 120 -660 190 -600 Q 200 -500 120 -450 Q 60 -500 40 -600 Z", "#B8D49A", 4)}{L("M -230 -720 L 230 -720", 10, WOOD_D)}{L("M -200 -430 L 0 -440", 4, RED)}</g> },
+  "stretcher": { d: "hospital stretcher on wheels (lie on it)", r: "seat pillow_left", g: { w: 700, h: 260, seat: 180 },
+    b: () => <g>{R(-320, -200, 640, 40, "#D8E8E8", 10)}{Bar("M -260 -160 L -220 -40 M 260 -160 L 220 -40 M -240 -40 L 240 -40", METAL, 8)}{rep([-240, 240], (x) => C(x, -16, 16, DARK, 4))}</g> },
+  "xray-box": { d: "lit X-ray viewer on the wall with a scan", r: "noblock", g: { w: 400, h: 700 },
+    b: () => <g>{R(-180, -680, 360, 260, "#DDEEF6", 6)}{P("M -60 -650 Q 0 -690 60 -650 L 80 -480 Q 0 -440 -80 -480 Z", "#4A5A66", 4)}{rep([-610, -580, -550, -520], (y) => L(`M -60 ${y} Q 0 ${y + 16} 60 ${y}`, 4, WHITE))}</g> },
+  "reception-sofa": { d: "waiting-room sofa", r: "seat seat_front chair pillow_left", g: { w: 640, h: 300, seat: 120 },
+    b: () => <g>{R(-310, -300, 620, 180, "#4A6A8A", 30)}{R(-300, -150, 600, 60, "#5A7A9A", 20)}{R(-330, -220, 70, 160, "#4A6A8A", 26)}{R(260, -220, 70, 160, "#4A6A8A", 26)}{Legs([-280, 280], -60, METAL, 8)}</g> },
+  // street
+  "parked-motorbikes": { d: "row of parked motorbikes on the sidewalk", r: "", g: { w: 900, h: 400 },
+    b: () => <g>{rep([-300, 0, 300], (x, i) => <g>{rep([-110, 110], (d) => Tyre(x + d, -70, 70))}{P(`M ${x - 140} -150 L ${x - 20} -190 L ${x + 80} -170 L ${x + 120} -80 L ${x - 20} -80 Z`, [RED, BLUE, DARK][i]!, 6)}{R(x - 160, -210, 190, 36, DARK, 14)}{Bar(`M ${x + 80} -170 L ${x + 110} -270 L ${x + 150} -270`, DARK, 8)}</g>)}</g> },
+  "corn-brazier": { d: "street brazier grilling corn on charcoal (ngô nướng)", r: "beside", g: { w: 300, h: 300 },
+    b: (t) => <g>{P("M -120 -160 L 120 -160 L 90 0 L -90 0 Z", METAL_D)}{rep([-60, 0, 60], (x) => <g>{E(x, -176, 18, 50, YELLOW, 4)}<Flame t={t + x} x={x} y={-150} k={0.15} /></g>)}{Steam(t, 0, -230, 0.7)}</g> },
+  "banh-xeo-griddle": { d: "street pancake griddles on a low stove (bánh xèo, bánh căn)", r: "beside", g: { w: 420, h: 260 },
+    b: (t) => <g>{R(-200, -140, 400, 140, "#6A6A6A", 8)}{rep([-100, 100], (x) => <g>{E(x, -150, 80, 18, "#2A2A2A")}{E(x, -156, 56, 10, "#F2C94C", 3)}</g>)}{Steam(t, 0, -170, 0.7)}</g> },
+  "stacked-chairs": { d: "stack of red plastic stools / chairs", r: "", g: { w: 220, h: 400 },
+    b: () => <g>{rep(range(6), (i) => <g transform={`translate(0 ${-i * 50})`}>{P("M -80 -85 L 80 -85 L 70 0 L -70 0 Z", "#D8352F", 5)}</g>)}</g> },
+  "traffic-cone": { d: "orange traffic cone", r: "", g: { w: 160, h: 220 },
+    b: () => <g>{R(-70, -20, 140, 20, ORANGE, 4, 5)}{P("M -50 -20 L -14 -210 L 14 -210 L 50 -20 Z", ORANGE)}{P("M -36 -90 L 36 -90 L 30 -120 L -30 -120 Z", WHITE, 3)}</g> },
+  "road-barrier": { d: "striped road barrier", r: "", g: { w: 620, h: 260 },
+    b: () => <g>{rep([-260, 260], (x) => Bar(`M ${x} 0 L ${x} -220`, METAL_D, 10))}{R(-300, -230, 600, 70, WHITE, 6)}{rep(range(6), (i) => P(`M ${-280 + i * 100} -230 L ${-230 + i * 100} -230 L ${-270 + i * 100} -160 L ${-320 + i * 100} -160 Z`, RED, 0))}{R(-300, -230, 600, 70, "none", 6)}</g> },
+  billboard: { d: "big billboard on poles", r: "bg_furniture", g: { w: 900, h: 1000 },
+    b: () => <g>{rep([-250, 250], (x) => Bar(`M ${x} 0 L ${x} -560`, METAL_D, 18))}{R(-430, -980, 860, 440, WHITE, 6)}{R(-400, -950, 380, 380, "#E8A93A", 4, 5)}{L("M 40 -880 L 380 -880 M 40 -800 L 300 -800", 16, RED)}{L("M 40 -700 L 340 -700", 10, DARK)}</g> },
+  "manhole": { d: "manhole cover on the street", r: "noblock", g: { w: 260, h: 40 },
+    b: () => <g>{E(0, -12, 120, 24, "#5A6066")}{E(0, -12, 90, 16, "none", 4)}{L("M -80 -12 L 80 -12", 3)}</g> },
+  puddle: { d: "rain puddle on the ground", r: "noblock", g: { w: 420, h: 40 },
+    b: () => <g>{E(0, -10, 200, 26, "#9ED0EC", 5)}{L("M -80 -14 L -20 -14", 4, WHITE)}</g> },
+  // countryside
+  "field-hut": { d: "thatched watch hut on stilts in the field (chòi canh)", r: "bg_furniture", g: { w: 520, h: 760, cover: true },
+    b: () => <g>{rep([-200, 200], (x) => Bar(`M ${x} 0 L ${x} -400`, BAMBOO, 14))}{R(-220, -420, 440, 40, BAMBOO_D, 4)}{R(-200, -600, 400, 180, BAMBOO, 4)}{Weave(-190, -590, 380, 160, 34)}{P("M -260 -580 L 0 -760 L 260 -580 Z", STRAW)}{Bar("M 120 0 L 80 -400 M 180 0 L 140 -400", BAMBOO, 6)}{rep(range(5), (i) => Bar(`M ${115 - i * 8} ${-70 - i * 70} L ${175 - i * 8} ${-70 - i * 70}`, BAMBOO, 5))}</g> },
+  "drying-yard": { d: "rice drying yard with golden rice spread out and a rake (sân phơi lúa)", r: "noblock", g: { w: 900, h: 120 },
+    b: () => <g>{P("M -440 -20 L 440 -20 L 460 0 L -460 0 Z", "#C9BCA4", 5)}{P("M -380 -26 Q 0 -70 380 -26 Z", "#E8C24A", 5)}{rep(range(10), (i) => L(`M ${-320 + i * 70} -36 q 20 -10 40 0`, 3, "#B8912E"))}{Bar("M 300 -30 L 440 -260", WOOD_L, 8)}{Bar("M 270 -10 L 330 -50", WOOD_D, 8)}</g> },
+  "kapok-tree": { d: "silk-cotton tree with bright red flowers (cây gạo)", r: "bg_furniture", g: { w: 760, h: 1200, top: 760, cover: true },
+    b: () => <g>{P("M -80 0 Q -60 -400 -90 -760 L 90 -760 Q 60 -400 80 0 Z", BARK)}{Bar("M -40 -700 Q -240 -800 -320 -900 M 40 -720 Q 220 -820 300 -960 M 0 -760 L 0 -1100", BARK, 22)}{rep(range(22), (i) => C(-320 + ((i * 131) % 640), -760 - ((i * 97) % 400), 26, i % 3 ? RED : "#E8502F", 4))}</g> },
+  "areca-palm": { d: "tall slender areca palm (cây cau)", r: "bg_furniture", g: { w: 420, h: 1300, top: 1100 },
+    b: (t) => <g>{Bar("M 0 0 L 10 -1100", "#B8B090", 26)}{rep(range(12), (i) => L(`M -10 ${-90 - i * 85} L 28 ${-90 - i * 85}`, 3))}<g transform={`rotate(${1.5 * Math.sin(t)} 10 -1100)`}>{rep([160, 130, 100, 75, 50, 20], (a, i) => { const r = (a * Math.PI) / 180;
+      return <path d={`M 10 -1100 Q ${10 + 180 * Math.cos(r)} ${-1100 - 160 * Math.sin(r)} ${10 + 260 * Math.cos(r)} ${-1100 - 60 * Math.sin(r) + 80}`} fill="none" stroke={INK} strokeWidth={26} strokeLinecap="round" key={i} />; })}
+      {rep([160, 130, 100, 75, 50, 20], (a) => { const r = (a * Math.PI) / 180; return <path d={`M 10 -1100 Q ${10 + 180 * Math.cos(r)} ${-1100 - 160 * Math.sin(r)} ${10 + 260 * Math.cos(r)} ${-1100 - 60 * Math.sin(r) + 80}`} fill="none" stroke={LEAF} strokeWidth={14} strokeLinecap="round" />; })}</g>{rep([-20, 20, 0], (x, i) => C(x, -1030 + i * 20, 18, "#E8A93A", 4))}</g> },
+  "tamarind-tree": { d: "wide feathery tamarind tree (cây me)", r: "bg_furniture", g: { w: 900, h: 1000, top: 620, cover: true },
+    b: () => <g>{P("M -70 0 Q -40 -300 -60 -560 L 60 -560 Q 40 -300 70 0 Z", BARK)}{Blobs([[-320, -720, 150], [-120, -800, 180], [120, -800, 180], [320, -720, 150], [0, -680, 160]], "#7FA858", "#6A9448")}{rep(range(10), (i) => P(`M ${-300 + i * 64} -600 q 6 40 0 70`, "none", 5))}</g> },
+  "water-lilies": { d: "water lilies on a pond", r: "noblock", g: { w: 700, h: 120 },
+    b: () => <g>{E(0, -30, 340, 46, WATER)}{rep([-220, -70, 90, 230], (x, i) => <g>{E(x, -34, 50, 14, "#5E9E5A", 4)}{i % 2 ? C(x + 10, -48, 14, WHITE, 3) : null}</g>)}</g> },
+  "dike-road": { d: "raised earth dike road between rice fields (bờ đê)", r: "noblock", g: { w: 1400, h: 200 },
+    b: () => <g>{P("M -700 0 L -600 -120 L 600 -120 L 700 0 Z", "#B8A274")}{rep(range(12), (i) => L(`M ${-560 + i * 100} -110 l 6 -16 l 6 16`, 3, "#5E8A44"))}</g> },
+  // mountains
+  "prayer-flags": { d: "strings of colourful prayer flags", r: "noblock", g: { w: 800, h: 700 },
+    b: (t) => <g>{rep([-380, 380], (x) => Bar(`M ${x} 0 L ${x} -680`, WOOD_D, 10))}<path d="M -380 -660 Q 0 -520 380 -660" fill="none" stroke={INK} strokeWidth={3} />{rep(range(11), (i) => { const x = -330 + i * 66, y = -660 + 140 * (1 - (x / 380) ** 2) - 2;
+      return <rect key={i} x={x - 22} y={y} width={44} height={56} fill={[BLUE, WHITE, RED, GREEN, YELLOW][i % 5]} stroke={INK} strokeWidth={3} transform={`rotate(${4 * Math.sin(t * 3 + i)} ${x} ${y})`} />; })}</g> },
+  stupa: { d: "white Buddhist stupa", r: "bg_furniture", g: { w: 520, h: 900 },
+    b: () => <g>{R(-240, -140, 480, 140, WHITE, 4)}{P("M -200 -140 Q -220 -440 0 -460 Q 220 -440 200 -140 Z", WHITE)}{R(-60, -560, 120, 100, WHITE, 4)}{P("M -40 -560 L 0 -880 L 40 -560 Z", GOLD)}{rep(range(5), (i) => L(`M ${-30 + i * 2} ${-600 - i * 50} L ${30 - i * 2} ${-600 - i * 50}`, 3))}</g> },
+  "rock-arch": { d: "natural rock arch", r: "bg_furniture", g: { w: 800, h: 700 },
+    b: () => <g>{P("M -400 0 Q -420 -560 -100 -680 Q 200 -720 380 -460 Q 420 -200 400 0 L 220 0 Q 220 -360 0 -400 Q -200 -380 -220 0 Z", "#B07A5A")}{L("M -300 -400 L -260 -300 M 260 -300 L 300 -220", 5, "#8A5A3A")}</g> },
+  // fairy tale
+  "pumpkin-carriage": { d: "Cinderella's pumpkin carriage (sit inside)", r: "inside ride seat blocking", g: { w: 900, h: 760, seat: 240 },
+    b: () => <g>{P("M -320 -260 Q -380 -620 0 -660 Q 380 -620 320 -260 Z", "#E8893A")}{R(-140, -560, 280, 200, "#5A2A0A", 60)}{Bar("M 0 -660 Q 20 -720 60 -740", GREEN, 12)}</g>,
+    f: () => <g>{P("M -340 -380 Q -360 -220 -200 -200 L 200 -200 Q 360 -220 340 -380 Q 0 -340 -340 -380 Z", "#E8893A")}{rep([-200, 0, 200], (x) => L(`M ${x} -360 Q ${x * 1.05} -280 ${x} -210`, 5, "#B8602A"))}{Wheel(-240, -120, 120, GOLD, GOLD, 8)}{Wheel(240, -120, 120, GOLD, GOLD, 8)}</g> },
+  "flying-carpet": { d: "magic flying carpet hovering above the ground (ride / sit on it)", r: "seat seat_front ride", g: { w: 640, h: 360, seat: 300 },
+    b: (t) => <g transform={`translate(0 ${10 * Math.sin(t * 2.5)})`}><path d={`M -300 -280 Q -150 ${-300 + 14 * Math.sin(t * 4)} 0 -280 T 300 -280 L 300 -250 Q 150 ${-270 + 14 * Math.sin(t * 4 + 1)} 0 -250 T -300 -250 Z`} fill={RED_D} stroke={INK} strokeWidth={7} />
+      <path d="M -270 -268 L 270 -268" fill="none" stroke={GOLD} strokeWidth={5} strokeDasharray="20 14" />{rep([-300, 300], (x) => L(`M ${x} -265 l ${Math.sign(x) * 30} 20 M ${x} -260 l ${Math.sign(x) * 30} 0`, 4, GOLD))}</g> },
+  "witch-hut": { d: "crooked witch's hut in the dark woods", r: "bg_furniture", g: { w: 700, h: 900, cover: true },
+    b: () => <g>{P("M -260 0 L -240 -460 L 260 -440 L 280 0 Z", "#6A5A4A")}{P("M -320 -440 L -40 -880 L 40 -760 L 320 -420 Z", "#4A3A5A")}{R(-60, -260, 120, 260, "#2A2020", 6)}{P("M -200 -360 L -100 -360 L -100 -260 L -200 -260 Z", "#FFE08A", 5)}{R(140, -720, 70, 200, STONE_D, 4)}</g> },
+  "fairy-door": { d: "tiny magical door at the foot of a tree", r: "", g: { w: 300, h: 420 },
+    b: () => <g>{P("M -140 0 Q -120 -380 0 -400 Q 120 -380 140 0 Z", BARK)}{P("M -60 0 L -60 -140 Q 0 -200 60 -140 L 60 0 Z", "#5A8ADA")}{C(36, -70, 8, GOLD, 3)}{rep([-100, 100], (x) => C(x, -30, 16, "#F2E86A", 3))}</g> },
+  "dragon-nest": { d: "dragon's nest of branches with eggs and gold", r: "", g: { w: 560, h: 260 },
+    b: () => <g>{P("M -270 -40 Q 0 -200 270 -40 Q 0 20 -270 -40 Z", "#7A5A3A")}{rep(range(9), (i) => L(`M ${-250 + i * 60} -50 l 40 -50`, 6, "#5A3A22"))}{rep([[-80, -110, "#8FC46A"], [20, -130, "#E0B8F8"], [110, -100, "#F2D06A"]] as const, ([x, y, c]) => E(x, y, 40, 54, c, 5))}</g> },
+  "ballroom-chandelier": { d: "crystal chandelier hanging from a high ceiling (ballroom)", r: "noblock", g: { w: 600, h: 1100 },
+    b: (t) => <g>{L("M 0 -1100 L 0 -900", 6, GOLD)}{E(0, -820, 220, 50, GOLD)}{rep(range(9), (i) => { const x = -200 + i * 50; return <g key={i}>{L(`M ${x} -800 L ${x} ${-720 + (i % 2) * 30}`, 3, "#BFE3F0")}{C(x, -710 + (i % 2) * 30, 10, "#DFF4FF", 3)}</g>; })}{rep([-160, 0, 160], (x) => <Flame t={t + x} x={x} y={-870} k={0.12} />)}</g> },
+  // undersea
+  "coral-reef": { d: "colourful coral reef (under the sea)", r: "", g: { w: 700, h: 420, cover: true },
+    b: () => <g>{rep([[-250, "#F08A6A", 260], [-80, "#E8C24A", 340], [100, "#C87AD8", 280], [260, "#6AC8D8", 220]] as const, ([x, c, h]) => <g>{Bar(`M ${x} 0 L ${x} ${-h}`, c, 30)}{Bar(`M ${x} ${-h * 0.5} L ${x - 60} ${-h * 0.8} M ${x} ${-h * 0.4} L ${x + 60} ${-h * 0.7}`, c, 22)}</g>)}{E(0, -20, 340, 30, "#D8C4A0")}</g> },
+  seaweed: { d: "swaying seaweed / kelp", r: "", g: { w: 360, h: 700, cover: true },
+    b: (t) => <g>{rep([-120, -40, 40, 120], (x, i) => { const sw = 30 * Math.sin(t * 1.2 + i); return <path key={i} d={`M ${x} 0 Q ${x + sw} -200 ${x - sw} -400 T ${x + sw} ${-600 + (i % 2) * 80}`} fill="none" stroke={INK} strokeWidth={34} strokeLinecap="round" />; })}
+      {rep([-120, -40, 40, 120], (x, i) => { const sw = 30 * Math.sin(t * 1.2 + i); return <path d={`M ${x} 0 Q ${x + sw} -200 ${x - sw} -400 T ${x + sw} ${-600 + (i % 2) * 80}`} fill="none" stroke={i % 2 ? "#4E9A5A" : "#6AB86A"} strokeWidth={20} strokeLinecap="round" />; })}</g> },
+  "giant-clam": { d: "giant clam with a pearl", r: "", g: { w: 420, h: 300 },
+    b: () => <g>{P("M -200 -60 Q 0 -340 200 -60 Z", "#C8A8D8")}{rep([-120, -40, 40, 120], (x) => L(`M 0 -70 L ${x} -250`, 3, "#9A7AB8"))}{P("M -200 -60 Q 0 40 200 -60 Q 0 0 -200 -60 Z", "#B898C8")}{C(0, -90, 34, "#F8F4FF", 5)}</g> },
+  submarine: { d: "yellow submarine", r: "", g: { w: 900, h: 460 },
+    b: () => <g>{E(0, -180, 420, 150, "#F2C93A")}{R(-80, -420, 200, 140, "#F2C93A", 20)}{Bar("M 60 -420 L 60 -460 L 140 -460", METAL_D, 10)}{rep([-220, -60, 100, 260], (x) => C(x, -180, 44, "#9ED0EC", 6))}{P("M -420 -180 L -520 -280 L -520 -80 Z", "#E8B83A")}</g> },
+  "mermaid-rock": { d: "rock in the sea for a mermaid to sit on", r: "seat seat_front", g: { w: 560, h: 340, seat: 260 },
+    b: () => <g>{P("M -260 0 Q -280 -200 -120 -280 Q 60 -320 200 -230 Q 280 -120 260 0 Z", STONE)}<path d="M -300 -20 Q -150 -50 0 -20 T 300 -20 L 300 10 L -300 10 Z" fill={WATER} opacity={0.7} /></g> },
+  // sky
+  rainbow: { d: "rainbow arching across the sky (background)", r: "noblock", g: { w: 1600, h: 900 },
+    b: () => <g opacity={0.85}>{rep([RED, ORANGE, YELLOW, "#6FC46A", BLUE, PURPLE], (c, i) => <path d={`M ${-760 + i * 40} 0 A ${760 - i * 40} ${860 - i * 40} 0 0 1 ${760 - i * 40} 0`} fill="none" stroke={c} strokeWidth={40} />)}</g> },
+  "moon-rocks": { d: "grey moon surface rocks and craters", r: "noblock", g: { w: 900, h: 220 },
+    b: () => <g>{P("M -450 0 Q -300 -120 -150 -60 Q 0 -160 160 -70 Q 300 -140 450 0 Z", "#B8B8BC")}{rep([[-260, -40, 60], [80, -60, 70], [300, -30, 40]] as const, ([x, y, r]) => E(x, y, r, r * 0.3, "#9A9AA0", 5))}</g> },
+  "big-moon": { d: "huge full moon hanging low in the sky", r: "noblock", g: { w: 700, h: 1100 },
+    b: () => <g>{C(0, -760, 300, "#FFF3C8")}{rep([[-100, -840, 50], [80, -700, 70], [60, -900, 30]] as const, ([x, y, r]) => C(x, y, r, "#F2E2A8", 4))}</g> },
+  "sun-rays": { d: "big sun with rays (sky background)", r: "noblock", g: { w: 700, h: 1100 },
+    b: (t) => <g>{rep(range(12), (i) => <path key={i} d={`M 0 -800 L ${330 * Math.cos(i * 0.52 + t * 0.1)} ${-800 + 330 * Math.sin(i * 0.52 + t * 0.1)}`} stroke="#F2C94C" strokeWidth={16} strokeLinecap="round" />)}{C(0, -800, 200, "#FFD43B")}</g> },
+};

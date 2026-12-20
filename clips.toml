@@ -1,0 +1,94 @@
+# Settings for SHORT CLIPS (python -m bookvid clip …). Separate from bookvid.toml: changing anything
+# here never affects book-review videos. Per-clip overrides: clips/<slug>/clip.toml
+# [voice] falls back to bookvid.toml (same narrator voice) unless overridden here.
+
+[voice]
+# ref_audio = ""            # leave unset to reuse bookvid.toml's voice
+# preset = "Thiền Tâm Đức"
+speed = 1.08                # clips are punchier than book reviews
+
+[pacing]
+lead_in = 0.15
+beat_gap = 0.08             # fast cuts
+section_gap = 0.08
+tail = 0.8
+words_per_minute = 290      # measured: 172 words → 35.3 s (Thiền Tâm Đức, speed 1.08, short gaps)
+
+[length]
+min_seconds = 40
+max_seconds = 75
+
+[image]
+# "vector" (2026-12-10, user: clips like the stories): backdrops drawn from the prop library (bookvid/clips/scenes.py →
+# studio VectorBg / clip/SpecialBg), no AI picture; "ai" = the old Z-Image backgrounds. clip.toml [image] can override.
+bg_mode = "vector"
+# Native 9:16 so the drawing fills the phone screen. 576×1024 ≈ 1.3× the pixels of a book image.
+width = 864                 # crisp ink-line backgrounds need the pixels (576×1024 looked soft on a phone)
+height = 1536
+steps = 4
+style = """Flat 2D cartoon illustration in a vertical frame. A fully coloured, detailed background environment \
+with soft cinematic lighting, light rays and simple cel shading, slightly desaturated colours. \
+Characters are simple stick figures with thick clean black outlines and flat colours, drawn clearly in front of the background. \
+Absolutely no text, no letters, no numbers, no watermark, no speech bubbles."""
+# THE HERO = the clip channel's protagonist ("you" in what-if clips). Locked design, identical in every clip.
+hero = """the hero is a stick figure: a big round white head with a thick black outline, two small black dot eyes, \
+small thin eyebrows, a small mouth, the facial expression clearly matching the pose, a short spiky black hair tuft on top, \
+a small rounded torso wearing the outfit named in the scene (plain grey t-shirt if none is named), \
+arms and legs drawn as single thin black lines, small black round hands and shoes"""
+# Appended to every scene: keeps the subject where the captions don't cover it.
+# Must not dictate a pose (an earlier "standing, facing the viewer" overrode actions like lying down).
+# Wide shot: the user found close-ups too big (character must leave room for the scene + captions).
+composition = """Composition: very wide shot seen from far away. The characters are small figures in the lower middle \
+of the frame, each one at most one quarter of the frame height, fully visible from head to feet, \
+doing exactly the action described. The environment fills most of the frame: lots of floor below them, \
+walls, ceiling or sky above them."""
+
+# ── Sprite mode (beats with a `cast`): backgrounds and characters are drawn SEPARATELY ──────────
+# Background = the place only, no people. Characters = one drawing per (character, pose), reused
+# across every beat and every clip (library in clips/_sprites/), composited + animated in Remotion.
+bg_style = """Hand-inked 2D webcomic background in a vertical frame: bold crisp black ink outlines of even thickness on every edge, flat solid colour fills, no gradients, almost no shading, a few small hand-drawn hatch strokes for texture on walls, wood, stone and cloth. \
+Muted, slightly desaturated natural palette. Eye-level view, a clean composition with a few large clear objects; \
+the floor or ground fills the lower third of the image. The scene fills the whole image edge to edge: no border, \
+no frame, no panel lines along the edges. Empty scene: absolutely no people, no characters, no animals. \
+No text, no letters, no numbers, no watermark."""
+sprite_style = """Flat 2D cartoon character illustration, thick clean black outlines, flat colours, simple cel shading. \
+A single stick figure character, the whole body from head to feet visible, filling about 85% of the image height, centred. \
+Isolated on a plain flat light grey background: no floor, no shadow, no props unless named, no other characters, no text."""
+sprite_width = 512
+sprite_height = 768
+floor_y = 0.80              # where feet stand, as a share of the frame height
+size_small = 0.22           # standing character height as a share of the frame height
+size_medium = 0.30
+size_large = 0.42
+
+[puppet]
+style = "chibi"             # "classic" (slim, full body) or "chibi" (e-comic: big head, peg body)
+# Characters are vector puppets (studio/src/puppet) drawn live in Remotion: Z-Image only paints the backgrounds.
+# enabled = false → the old AI-drawn sprites (one drawing per pose).
+enabled = true
+# THE HERO ("bạn" in what-if clips): the channel's locked look. A beat can swap parts with cast[].outfit.
+hero = { build = "adult", hair = { style = "spiky", color = "#221919" }, top = { kind = "tee_jacket", main = "#E8553D", shade = "#C2402C", under = "#F5F1E8" }, bottom = { kind = "pants", color = "#2B3550" }, feet = "shoes" }
+
+[cutout]
+# Character layer (separate venv: .venv-cut, rembg). Set enabled=false to skip character motion.
+enabled = true
+model = "isnet-anime"       # rembg model; alternatives: "isnet-general-use", "u2net"
+min_coverage = 0.015        # foreground smaller than this share of the frame → no character layer
+max_coverage = 0.55         # bigger → rembg grabbed the background too → no character layer
+
+[captions]
+max_words = 2               # Vietnamese syllables per caption pop
+max_chars = 12
+
+[music]
+enabled = false             # no background music (2026-12-03); true to bring it back
+volume = 0.10               # under the voice; tracks from music/library (already loudness-normalised)
+# track = "dreamland-aakash-gandhi"   # default: picked per clip from the library (stable per slug)
+
+[render]
+concurrency = 4
+
+[wardrobe]
+# The hero keeps the channel face + hair; each clip gets its own outfit (≈450 looks), cover layout (7) and accent colour,
+# never repeating the last clips. Picks are remembered in clips/_looks.json. clip.toml [puppet] hero = {...} overrides.
+enabled = true

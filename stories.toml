@@ -1,0 +1,259 @@
+# Settings for STORY videos (python -m bookvid story …): folk tales / literature retold in a
+# comedic animated-storytelling style. 1 long YouTube video (16:9) + 1 Short (9:16) per story.
+# Separate from bookvid.toml and clips.toml: changing anything here never affects books or clips.
+# Per-story overrides: stories/<slug>/story.toml
+
+[voice]
+# One voice tells the whole story (2026-12-03): character lines in an imported script are read by the narrator
+# (or the POV character, when story.toml sets pov) instead of each character's own voice. false = multi-voice again.
+single_voice = true
+# Narrator voice: falls back to bookvid.toml's [voice] (your cloned voice / preset) unless set here.
+# Hải Đăng "kể chuyện" (chosen 2026-12-01, sample F): a reference clip made of Hải Đăng's OWN slowest, cleanest takes.
+# VieNeu copies the reading pace/prosody from the reference, so the voice tells slowly (~4.0 syllables/s instead of
+# ~4.7) with no audio processing at all. Time-stretching (atempo, Rubber Band) and clause-splitting were rejected by ear.
+# 2026-12-10: the user picked Hải Đăng's OWN pace (preset, no reference clip) by ear over the slow clone
+# (voices/haidang-ke-chuyen.wav, kept on disk): ~4.45 syllables/s. Swallowed words are caught by the Whisper check (min_core).
+ref_audio = ""
+# Chosen 2026-11-30 by A/B listening (sample "I", test files deleted): Hải Đăng, NO time-stretch (atempo made it sound robotic),
+# slowness comes from pauses between sentences instead. Applies to every story from now on.
+preset = "Hải Đăng"
+# Brightening EQ for a CLONED narrator (ref_audio): a clone comes out a little duller than the person. Presets are untouched.
+# Chain tuned 2026-12-03 for voices/giong-cua-toi-clean.wav (clean a new recording first: python -m bookvid.voiceprep in.wav out.wav).
+# polish = "highpass=f=70,equalizer=f=220:t=q:w=1.0:g=-2,equalizer=f=3000:t=q:w=1.2:g=4,highshelf=f=7000:g=3"
+polish = ""
+narrator_gender = "male"
+# In stories told by a character (pov = "…" in story.toml) that character speaks with the narrator voice above;
+# a woman telling the story uses this female preset instead (empty = first of the female list).
+female_narrator = ""
+temperature = 0.7
+speed = 1.0                 # keep at 1.0: any other value time-stretches the voice (ffmpeg atempo) and adds artefacts
+min_core = 0.95             # Whisper re-listens to every new line; below this share of ORDINARY words heard (names
+                            # left out, Northern tr/ch d/gi/r s/x merged) → read it again. Was min_recall 0.8 over all
+                            # words: foreign names dragged every line down, so real slurred words slipped through.
+retries = 3                 # extra takes for a line that swallowed/slurred words (best take kept)
+# Character voices are VieNeu presets assigned automatically by gender + age (editable per character
+# on the script page). These pools exclude nothing: the narrator's own preset is skipped automatically.
+# The 14 Northern VieNeu presets (Hải Đăng = narrator, skipped). Southern/central ones removed 2026-12-18.
+# Each character gets its OWN voice — voices() never gives two characters the same preset while any is left.
+male = ["Thiện Minh", "Xuân Vĩnh", "Minh Đức", "Adam bựa", "Phạm Tuyên", "Quốc Tuấn", "Thiền Tâm Đức", "Thanh Bình"]
+female = ["Ngọc Huyền", "Quỳnh Anh", "Ngọc Linh", "Mai Anh", "Đoan Trang", "Trúc Ly"]   # adults first, bright child voices last
+# Northern voices ONLY (user 2026-12-18: "giọng miền nam khá khó nghe … chỉ lấy giọng Bắc thôi"). voice.voices() also drops
+# any preset whose VieNeu region is not listed here, even one set by hand or in a market track's pools.
+regions = ["Bắc"]
+# Pitch by age (1.0 = unchanged): makes kids sound younger and old folks deeper with the same presets.
+# All 1.0 since 2026-11-30: the resample pitch trick sounded processed. Distinct presets already separate characters.
+pitch = { child = 1.0, young = 1.0, adult = 1.0, old = 1.0 }
+
+# Voices by AGE first (user 2026-12-14: "nói là bà mà giọng trẻ măng ra làm sao mà đc?"). Measured on one line for all
+# 25 presets (median F0 + pace): old = the lowest, slowest voices of each gender; children = the highest, quickest. A
+# 10-year-old's voice (~250 Hz) is nearer a bright woman's than any man's, so kids of both genders draw from the bright
+# female voices, boys first from the youngest-sounding men. Characters without a fitting voice left fall back to the
+# gender pool above.
+[voice.by_age]
+# Re-measured 2026-12-18 on Northern presets only (median F0 on one line): women Mai Anh 201 Hz (slowest) · Ngọc Huyền 212 ·
+# Ngọc Linh 214 · Quỳnh Anh 225 · Đoan Trang 250 · Trúc Ly 266; men Thiền Tâm Đức 93 (slowest) · Phạm Tuyên 100 · Xuân Vĩnh 103 ·
+# Thiện Minh 106 · Quốc Tuấn 158 · Adam bựa 160 · Minh Đức 169 · Thanh Bình 186.
+female_old = ["Mai Anh", "Ngọc Linh"]
+male_old = ["Thiền Tâm Đức", "Phạm Tuyên", "Thiện Minh"]
+female_child = ["Trúc Ly", "Đoan Trang", "Quỳnh Anh"]
+male_child = ["Thanh Bình", "Trúc Ly", "Đoan Trang", "Quốc Tuấn"]
+female_young = ["Đoan Trang", "Quỳnh Anh", "Ngọc Huyền", "Trúc Ly"]
+male_young = ["Quốc Tuấn", "Minh Đức", "Adam bựa", "Thanh Bình"]
+
+[pacing]
+lead_in = 0.3
+sentence_gap = 0.45         # UNUSED since 2026-12-10: each line is voiced whole, in one TTS call (no sentence splitting)
+same_speaker_gap = 0.35     # next line by the same speaker
+turn_gap = 0.30             # speaker changes (dialogue ping-pong)
+punch_pause = 0.6           # extra silence before a line marked "pause" (the punchline)
+mood_pause = 0.3            # extra silence before a "dramatic" / "sad" line
+title_card = 0.0            # no chapter title cards between chapters (continuous flow)
+tail = 1.5
+words_per_minute = 235   # Hải Đăng original pace (2026-12-10): measured 237–238 over a whole story; was 205 with the slow clone
+# Snappier rhythm for the 9:16 Short (keeps the long video slow and warm above)
+short_lead_in = 0.08
+short_sentence_gap = 0.16
+short_same_speaker_gap = 0.12
+short_turn_gap = 0.12
+short_punch_pause = 0.55     # a real beat of silence before a "…" punchline (user 2026-12-15: no điểm nhấn)
+short_scene_gap = 0.35       # a breath when the Short jumps to another place
+short_mood_pause = 0.15
+short_tail = 0.45
+
+[length]
+min_minutes = 0             # 0 = no minimum duration for importing a story
+target_minutes = 18         # prompt target and optional deepening guidance, not an import requirement
+max_minutes = 0             # 0 = no ceiling: as long as the story needs to be complete and engaging
+# 2026-12-18 retention test: a published 2:23 Short kept viewers ~50 s on average (35%), most left in the first 30–40 s.
+# The user agreed to A/B two lengths on the same structure: 50–65 s and 95–110 s; the winner becomes the range here.
+# 2026-12-18 later: the ~50 s cuts came out "nhàm quá, cứ cụt lủn" (user) — the same complaint as the 60–75 s try on
+# 2026-12-15. Back to ~2 min; retention is to be won with flowing storytelling, not by cutting.
+short_min_seconds = 105
+short_max_seconds = 130
+
+[captions]
+long = false                # no on-screen subtitles/transcript
+short = true                # kinetic karaoke captions on the Short
+short_words = 3
+short_chars = 18
+# A few words ("Chữ mở đầu:" in the script) over the Short's first ~2.5 s: white, black outline, no banner (the red title
+# banner was rejected 2026-12-15 as cheap). On for the retention test of 2026-12-18; false = no headline.
+short_headline = true
+
+[music]
+enabled = false             # no background music on long videos (2026-12-03)
+volume = 0.07               # under the voice (music library is shared with books: music/)
+short_enabled = true        # 2026-12-16: free CC-BY tracks (Kevin MacLeod) in music/stories — the old library is books-only now
+short_library = "music/stories"   # one track a story, credit written into out/short.txt
+short_volume = 0.6          # ×0.6 ducking under the voice (stories/shortmusic.py) = the old 0.38 (~8 dB under) while she speaks; swells in pauses
+
+[sfx]
+# everyday sound effects (user 2026-12-14: "cần thiết thì thêm cả hiệu ứng âm thanh"): only where the words name a
+# sound (bell rings, splash into the paddy, string snaps, everyone runs), on that word, a new one only after the last has ended; the same one again ≥ 3×story_gap s apart.
+# No ambient bed, no mood stingers. Ghost stories keep their own set ([kinds.ghost.sfx]).
+story_enabled = true
+story_volume = 0.3
+story_gap = 6.0
+# Sounds that FIT the scene (user 2026-12-15): `~ gạo đổ @Gạo chảy ra` lines in the script. User 2026-12-16: "đừng có chèn
+# 1 lúc cả đống hiệu ứng âm thanh vào 1 phân cảnh" — at most ONE sound a scene, ≥ short_min_gap s apart, no whoosh between places.
+short_accents = true
+# 2026-12-16 later: "1 phút 46 mà cả video chỉ có 5 hiệu ứng" — spread evenly: ~1 sound per 8 s of a scene, ≤3 a scene, ≥3.5 s apart
+short_max_per_scene = 3
+short_seconds_per_sound = 8.0
+short_min_gap = 3.5
+short_whoosh = false
+max_per_scene = 1
+short_volume = 0.55
+
+[puppet]
+# Human characters are vector puppets. style = "standee" (style B, 2026-12-13: taller cut-outs, jointed arms, real legs;
+# the narrator is "N3": messy hair, square glasses, hoodie + headphones), "classic" (the old pawn) or "chibi" (e-comic).
+# 2026-12-14: "blocky" = the user's pixel kit — real 3D block figures with pixel faces standing in the 3D set
+# (studio/src/story/BlockyCast.tsx); pages and the 2D look fall back to the standee drawing.
+style = "blocky"
+# blocky only: look = "toy" (soft rounded blocks, ink line) or "pixel" (2026-12-19: pixel-skinned cubes, pixel floors /
+# walls, furniture and trees rebuilt in pixel blocks — studio/src/three/blocky/pixel.ts, pixprops.ts, pixouter.ts)
+look = "pixel"  # default for every new story since 2026-12-19 (user); a story.toml can set "toy"
+
+[image]
+# Backgrounds: "ai" = generated picture, re-inked in the puppets' line ([render] ink_bg); "vector" = drawn from the prop
+# library (stories/vectorbg.py → studio VectorBg.tsx): set, puppets and props one drawing. story.toml [image] can override.
+bg_mode = "vector"
+steps = 6
+bg_width = 1920             # 16:9 backgrounds (places) for the long video: crisp ink lines need the pixels
+bg_height = 1080             # (1024×576 upscaled to 1080p looked soft; ~2 min per drawing on M1 Pro)
+bg_short_width = 1080        # 9:16 versions, drawn only for places the Short uses
+bg_short_height = 1920
+sprite_width = 512          # full-body character drawings
+sprite_height = 768
+face_size = 640             # head-and-shoulders drawings for close-ups (square)
+object_size = 768           # insert shots (a single object)
+
+# House style — clean 2D flat vector-cartoon background (matches classic vector puppets).
+# House DRAWING TECHNIQUE = Văn Vở (youtube JgTeZZADFQA, studied 2026-12-03): thin soft lines, flat fills, little shading,
+# simple sets. Technique only — the world, colours and light change with every story: the script's "art" block and each
+# place's "colors" / "light" (see prompt.py); the pastel rotation below is only the fallback when a script leaves them out.
+bg_style = """Simple hand-drawn 2D cartoon background in a clean webcomic style: bold near-black ink outlines of one even weight around every shape, \
+flat colour fills, very little shading, no gradients, no texture, simple clean shapes with low detail and plenty of open space, \
+like a gentle Vietnamese YouTube storytelling cartoon. \
+A full-bleed picture that runs past every edge of the image. \
+Empty scene: absolutely no people, no characters, no animals. No text, no letters, no watermark."""
+
+# FALLBACK colour script, used only when the script gives no art.colors / place colors (2026-12-03: one fixed muted grey
+# palette made every video look the same): every place its own tint, rotated in the order places appear, each story
+# starting where the least recently used story did not. story.toml [image] palette = "…" forces one tint for the story.
+palettes = [  # neighbours contrast: the rotation never puts two yellows / two greens side by side
+  "soft mint green and cream, pale wood",
+  "blush pink and cream, rose accents",
+  "butter yellow and warm beige",
+  "pale sky blue and white",
+  "light peach and soft terracotta",
+  "soft lavender and lilac with off-white",
+  "sage green and sand",
+  "pale honey wood and ivory",
+]
+# Simple, stage-like views (Văn Vở rarely tilts the camera), rotated so two scenes in a row differ.
+views = [
+  "straight-on stage-like view, the back wall or facade parallel to the image, a wide flat floor in front",
+  "straight-on view through a doorway, hall or veranda, frames or pillars on both sides",
+  "slightly angled view into one corner of the place",
+  "straight-on wide view, buildings or furniture lined up across the middle distance, the back wall or skyline clearly visible behind them, open ground in front",
+]
+# Light per place when its description gives no time of day (night / dusk scenes keep a soft dusky pastel version).
+lights = ["soft even daylight", "soft warm afternoon light", "pale fresh morning light"]
+
+sprite_style = """Crisp clean 2D digital cartoon character in webcomic style: sharp uniform black outlines, \
+clean flat warm colours, sharp edges, no blur, no gradients. Cute chibi proportions: a big round head, a small body, short stubby arms and legs. \
+BIG round expressive cartoon eyes with white eyeballs and large black pupils; the face shows the emotion \
+in an exaggerated, readable way (eyebrows, eye shape, mouth). A single character, the whole body from head to feet visible, \
+filling about 85% of the image height, centred. Isolated on a plain flat light grey background: \
+no floor, no shadow, no props unless named, no other characters, no text."""
+
+face_style = """Crisp clean 2D digital cartoon close-up portrait in webcomic style: sharp uniform black outlines, \
+clean flat warm colours, sharp edges, no blur. Head and shoulders only, the head large and filling most of the image, centred, \
+looking towards the viewer. BIG round expressive cartoon eyes with white eyeballs and large black pupils; \
+an exaggerated, very readable facial expression. Isolated on a plain flat light grey background, no text."""
+
+object_style = """Crisp clean 2D digital cartoon illustration of a single object in webcomic style: \
+sharp uniform black outlines, clean flat warm colours, sharp edges, no blur. The object is centred and fills about 70% \
+of the image. Isolated on a plain flat light grey background: no hands, no people, no shadow, no text."""
+
+# The channel mascot. Appears as "the narrator" (comments to camera, reacts) in every story.
+narrator = """the narrator, the channel mascot: a cute chibi boy with a very pale snow-white round mochi-like face \
+(white skin, not peach), soft fluffy messy black hair with a round fringe, two big perfectly round eyes with large white \
+eyeballs and small black pupils, tiny thin short eyebrows (never thick bushy eyebrows), a tiny small mouth, light pink \
+blush dots on the cheeks, wearing a mustard-yellow t-shirt with a small cute red ANT printed on the chest, dark blue \
+shorts, small white sneakers"""
+
+# Built-in place "narrator-room": where the narrator comments / analyses (drawn once, shared by every story).
+narrator_room = """a cosy small study room: a big wooden bookshelf full of colourful books on the back wall, \
+a wooden desk in the foreground with a stack of old books, a desk lamp and a cup of tea, a potted plant, warm afternoon light"""
+
+[cutout]
+model = "isnet-anime"
+
+[render]
+concurrency = 2              # 2026-12-13: the 3D sets share one GPU; measured 25 s draft: 2 tabs 97 s, 4 tabs 129 s
+gl = "angle"               # GPU rendering (6× faster than software "swangle"); set "swangle" if a render fails
+ink_bg = true              # re-ink backgrounds in the puppets' line style (stories/inkbg.py, cached <bg>.ink.png); false = raw picture
+# 2026-12-13: "2.5d" = same drawings, plus one light per scene: puppets get volume (form shadow + rim light), cast
+# shadows on the ground, more parallax planes (sky / mid-ground / ground / foreground plants), a slow sideways camera drift,
+# soft far planes in medium / close shots and a light wash. "2d" = the old flat look. story.toml [render] can override.
+# "3d" (2026-12-13) = every set rebuilt in 3D from the same vector pieces (studio/src/three: each drawing extruded into
+# volume, houses get a body and roof, trees are crossed), the place filled densely around the cast (three/dress.ts),
+# a sun / moon light with real shadows, and a real camera moving through the set; the puppets and all their staging stay
+# the 2D kit, standing in the set as cut-outs.
+look = "3d"
+# 2.5D camera per video: "clip" = short-form grammar — every line cut into shots (two-shot, single on the speaker, a hard
+# cut on the hit to the listener's reaction or an extreme close-up), with a pop on each cut; "cinema" = continuous dolly /
+# truck / crane / orbit moves through the depth planes.
+camera_short = "clip"
+camera_long = "clip"         # 2026-12-13: was "cinema" (one wide move per line); clip = cut shots like short-form cartoons
+
+[wardrobe]
+# The narrator changes clothes and glasses every video (256 looks); thumbnails never repeat the last 4 layouts.
+# Picks are remembered in <collection>/_looks.json.
+narrator = true
+
+# ── kind "ghost" (truyện ma): 1 giọng kể trầm Thiền Tâm Đức + hiệu ứng âm thanh ma mị + ánh sáng đêm mặc định ───────
+[kinds.ghost.voice]
+single_voice = true
+preset = "Thiền Tâm Đức"
+ref_audio = ""
+
+[kinds.ghost.music]
+short_enabled = false       # short truyện ma dùng nền đêm + hiệu ứng ma mị thay vì nhạc piano tươi sáng
+
+[kinds.ghost.sfx]
+enabled = true
+volume = 0.35
+ambient_enabled = true
+ambient_volume = 0.08
+short_ambient_volume = 0.07
+
+[kinds.ghost.image]
+lights = [
+  "cold silver moonlight at night, deep shadows",
+  "dim flickering oil-lamp light in a dark room",
+  "eerie pale blue midnight darkness with a faint streetlamp",
+]

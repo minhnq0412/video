@@ -1,0 +1,8325 @@
+{
+ "abandoned-well": [
+  "giếng bỏ hoang",
+  "giếng cổ",
+  "giếng hoang"
+ ],
+ "accordion-iron-gate": [
+  "cửa xếp sắt",
+  "cửa xếp nhà ống",
+  "cửa kéo xếp"
+ ],
+ "air-conditioner": [
+  "máy lạnh",
+  "điều hòa",
+  "máy điều hòa"
+ ],
+ "air-hockey-table": [
+  "bàn khúc côn cầu trên không",
+  "bàn air hockey",
+  "bàn hockey đẩy"
+ ],
+ "aircon-outdoor-unit": [
+  "cục nóng điều hòa",
+  "cục nóng máy lạnh",
+  "dàn nóng"
+ ],
+ "airplane-seats": [
+  "ghế máy bay",
+  "hàng ghế máy bay",
+  "khoang máy bay"
+ ],
+ "alchemy-table": [
+  "bàn giả kim",
+  "bàn thí nghiệm giả kim"
+ ],
+ "alley-house-motorbike-hall": [
+  "tầng trệt để xe",
+  "nhà ống để xe máy",
+  "phòng khách để xe"
+ ],
+ "alley-mouth-wires": [
+  "đầu hẻm",
+  "đầu ngõ",
+  "ngõ nhỏ dây điện"
+ ],
+ "altar": [
+  "bàn thờ",
+  "án thờ"
+ ],
+ "ambulance": [
+  "xe cứu thương",
+  "xe cấp cứu"
+ ],
+ "ambulance-bay-entrance": [
+  "cửa khoa cấp cứu",
+  "lối vào cấp cứu",
+  "sảnh cấp cứu"
+ ],
+ "amphora": [
+  "bình gốm hy lạp",
+  "vò gốm cổ"
+ ],
+ "an-tiem-melon-islet": [
+  "đảo dưa hấu mai an tiêm",
+  "sự tích dưa hấu",
+  "đảo hoang mai an tiêm"
+ ],
+ "anatomy-skeleton-model": [
+  "mô hình bộ xương",
+  "bộ xương người mô hình",
+  "mô hình xương người"
+ ],
+ "ancestor-portraits": [
+  "ảnh ông bà",
+  "ảnh thờ treo tường",
+  "chân dung tổ tiên"
+ ],
+ "ancestral-altar": [
+  "bàn thờ gia tiên",
+  "bàn thờ tổ tiên",
+  "bàn thờ ông bà"
+ ],
+ "anchor": [
+  "mỏ neo",
+  "cái neo"
+ ],
+ "anchor-chain-seabed": [
+  "mỏ neo đáy biển",
+  "neo gỉ dưới đáy biển",
+  "xích neo"
+ ],
+ "anemone-clownfish": [
+  "hải quỳ",
+  "cá hề",
+  "hải quỳ cá hề"
+ ],
+ "anvil": [
+  "đe sắt",
+  "cái đe",
+  "đe thợ rèn"
+ ],
+ "apartment-block": [
+  "chung cư",
+  "tòa chung cư",
+  "khu căn hộ"
+ ],
+ "apartment-corridor-doors": [
+  "hành lang chung cư",
+  "dãy cửa căn hộ",
+  "hành lang căn hộ"
+ ],
+ "apartment-door": [
+  "cửa căn hộ",
+  "cửa chung cư"
+ ],
+ "apartment-lobby-entrance": [
+  "sảnh chung cư",
+  "lối vào tòa chung cư",
+  "sảnh tòa nhà"
+ ],
+ "apartment-mailbox-wall": [
+  "tường hộp thư chung cư",
+  "dãy hộp thư",
+  "hộp thư sảnh chung cư"
+ ],
+ "apartment-shoe-cabinet": [
+  "tủ giày chung cư",
+  "lối vào căn hộ hàn quốc",
+  "cửa căn hộ có tủ giày"
+ ],
+ "apothecary-shelf": [
+  "tủ thuốc bắc",
+  "tủ thuốc nam",
+  "tủ hiệu thuốc"
+ ],
+ "apple-tree": [
+  "cây táo",
+  "cây táo đỏ"
+ ],
+ "apricot-blossom": [
+  "cây hoa mai",
+  "cây mai",
+  "hoa mai vàng"
+ ],
+ "apricot-pot": [
+  "chậu mai",
+  "chậu mai vàng",
+  "mai vàng ngày tết"
+ ],
+ "aquarium": [
+  "bể cá",
+  "hồ cá",
+  "bể thủy sinh"
+ ],
+ "aquarium-glass-tunnel": [
+  "đường hầm thủy cung",
+  "thủy cung",
+  "ống kính thủy cung"
+ ],
+ "arab-house": [
+  "nhà ả rập",
+  "nhà sa mạc",
+  "nhà trung đông"
+ ],
+ "arcade-basketball-hoops": [
+  "máy ném bóng rổ",
+  "máy bóng rổ điện tử",
+  "trò ném rổ"
+ ],
+ "arcade-cabinet": [
+  "máy chơi điện tử",
+  "máy điện tử thùng",
+  "máy game xèng"
+ ],
+ "archery-target-stand": [
+  "bia bắn cung",
+  "bia tập bắn",
+  "đích bắn cung"
+ ],
+ "areca-palm": [
+  "cây cau",
+  "hàng cau"
+ ],
+ "armchair": [
+  "ghế bành",
+  "ghế sofa đơn",
+  "ghế tựa nệm"
+ ],
+ "armillary-sphere": [
+  "quả cầu thiên văn",
+  "hồn thiên nghi"
+ ],
+ "art-studio-easel-paint-cart": [
+  "góc họa sĩ",
+  "xưởng vẽ",
+  "giá vẽ và xe màu"
+ ],
+ "atm": [
+  "cây atm",
+  "máy rút tiền"
+ ],
+ "atm-booth": [
+  "buồng atm",
+  "trụ atm"
+ ],
+ "attic-ladder-hatch": [
+  "thang gác xép",
+  "cửa gác mái",
+  "thang kéo gác mái"
+ ],
+ "auditorium-seats": [
+  "ghế rạp hát",
+  "hàng ghế khán phòng",
+  "ghế rạp chiếu phim"
+ ],
+ "autumn-leaf-pile": [
+  "đống lá khô",
+  "đống lá vàng",
+  "lá rụng mùa thu"
+ ],
+ "autumn-rake-wheelbarrow": [
+  "xe rùa chở lá khô",
+  "xe cút kít lá vàng",
+  "cào lá mùa thu"
+ ],
+ "autumn-red-maple": [
+  "cây phong đỏ mùa thu",
+  "phong lá đỏ",
+  "cây lá đỏ"
+ ],
+ "ba-gac-furniture-load": [
+  "xe ba gác",
+  "xe ba gác chở đồ",
+  "ba gác chở đồ đạc"
+ ],
+ "baby-crib": [
+  "cũi em bé",
+  "giường cũi",
+  "nôi cũi"
+ ],
+ "baby-incubator": [
+  "lồng ấp trẻ sơ sinh",
+  "lồng kính sơ sinh"
+ ],
+ "baby-spring-cradle": [
+  "võng lò xo",
+  "nôi lò xo",
+  "võng em bé"
+ ],
+ "baby-stroller": [
+  "xe đẩy em bé",
+  "xe nôi",
+  "xe đẩy trẻ em"
+ ],
+ "backpack-uniform-hooks": [
+  "móc treo cặp và đồng phục",
+  "móc treo đồ trẻ em",
+  "móc treo ba lô"
+ ],
+ "backyard-kettle-grill": [
+  "lò nướng than sân sau",
+  "bếp nướng nắp tròn",
+  "bếp nướng sân vườn"
+ ],
+ "backyard-trampoline": [
+  "bạt nhún sân sau",
+  "sàn nhún có lưới",
+  "bạt lò xo sân vườn"
+ ],
+ "badminton-net-shuttle": [
+  "lưới cầu lông",
+  "sân cầu lông",
+  "quả cầu lông"
+ ],
+ "baggage-tug": [
+  "xe kéo hành lý",
+  "xe chở hành lý sân bay"
+ ],
+ "bakery-bread-rack": [
+  "giá bánh mì tiệm bánh",
+  "kệ bánh mì",
+  "giá bánh ngọt"
+ ],
+ "bakery-counter": [
+  "quầy bánh ngọt",
+  "tủ bánh",
+  "tiệm bánh"
+ ],
+ "ballet-barre-mirror-wall": [
+  "phòng tập ba lê",
+  "gióng tập múa",
+  "tường gương phòng múa"
+ ],
+ "balloon-arch": [
+  "cổng bóng bay",
+  "cổng bong bóng"
+ ],
+ "balloon-bunch": [
+  "chùm bóng bay",
+  "chùm bong bóng"
+ ],
+ "balloon-dart-stall": [
+  "trò phóng phi tiêu bóng bay",
+  "gian ném phi tiêu",
+  "trò chơi bóng bay hội chợ"
+ ],
+ "balloon-seller": [
+  "người bán bóng bay",
+  "xe bóng bay",
+  "bán bong bóng"
+ ],
+ "ballroom-chandelier": [
+  "đèn chùm pha lê",
+  "đèn chùm",
+  "đèn chùm phòng khiêu vũ"
+ ],
+ "bamboo-bed": [
+  "chõng tre",
+  "giường tre",
+  "phản tre"
+ ],
+ "bamboo-blind": [
+  "mành tre",
+  "rèm tre",
+  "mành mành"
+ ],
+ "bamboo-cage": [
+  "lồng tre",
+  "cái nơm",
+  "rọ tre"
+ ],
+ "bamboo-clump": [
+  "bụi tre",
+  "khóm tre",
+  "lũy tre"
+ ],
+ "bamboo-fence": [
+  "hàng rào tre",
+  "rào tre",
+  "phên tre"
+ ],
+ "bamboo-gate": [
+  "cổng tre",
+  "cổng ngõ tre",
+  "cổng rào tre"
+ ],
+ "bamboo-grove-gold": [
+  "rừng tre ngà",
+  "bụi tre ngà",
+  "tre ngà"
+ ],
+ "bamboo-jetty": [
+  "cầu tre",
+  "bến tre trên sông",
+  "cầu ao"
+ ],
+ "bamboo-lookout-post": [
+  "chòi canh tre",
+  "chòi gác",
+  "tháp canh tre"
+ ],
+ "bamboo-noria": [
+  "guồng nước",
+  "cọn nước",
+  "bánh xe nước"
+ ],
+ "bamboo-pole-bridge": [
+  "cầu tre bó",
+  "cầu tre ọp ẹp",
+  "cầu tre làng"
+ ],
+ "bamboo-raft-house": [
+  "nhà bè",
+  "nhà nổi trên bè"
+ ],
+ "bamboo-scaffold-facade": [
+  "giàn giáo tre",
+  "nhà đang xây giàn tre",
+  "giàn giáo tre nhà gạch"
+ ],
+ "bamboo-water-fountain": [
+  "ống tre nước",
+  "máng nước tre",
+  "thác nước tre nhật"
+ ],
+ "bamboo-weaving-station": [
+  "góc đan tre",
+  "đan lát tre",
+  "làng nghề đan tre"
+ ],
+ "banana-tree": [
+  "cây chuối",
+  "bụi chuối",
+  "buồng chuối"
+ ],
+ "banchan-floor-table": [
+  "bàn ăn hàn quốc",
+  "mâm món phụ hàn quốc",
+  "bàn banchan"
+ ],
+ "banh-chung-drum-fire": [
+  "nồi phuy luộc bánh chưng",
+  "thùng phuy nấu bánh chưng",
+  "bếp gạch nấu bánh chưng"
+ ],
+ "banh-chung-pot": [
+  "nồi bánh chưng",
+  "nồi luộc bánh chưng",
+  "bếp nấu bánh chưng"
+ ],
+ "banh-chung-stack": [
+  "chồng bánh chưng",
+  "bánh chưng xếp chồng",
+  "mâm bánh chưng"
+ ],
+ "banh-chung-wrapping": [
+  "gói bánh chưng",
+  "chỗ gói bánh chưng",
+  "mẹt gói bánh"
+ ],
+ "banh-cuon-steamer-stall": [
+  "hàng bánh cuốn",
+  "nồi tráng bánh cuốn",
+  "quán bánh cuốn"
+ ],
+ "banh-khot-pan": [
+  "khuôn bánh khọt",
+  "chảo bánh khọt",
+  "bánh khọt"
+ ],
+ "banh-mi-breakfast-table": [
+  "bàn ăn sáng bánh mì",
+  "bữa sáng bánh mì",
+  "bánh mì ốp la"
+ ],
+ "banh-mi-cart": [
+  "xe bánh mì",
+  "xe đẩy bánh mì",
+  "tủ bánh mì"
+ ],
+ "banh-trang-grill": [
+  "bếp nướng bánh tráng",
+  "bánh tráng nướng",
+  "lò than nướng bánh"
+ ],
+ "banh-xeo-griddle": [
+  "chảo bánh xèo",
+  "bếp bánh xèo",
+  "khuôn bánh căn"
+ ],
+ "bank-counter": [
+  "quầy giao dịch ngân hàng",
+  "quầy ngân hàng",
+  "quầy giao dịch"
+ ],
+ "bank-front-atm": [
+  "mặt tiền ngân hàng",
+  "chi nhánh ngân hàng",
+  "ngân hàng có atm"
+ ],
+ "banner": [
+  "lá cờ treo",
+  "băng rôn",
+  "cờ phướn"
+ ],
+ "banquet-table": [
+  "bàn tiệc",
+  "mâm cỗ",
+  "bàn cỗ"
+ ],
+ "banyan-root-shrine": [
+  "miếu gốc đa",
+  "miếu thờ dưới gốc đa",
+  "am gốc đa"
+ ],
+ "banyan-tree": [
+  "cây đa",
+  "gốc đa",
+  "cây đa cổ thụ"
+ ],
+ "bao-steamer": [
+  "xửng bánh bao",
+  "nồi hấp bánh bao",
+  "xe bánh bao"
+ ],
+ "baobab-tree": [
+  "cây bao báp",
+  "cây baobab"
+ ],
+ "bar-cart": [
+  "xe đẩy rượu",
+  "xe đẩy quầy bar"
+ ],
+ "bar-stools": [
+  "ghế quầy bar",
+  "ghế cao quầy bar"
+ ],
+ "barbed-fence": [
+  "hàng rào dây thép gai",
+  "rào thép gai",
+  "dây kẽm gai"
+ ],
+ "barber-chair": [
+  "tiệm cắt tóc vỉa hè",
+  "ghế cắt tóc",
+  "cắt tóc dạo"
+ ],
+ "barber-mirror-station": [
+  "ghế cắt tóc nam",
+  "tiệm hớt tóc",
+  "gương tiệm cắt tóc"
+ ],
+ "barge": [
+  "thuyền nhà",
+  "sà lan",
+  "thuyền kênh"
+ ],
+ "barn": [
+  "nhà kho",
+  "kho thóc",
+  "chuồng trại"
+ ],
+ "barracks-bunk-row": [
+  "giường tầng doanh trại",
+  "doanh trại",
+  "giường lính"
+ ],
+ "barred-window": [
+  "cửa sổ song sắt",
+  "khung cửa sổ có chấn song",
+  "cửa sổ nhà cổ"
+ ],
+ "barrel": [
+  "thùng gỗ",
+  "thùng tô nô",
+  "thùng phuy"
+ ],
+ "barricade": [
+  "chiến lũy",
+  "rào chắn chiến lũy",
+  "ụ chắn đường"
+ ],
+ "basalt-column-coast": [
+  "gành đá đĩa",
+  "bờ đá bazan",
+  "cột đá bazan"
+ ],
+ "basement-furnace": [
+  "lò sưởi tầng hầm",
+  "lò đốt tầng hầm",
+  "lò sưởi cũ"
+ ],
+ "basement-stairs-bulb": [
+  "cầu thang tầng hầm",
+  "cầu thang xuống hầm",
+  "bóng đèn hầm"
+ ],
+ "basket-boat": [
+  "thúng chai",
+  "thuyền thúng",
+  "thuyền nan"
+ ],
+ "basketball-hoop": [
+  "rổ bóng rổ",
+  "cột bóng rổ",
+  "vành bóng rổ"
+ ],
+ "bat-cave-mouth": [
+  "cửa hang dơi",
+  "miệng hang",
+  "hang dơi"
+ ],
+ "bath-bucket": [
+  "xô nước tắm",
+  "thùng nước và gáo",
+  "gáo múc nước"
+ ],
+ "bath-mirror-cabinet": [
+  "bồn rửa mặt",
+  "tủ gương phòng tắm",
+  "lavabo"
+ ],
+ "bathroom-corner-shelf": [
+  "kệ nhà tắm",
+  "kệ góc phòng tắm",
+  "kệ để dầu gội"
+ ],
+ "bathtub": [
+  "bồn tắm",
+  "bồn tắm nằm"
+ ],
+ "bbq-grill": [
+  "bếp nướng bbq",
+  "lò nướng",
+  "vỉ nướng"
+ ],
+ "bbq-party-long-table": [
+  "tiệc nướng sân vườn",
+  "bàn tiệc bbq",
+  "tiệc nướng ngoài trời"
+ ],
+ "beach-ball": [
+  "bóng bãi biển",
+  "quả bóng hơi",
+  "bóng nhựa sọc"
+ ],
+ "beach-cabana": [
+  "lều bãi biển",
+  "chòi nghỉ bãi biển",
+  "lều sọc"
+ ],
+ "beach-seafood-feast-table": [
+  "bàn hải sản bãi biển",
+  "tiệc hải sản",
+  "mâm hải sản"
+ ],
+ "beach-towel-spot": [
+  "khăn tắm trải cát",
+  "chỗ nằm trên bãi cát",
+  "khăn trải bãi biển"
+ ],
+ "beach-umbrella": [
+  "dù bãi biển",
+  "ô che bãi biển",
+  "ghế dù bãi biển"
+ ],
+ "beach-volleyball-net": [
+  "lưới bóng chuyền bãi biển",
+  "sân bóng chuyền cát",
+  "bóng chuyền bãi biển"
+ ],
+ "bean-bag": [
+  "ghế lười",
+  "ghế hạt xốp",
+  "ghế túi lười"
+ ],
+ "beanstalk": [
+  "cây đậu thần",
+  "cây đậu khổng lồ",
+  "dây đậu thần"
+ ],
+ "bed": [
+  "cái giường",
+  "giường",
+  "giường ngủ"
+ ],
+ "bedside-lamp-table": [
+  "tủ đầu giường",
+  "đèn ngủ",
+  "đèn đầu giường"
+ ],
+ "beehive": [
+  "tổ ong",
+  "thùng nuôi ong",
+  "đàn ong"
+ ],
+ "beehive-boxes": [
+  "thùng ong",
+  "hai thùng ong",
+  "trại ong"
+ ],
+ "beer-street-shopfront": [
+  "quán bia phố tây",
+  "phố bia",
+  "quán bia tươi"
+ ],
+ "belt-queue-barriers": [
+  "cột chắn xếp hàng",
+  "dây chắn xếp hàng",
+  "cột dây kéo"
+ ],
+ "bench": [
+  "ghế dài",
+  "ghế băng",
+  "băng ghế"
+ ],
+ "bep-cui-gac-bep-hearth": [
+  "gác bếp",
+  "bếp củi gác bếp",
+  "bếp lửa nhà sàn"
+ ],
+ "bep-rom-straw-stove": [
+  "bếp rơm",
+  "bếp đun rơm",
+  "bếp đất ba ông táo"
+ ],
+ "betel-areca-lime-rock": [
+  "sự tích trầu cau",
+  "cây cau dây trầu",
+  "tảng đá vôi trầu cau"
+ ],
+ "betel-tray": [
+  "khay trầu cau",
+  "cơi trầu",
+  "mâm trầu cau"
+ ],
+ "bia-hoi-set": [
+  "bàn bia hơi",
+  "quán bia hơi",
+  "quán nhậu vỉa hè"
+ ],
+ "bicycle": [
+  "xe đạp",
+  "chiếc xe đạp"
+ ],
+ "big-moon": [
+  "trăng tròn",
+  "mặt trăng",
+  "ông trăng"
+ ],
+ "big-tree": [
+  "cây to",
+  "cây bàng",
+  "cây cổ thụ"
+ ],
+ "bike-rack": [
+  "giá để xe đạp",
+  "chỗ gửi xe đạp"
+ ],
+ "bike-repair": [
+  "tiệm sửa xe",
+  "chỗ vá xe",
+  "sửa xe vỉa hè"
+ ],
+ "bike-share-dock": [
+  "trạm xe đạp công cộng",
+  "trạm thuê xe đạp"
+ ],
+ "billboard": [
+  "biển quảng cáo",
+  "bảng quảng cáo",
+  "pa nô"
+ ],
+ "billiard-table": [
+  "bàn bi-a",
+  "bàn bida"
+ ],
+ "birch-tree": [
+  "cây bạch dương",
+  "cây phong trắng"
+ ],
+ "bird-bath": [
+  "bồn tắm chim",
+  "chậu nước cho chim"
+ ],
+ "bird-nest-tree": [
+  "cây có tổ chim",
+  "tổ chim",
+  "cây non có chim"
+ ],
+ "birdcage-stand": [
+  "lồng chim",
+  "lồng chim cảnh",
+  "cây treo lồng chim"
+ ],
+ "birthday-cake": [
+  "bánh sinh nhật",
+  "bánh kem",
+  "bánh gato"
+ ],
+ "birthday-table": [
+  "bàn tiệc sinh nhật",
+  "tiệc sinh nhật"
+ ],
+ "black-bear-scratching-tree": [
+  "gấu đen",
+  "con gấu",
+  "gấu ngựa cào cây"
+ ],
+ "blackboard": [
+  "bảng đen",
+  "tấm bảng",
+  "bảng phấn"
+ ],
+ "blinker-barrier": [
+  "rào chắn công trình",
+  "rào chắn sọc",
+  "barie công trường"
+ ],
+ "blue-water-drum-scoop": [
+  "thùng phuy nhựa xanh",
+  "thùng nước xanh và gáo",
+  "thùng nước nhà tắm"
+ ],
+ "bmx-bike-parked": [
+  "xe đạp bmx",
+  "xe đạp địa hình nhỏ",
+  "xe đạp biểu diễn"
+ ],
+ "board-game-table": [
+  "bàn cờ cá ngựa",
+  "bàn chơi cờ tối",
+  "bàn trò chơi"
+ ],
+ "boarding-stairs": [
+  "thang lên máy bay",
+  "cầu thang máy bay"
+ ],
+ "boat": [
+  "chiếc thuyền",
+  "thuyền",
+  "con thuyền"
+ ],
+ "boat-on-repair-trestles": [
+  "thuyền lên đà",
+  "thuyền sửa chữa",
+  "thuyền trên giàn kê"
+ ],
+ "bodhi-tree": [
+  "cây bồ đề",
+  "cội bồ đề"
+ ],
+ "bollard-chain": [
+  "cọc chắn có xích",
+  "trụ chắn xích",
+  "dãy cọc chắn"
+ ],
+ "bong-fish-well": [
+  "giếng cá bống",
+  "giếng nuôi cá bống",
+  "cá bống tấm cám"
+ ],
+ "bonsai": [
+  "cây cảnh",
+  "cây bonsai",
+  "chậu bonsai"
+ ],
+ "bonsai-bench": [
+  "kệ bonsai",
+  "giá cây cảnh bonsai",
+  "kệ ba chậu bonsai"
+ ],
+ "bookcase2": [
+  "tủ sách thấp",
+  "kệ thấp",
+  "tủ kệ"
+ ],
+ "bookshelf": [
+  "giá sách",
+  "kệ sách",
+  "tủ sách cao"
+ ],
+ "boss-desk": [
+  "bàn giám đốc",
+  "bàn làm việc sếp",
+  "bàn sếp"
+ ],
+ "bottled-water-dispenser": [
+  "cây nước bình úp",
+  "bình nước nóng lạnh",
+  "cây nước bình 20 lít"
+ ],
+ "bougainvillea-gate": [
+  "cổng hoa giấy",
+  "giàn hoa giấy"
+ ],
+ "bougainvillea-wall-cascade": [
+  "tường hoa giấy",
+  "hoa giấy rủ tường",
+  "thác hoa giấy"
+ ],
+ "boulder": [
+  "tảng đá",
+  "hòn đá to",
+  "tảng đá lớn"
+ ],
+ "boulder-scree-slope": [
+  "sườn núi đá vụn",
+  "dốc đá lở",
+  "sườn đá"
+ ],
+ "boxing-bag": [
+  "bao cát",
+  "bao đấm bốc"
+ ],
+ "boxing-ring": [
+  "sàn đấm bốc",
+  "võ đài",
+  "sàn boxing"
+ ],
+ "brain-coral-sea-fan": [
+  "san hô não",
+  "quạt biển",
+  "san hô quạt"
+ ],
+ "branching-coral-cluster": [
+  "san hô sừng hươu",
+  "cụm san hô nhánh",
+  "san hô nhiều màu"
+ ],
+ "brass-lanterns": [
+  "đèn lồng đồng",
+  "đèn đồng treo",
+  "đèn chợ phiên"
+ ],
+ "brass-orrery-side-table": [
+  "mô hình thái dương hệ cổ",
+  "mô hình hành tinh đồng",
+  "máy mô phỏng thiên văn"
+ ],
+ "brazier": [
+  "lò than",
+  "chậu than",
+  "lò sưởi than"
+ ],
+ "bread-basket": [
+  "mẹt bánh mì",
+  "rổ bánh mì",
+  "sạp bánh mì"
+ ],
+ "brick-building": [
+  "tòa nhà gạch đỏ",
+  "nhà gạch",
+  "tòa nhà gạch"
+ ],
+ "brick-laden-wheelbarrow": [
+  "xe cút kít chở gạch",
+  "xe rùa chở gạch",
+  "xe gạch"
+ ],
+ "brick-pallet-stack": [
+  "chồng gạch",
+  "pallet gạch",
+  "gạch xây"
+ ],
+ "bridge": [
+  "cầu gỗ",
+  "cây cầu",
+  "cầu vồng gỗ"
+ ],
+ "bridge-lamp-railing": [
+  "lan can cầu",
+  "thành cầu có đèn",
+  "cầu thành phố"
+ ],
+ "brocade-weaving-loom": [
+  "khung dệt thổ cẩm dân tộc",
+  "khung dệt hoa văn",
+  "khung dệt người dân tộc"
+ ],
+ "bronze-drum": [
+  "trống đồng",
+  "trống đồng đông sơn"
+ ],
+ "bronze-tripod-censer": [
+  "đỉnh đồng ba chân",
+  "lư hương đồng",
+  "vạc đồng"
+ ],
+ "bronze-urn": [
+  "đỉnh đồng",
+  "chum đồng",
+  "vạc đồng lớn"
+ ],
+ "brush-inkstone-table": [
+  "án thư",
+  "bàn viết thư pháp",
+  "bàn nghiên mực"
+ ],
+ "bubble-tea-shop-front": [
+  "mặt tiền tiệm trà sữa",
+  "cửa hàng trà sữa",
+  "tiệm trà sữa neon"
+ ],
+ "bubble-tea-stall": [
+  "quầy trà sữa",
+  "tiệm trà sữa",
+  "quán trà sữa"
+ ],
+ "buddha-statue": [
+  "tượng phật",
+  "tượng phật ngồi"
+ ],
+ "buffalo-grazing": [
+  "con trâu",
+  "trâu gặm cỏ",
+  "trâu nước"
+ ],
+ "buffalo-hay-sled": [
+  "xe quệt",
+  "xe quệt chở rơm",
+  "xe trượt trâu kéo"
+ ],
+ "buffalo-shed": [
+  "chuồng trâu",
+  "lều trâu"
+ ],
+ "bulletin-board": [
+  "bảng tin",
+  "bảng ghim",
+  "bảng thông báo"
+ ],
+ "bumper-car": [
+  "xe điện đụng",
+  "xe đụng",
+  "trò xe đụng"
+ ],
+ "bun-cha-grill": [
+  "bếp nướng bún chả",
+  "lò than bún chả",
+  "chả nướng"
+ ],
+ "bun-rieu-pot-stall": [
+  "hàng bún riêu",
+  "nồi bún riêu",
+  "quán bún riêu"
+ ],
+ "bunk-bed": [
+  "giường tầng",
+  "giường hai tầng"
+ ],
+ "burnt-out-campfire": [
+  "đống lửa tàn",
+  "tro bếp lửa trại",
+  "lửa trại tắt"
+ ],
+ "bus": [
+  "xe buýt",
+  "xe bus"
+ ],
+ "bus-shelter-bench": [
+  "nhà chờ xe buýt",
+  "mái chờ xe buýt"
+ ],
+ "bus-station-gate": [
+  "cổng bến xe",
+  "bến xe khách",
+  "cổng bến xe khách"
+ ],
+ "bus-stop": [
+  "trạm xe buýt",
+  "điểm dừng xe buýt",
+  "trạm dừng"
+ ],
+ "bus-stop-route-pole": [
+  "cột điểm dừng xe buýt",
+  "biển điểm dừng xe buýt",
+  "cột biển xe buýt"
+ ],
+ "bush": [
+  "bụi cây",
+  "bụi rậm",
+  "lùm cây"
+ ],
+ "but-apparition-cloud-lotus": [
+  "bụt hiện lên",
+  "đám mây ngũ sắc",
+  "tòa sen bụt"
+ ],
+ "butcher-table": [
+  "sạp thịt",
+  "bàn thịt",
+  "sạp hàng thịt"
+ ],
+ "butsudan-altar": [
+  "bàn thờ phật nhật",
+  "tủ thờ butsudan",
+  "bàn thờ gia đình nhật"
+ ],
+ "ca-kho-clay-pot-coals": [
+  "nồi cá kho",
+  "cá kho tộ",
+  "niêu cá kho"
+ ],
+ "cable-suspension-footbridge": [
+  "cầu treo dây cáp",
+  "cầu treo dân sinh",
+  "cầu treo"
+ ],
+ "cactus": [
+  "cây xương rồng",
+  "xương rồng"
+ ],
+ "cafe-table": [
+  "bàn cà phê",
+  "bàn cà phê ngoài trời",
+  "quán cà phê vỉa hè"
+ ],
+ "cafe-terrace-fairy-lights": [
+  "quán cà phê đèn dây",
+  "sân cà phê vỉa hè",
+  "quán cà phê hiên"
+ ],
+ "cage": [
+  "cái lồng",
+  "lồng sắt",
+  "cũi sắt"
+ ],
+ "caged-balcony-plants": [
+  "ban công chuồng cọp",
+  "ban công khung sắt",
+  "chuồng cọp"
+ ],
+ "cake-decorating-table": [
+  "bàn trang trí bánh kem",
+  "bàn làm bánh",
+  "bàn bắt kem"
+ ],
+ "calligraphy-table": [
+  "bàn thư pháp",
+  "bàn viết câu đối",
+  "bàn ông đồ viết chữ"
+ ],
+ "camel-saddle-bags": [
+  "yên lạc đà",
+  "túi hành lý lạc đà"
+ ],
+ "camp-chair": [
+  "ghế xếp dã ngoại",
+  "ghế cắm trại",
+  "ghế xếp"
+ ],
+ "camp-chairs-cooler": [
+  "đôi ghế cắm trại",
+  "ghế dã ngoại và thùng đá",
+  "góc cắm trại"
+ ],
+ "camper-van": [
+  "xe cắm trại",
+  "xe nhà di động",
+  "xe caravan"
+ ],
+ "campfire": [
+  "đống lửa trại",
+  "lửa trại",
+  "đống lửa"
+ ],
+ "candelabra": [
+  "giá nến",
+  "chân nến sắt",
+  "cây nến nhiều ngọn"
+ ],
+ "candlelit-dinner-table": [
+  "bữa tối dưới nến",
+  "bàn ăn lãng mạn",
+  "bàn ăn tối hai người"
+ ],
+ "candy-cane": [
+  "kẹo gậy khổng lồ",
+  "kẹo gậy giáng sinh"
+ ],
+ "candy-counter": [
+  "quầy kẹo",
+  "hũ kẹo",
+  "tiệm kẹo"
+ ],
+ "cannon": [
+  "khẩu thần công",
+  "khẩu pháo",
+  "đại bác"
+ ],
+ "canoe": [
+  "xuồng độc mộc",
+  "ca nô gỗ",
+  "xuồng dài"
+ ],
+ "canteen-serving-counter": [
+  "quầy chia cơm",
+  "quầy cơm căng tin",
+  "quầy phát cơm"
+ ],
+ "canteen-table": [
+  "bàn căng tin",
+  "bàn ăn căng tin",
+  "nhà ăn tập thể"
+ ],
+ "canyon-wall-strata": [
+  "vách hẻm núi",
+  "hẻm núi đá đỏ",
+  "vách đá nhiều lớp"
+ ],
+ "cao-thi-proclamation-board": [
+  "bảng cáo thị",
+  "cáo thị nhà vua",
+  "bảng yết thị"
+ ],
+ "car": [
+  "ô tô",
+  "xe hơi",
+  "chiếc ô tô"
+ ],
+ "car-ferry": [
+  "phà",
+  "bến phà",
+  "phà chở xe"
+ ],
+ "car-lift": [
+  "cầu nâng ô tô",
+  "tiệm sửa ô tô",
+  "gara ô tô"
+ ],
+ "car-wash-bay": [
+  "tiệm rửa xe",
+  "chỗ rửa xe",
+  "rửa xe máy"
+ ],
+ "cargo-ship": [
+  "tàu chở hàng",
+  "tàu hàng",
+  "tàu container"
+ ],
+ "carousel": [
+  "vòng quay ngựa gỗ",
+  "đu quay ngựa",
+  "ngựa gỗ xoay"
+ ],
+ "carousel-horse-pole": [
+  "ngựa gỗ đu quay",
+  "con ngựa vòng quay",
+  "ngựa cột vàng"
+ ],
+ "carp-dragon-gate-falls": [
+  "cá chép vượt vũ môn",
+  "thác vũ môn",
+  "cá vượt long môn"
+ ],
+ "carp-lantern": [
+  "đèn cá chép",
+  "đèn lồng cá chép"
+ ],
+ "carp-spout-fountain": [
+  "đài phun nước cá chép",
+  "cá chép hóa rồng"
+ ],
+ "carpet-pile": [
+  "đống thảm",
+  "chồng thảm cuộn",
+  "hàng thảm"
+ ],
+ "carrying-baskets": [
+  "đôi quang gánh",
+  "gánh hàng",
+  "đôi quang"
+ ],
+ "cart": [
+  "xe kéo",
+  "xe đẩy",
+  "xe kéo hàng"
+ ],
+ "carved-dragon-screen": [
+  "bình phong",
+  "bình phong chạm rồng",
+  "bình phong gỗ"
+ ],
+ "carved-wardrobe": [
+  "tủ quần áo gỗ chạm",
+  "tủ áo gỗ",
+  "tủ gương"
+ ],
+ "carved-wood-sofa": [
+  "trường kỷ",
+  "bộ bàn ghế gỗ chạm",
+  "sập gụ"
+ ],
+ "cash-desk": [
+  "quầy thu ngân",
+  "quầy tính tiền"
+ ],
+ "cash-register": [
+  "máy tính tiền",
+  "két tiền"
+ ],
+ "cassava-patch": [
+  "ruộng sắn",
+  "cây sắn",
+  "khoai mì"
+ ],
+ "castle-tower": [
+  "tháp lâu đài",
+  "tháp canh lâu đài"
+ ],
+ "cat-on-wall": [
+  "con mèo trên tường",
+  "mèo ngồi bờ tường",
+  "chú mèo"
+ ],
+ "cat-tree": [
+  "cây cào móng mèo",
+  "nhà cây cho mèo"
+ ],
+ "catapult": [
+  "máy bắn đá",
+  "máy phóng đá"
+ ],
+ "cauldron": [
+  "vạc phù thủy",
+  "nồi phù thủy",
+  "vạc thuốc"
+ ],
+ "cave-mouth": [
+  "cửa hang",
+  "hang đá",
+  "miệng hang đá"
+ ],
+ "cave-stalagmite-cluster": [
+  "măng đá",
+  "cụm măng đá",
+  "nhũ đá"
+ ],
+ "cay-neu-pole": [
+  "cây nêu",
+  "cây nêu ngày tết"
+ ],
+ "ceiling-fan": [
+  "quạt trần",
+  "cái quạt trần"
+ ],
+ "cello-violin-music-stand": [
+  "đàn cello",
+  "đàn vĩ cầm",
+  "góc nhạc cụ dây"
+ ],
+ "cement-mixer": [
+  "máy trộn bê tông",
+  "máy trộn xi măng"
+ ],
+ "cemetery-gate-fence": [
+  "cổng nghĩa trang",
+  "cổng nghĩa địa",
+  "hàng rào nghĩa trang"
+ ],
+ "ceramics-display-cabinet": [
+  "tủ trưng bày gốm cổ",
+  "tủ gốm bảo tàng",
+  "tủ kính đồ gốm"
+ ],
+ "certificate-wall": [
+  "tường giấy khen",
+  "giấy khen treo tường",
+  "bằng khen"
+ ],
+ "chabudai": [
+  "bàn trà nhật",
+  "bàn thấp kiểu nhật",
+  "bàn chabudai"
+ ],
+ "chair": [
+  "cái ghế",
+  "ghế",
+  "ghế tựa"
+ ],
+ "chalk-menu-board": [
+  "bảng menu phấn",
+  "bảng thực đơn quán cà phê",
+  "bảng đen thực đơn"
+ ],
+ "champagne-tower": [
+  "tháp ly sâm panh",
+  "tháp rượu sâm panh"
+ ],
+ "chan-tinh-python-cave": [
+  "hang chằn tinh",
+  "hang trăn tinh",
+  "hang quái vật"
+ ],
+ "changing-table": [
+  "bàn thay tã",
+  "bàn thay bỉm"
+ ],
+ "channel-buoy": [
+  "phao tiêu",
+  "phao báo luồng",
+  "cái phao"
+ ],
+ "chariot": [
+  "chiến xa",
+  "xe ngựa chiến",
+  "cỗ xe chiến"
+ ],
+ "charity-kitchen-pot-row": [
+  "bếp ăn từ thiện",
+  "nồi cơm từ thiện",
+  "bếp nấu cơm từ thiện"
+ ],
+ "che-counter": [
+  "quầy chè",
+  "hàng chè",
+  "quán chè"
+ ],
+ "check-in-desk": [
+  "quầy check-in",
+  "quầy làm thủ tục sân bay",
+  "quầy ký gửi hành lý"
+ ],
+ "checkin-counter": [
+  "quầy làm thủ tục",
+  "quầy thủ tục bay",
+  "bàn làm thủ tục"
+ ],
+ "checkout-belt-scanner": [
+  "băng chuyền tính tiền",
+  "máy quét mã vạch",
+  "làn thanh toán"
+ ],
+ "chemistry-demo-bench": [
+  "bàn thí nghiệm hóa học",
+  "đèn cồn",
+  "bàn hóa học trường"
+ ],
+ "cherry-blossom": [
+  "cây hoa anh đào",
+  "hoa anh đào",
+  "cây anh đào"
+ ],
+ "chess-club-clock-table": [
+  "bàn cờ vua",
+  "câu lạc bộ cờ vua",
+  "đồng hồ đánh cờ"
+ ],
+ "chess-table": [
+  "bàn cờ tướng",
+  "bàn đá cờ tướng",
+  "cờ tướng gốc cây"
+ ],
+ "chest": [
+  "cái rương",
+  "rương gỗ",
+  "hòm gỗ"
+ ],
+ "chicken-cage-bicycle": [
+  "xe đạp chở gà",
+  "xe đạp chở lồng gà",
+  "xe thồ gà"
+ ],
+ "chicken-coop": [
+  "lồng gà",
+  "bu gà",
+  "lồng tre nhốt gà"
+ ],
+ "chicken-coop-house": [
+  "chuồng gà",
+  "chuồng gà gỗ",
+  "nhà gà"
+ ],
+ "chicken-feeder": [
+  "đàn gà",
+  "gà mổ thóc",
+  "máng thức ăn gà"
+ ],
+ "choir-risers": [
+  "bục hợp xướng",
+  "bục dàn đồng ca",
+  "bậc hợp xướng"
+ ],
+ "chong-tre-family-meal": [
+  "bữa cơm trên chõng tre",
+  "cơm chiều ngoài sân",
+  "mâm cơm chõng tre"
+ ],
+ "chopping-block": [
+  "gốc chặt củi",
+  "thớt bổ củi",
+  "rìu cắm gốc cây"
+ ],
+ "christmas-tree": [
+  "cây thông noel",
+  "cây thông giáng sinh"
+ ],
+ "christmas-wreath": [
+  "vòng hoa giáng sinh",
+  "vòng nguyệt quế noel"
+ ],
+ "chrysanthemum-pot-pair": [
+  "đôi chậu cúc",
+  "chậu cúc đại đóa",
+  "cúc vàng tết"
+ ],
+ "church": [
+  "nhà thờ",
+  "nhà thờ làng",
+  "nhà thờ nhỏ"
+ ],
+ "church-altar": [
+  "bàn thờ nhà thờ",
+  "bàn thánh",
+  "bệ thờ thánh giá"
+ ],
+ "church-bell": [
+  "chuông nhà thờ",
+  "quả chuông đồng",
+  "chuông đồng lớn"
+ ],
+ "church-chancel-stained-glass": [
+  "cung thánh",
+  "gian cung thánh nhà thờ",
+  "bàn thờ kính màu"
+ ],
+ "church-pew": [
+  "ghế nhà thờ",
+  "hàng ghế nhà thờ"
+ ],
+ "church-pew-rows": [
+  "lòng nhà thờ",
+  "dãy ghế nhà thờ",
+  "gian giữa nhà thờ"
+ ],
+ "church-pipe-organ": [
+  "đàn ống",
+  "đàn organ nhà thờ",
+  "đại phong cầm"
+ ],
+ "cinema-seat-row": [
+  "ghế rạp phim",
+  "dãy ghế nhung đỏ",
+  "hàng ghế rạp chiếu"
+ ],
+ "circus-tent": [
+  "lều xiếc",
+  "rạp xiếc",
+  "lều rạp xiếc"
+ ],
+ "circus-wagon": [
+  "xe gánh hát rong",
+  "xe ngựa gánh xiếc",
+  "toa xe xiếc"
+ ],
+ "citadel-gate-tower": [
+  "cổng thành",
+  "cửa thành",
+  "cổng thành cổ"
+ ],
+ "citroen-traction-avant": [
+  "xe citroën cổ",
+  "xe hơi cổ hà nội",
+  "xe con cóc"
+ ],
+ "city-map-board": [
+  "bảng bản đồ",
+  "bản đồ chỉ dẫn",
+  "bảng chỉ đường"
+ ],
+ "city-wall": [
+  "tường thành",
+  "bức tường thành",
+  "thành lũy"
+ ],
+ "classroom-desks": [
+  "dãy bàn học",
+  "bàn ghế lớp học",
+  "bàn học sinh"
+ ],
+ "claw-machine": [
+  "máy gắp thú",
+  "máy gắp gấu bông"
+ ],
+ "clay-modelling-stand": [
+  "bàn nặn tượng",
+  "tượng đất sét",
+  "giá nặn đất"
+ ],
+ "clay-pot-drying-yard": [
+  "sân phơi gốm",
+  "sân phơi nồi đất",
+  "gốm phơi"
+ ],
+ "clay-stove": [
+  "bếp lò đất",
+  "bếp lò",
+  "lò than đất"
+ ],
+ "cliff": [
+  "vách đá",
+  "mỏm đá",
+  "bờ vực"
+ ],
+ "climbing-dome": [
+  "khung leo trèo",
+  "khung leo vòm",
+  "đồ chơi leo trèo"
+ ],
+ "clock-tower": [
+  "tháp đồng hồ",
+  "đồng hồ tháp"
+ ],
+ "clothes-rack": [
+  "giá treo quần áo",
+  "sào phơi đồ",
+  "móc treo đồ"
+ ],
+ "clothesline": [
+  "dây phơi đồ",
+  "dây phơi quần áo",
+  "dây phơi"
+ ],
+ "cloud-castle": [
+  "lâu đài trên mây",
+  "cung điện trên mây"
+ ],
+ "club-entrance-neon": [
+  "cửa vũ trường",
+  "hộp đêm",
+  "lối vào bar"
+ ],
+ "coach-bus-door": [
+  "xe khách giường nằm",
+  "xe khách",
+  "cửa xe khách"
+ ],
+ "coal-stove": [
+  "bếp than tổ ong",
+  "bếp than",
+  "bếp tổ ong"
+ ],
+ "coat-hooks": [
+  "móc treo áo",
+  "móc áo treo tường"
+ ],
+ "coat-hooks-wall": [
+  "móc treo nón lá",
+  "móc treo đồ cạnh cửa",
+  "móc nón"
+ ],
+ "coat-stand": [
+  "cây treo áo",
+  "giá treo áo mũ",
+  "cây treo đồ"
+ ],
+ "cobweb-corner": [
+  "mạng nhện",
+  "góc mạng nhện",
+  "mạng nhện giăng"
+ ],
+ "coconut-cart": [
+  "xe dừa",
+  "xe bán dừa",
+  "xe dừa tươi"
+ ],
+ "coconut-leaf-beach-hut": [
+  "chòi lá dừa",
+  "chòi bãi biển",
+  "lều lá dừa"
+ ],
+ "coconut-tree": [
+  "cây dừa",
+  "cây dừa nghiêng",
+  "hàng dừa"
+ ],
+ "coffee-bushes-ripe": [
+  "cây cà phê",
+  "vườn cà phê",
+  "cà phê chín đỏ"
+ ],
+ "coffee-corner": [
+  "góc cà phê văn phòng",
+  "góc pha cà phê",
+  "máy pha cà phê văn phòng"
+ ],
+ "coffee-machine-counter": [
+  "quầy pha chế",
+  "quầy cà phê",
+  "quầy barista"
+ ],
+ "coffin": [
+  "quan tài",
+  "cỗ quan tài",
+  "áo quan"
+ ],
+ "coffin-lid-ajar": [
+  "quan tài hé nắp",
+  "nắp quan tài hé mở",
+  "quan tài ma"
+ ],
+ "coin-jar": [
+  "hũ tiền",
+  "hũ tiết kiệm",
+  "lọ tiền xu"
+ ],
+ "colonial-house": [
+  "biệt thự pháp",
+  "biệt thự kiểu pháp",
+  "nhà tây cổ"
+ ],
+ "colosseum-arch": [
+  "đấu trường la mã",
+  "vòm đấu trường",
+  "đấu trường cổ"
+ ],
+ "communal-house": [
+  "đình làng",
+  "ngôi đình",
+  "sân đình"
+ ],
+ "computer": [
+  "máy vi tính",
+  "máy tính bàn",
+  "bàn máy tính",
+  "máy tính"
+ ],
+ "concert-truss-stage": [
+  "sân khấu ngoài trời",
+  "sân khấu sự kiện",
+  "sân khấu ca nhạc"
+ ],
+ "conference-tv-stand": [
+  "màn hình họp trực tuyến",
+  "tivi phòng họp",
+  "màn hình gọi video"
+ ],
+ "confetti-cannon": [
+  "pháo giấy",
+  "pháo kim tuyến",
+  "súng bắn pháo giấy"
+ ],
+ "cong-chieng-gong-rack": [
+  "cồng chiêng tây nguyên",
+  "giàn cồng chiêng",
+  "bộ cồng chiêng"
+ ],
+ "conical-hat-stall": [
+  "sạp nón lá",
+  "hàng nón lá",
+  "quầy nón lá"
+ ],
+ "construction-hoarding": [
+  "hàng rào tôn công trường",
+  "tường tôn công trình",
+  "rào tôn xanh"
+ ],
+ "container-stack": [
+  "chồng container",
+  "bãi container",
+  "công-ten-nơ"
+ ],
+ "control-tower": [
+  "tháp kiểm soát không lưu",
+  "đài kiểm soát sân bay"
+ ],
+ "convenience-shelf": [
+  "kệ hàng tạp hóa",
+  "tạp hóa",
+  "kệ siêu thị mini"
+ ],
+ "conveyor-belt-line": [
+  "băng chuyền nhà máy",
+  "dây chuyền băng tải",
+  "băng tải con lăn"
+ ],
+ "cooking-fire-pot": [
+  "nồi nấu trên kiềng",
+  "nồi treo trên lửa",
+  "nồi nấu ngoài trời"
+ ],
+ "cooler-box": [
+  "thùng đá",
+  "thùng giữ lạnh",
+  "thùng đá dã ngoại"
+ ],
+ "cooler-wall-glass-doors": [
+  "dãy tủ mát cửa kính",
+  "tủ mát siêu thị",
+  "tủ lạnh cửa kính"
+ ],
+ "coral-reef": [
+  "rạn san hô",
+  "san hô",
+  "đáy biển san hô"
+ ],
+ "corn-brazier": [
+  "bếp nướng ngô",
+  "ngô nướng",
+  "bắp nướng"
+ ],
+ "corn-crib": [
+  "bắp ngô treo hiên",
+  "ngô phơi trên gác",
+  "chùm ngô treo"
+ ],
+ "corn-drying-eave": [
+  "hiên treo ngô",
+  "mái hiên nhà sàn treo bắp",
+  "ngô treo hiên nhà sàn"
+ ],
+ "corn-field": [
+  "ruộng ngô",
+  "nương ngô",
+  "cánh đồng bắp"
+ ],
+ "cottage": [
+  "nhà tranh châu âu",
+  "căn nhà nhỏ",
+  "nhà gỗ ống khói"
+ ],
+ "cotton-candy-cart": [
+  "xe kẹo bông",
+  "kẹo bông gòn",
+  "xe kẹo bông gòn"
+ ],
+ "countdown-board": [
+  "bảng đếm ngược",
+  "bảng đếm ngược năm mới",
+  "màn hình đếm ngược"
+ ],
+ "counter": [
+  "cái quầy",
+  "quầy",
+  "quầy hàng"
+ ],
+ "cow-resting": [
+  "con bò nằm",
+  "bò vàng",
+  "bò nằm nghỉ"
+ ],
+ "crab-pots": [
+  "lồng bẫy cua",
+  "lờ bắt cua",
+  "chồng lồng cua"
+ ],
+ "crab-shells-patch": [
+  "con cua biển",
+  "cua và vỏ sò",
+  "vỏ sò bãi biển"
+ ],
+ "cradle": [
+  "cái nôi",
+  "nôi em bé",
+  "nôi gỗ"
+ ],
+ "crane-mast-base": [
+  "chân cần cẩu tháp",
+  "thân cẩu tháp",
+  "móng cần cẩu"
+ ],
+ "crane-on-tortoise": [
+  "hạc đứng trên lưng rùa",
+  "hạc đồng",
+  "đôi hạc thờ"
+ ],
+ "crape-myrtle-tree": [
+  "cây bằng lăng tím",
+  "bằng lăng nở hoa",
+  "cây bằng lăng thân loang"
+ ],
+ "crates": [
+  "chồng thùng gỗ",
+  "két gỗ",
+  "thùng gỗ xếp chồng"
+ ],
+ "creaky-armoire": [
+  "tủ ma",
+  "tủ áo cũ kẽo kẹt",
+  "tủ cũ tự mở"
+ ],
+ "creaky-closet-door": [
+  "cửa tủ kẽo kẹt",
+  "tủ quần áo hé cửa",
+  "cửa tủ áo hé mở"
+ ],
+ "crocodile-on-riverbank": [
+  "cá sấu",
+  "con cá sấu",
+  "cá sấu bờ sông"
+ ],
+ "crooked-gravestones": [
+  "bia mộ xiêu vẹo",
+  "nghĩa địa cũ",
+  "ngôi mộ cổ"
+ ],
+ "crosswalk-sign": [
+  "biển báo người đi bộ",
+  "biển qua đường",
+  "biển vạch kẻ đường"
+ ],
+ "crow-perch-tree": [
+  "cây khô có quạ",
+  "cây chết đầy quạ",
+  "cành khô quạ đậu"
+ ],
+ "crows-nest": [
+  "chòi canh cột buồm",
+  "đài quan sát trên tàu",
+  "cột buồm có chòi"
+ ],
+ "crt-tv-cabinet": [
+  "tivi đời cũ",
+  "tivi cũ",
+  "tivi bóng đèn hình"
+ ],
+ "crypt-mausoleum": [
+  "lăng mộ cổ",
+  "hầm mộ",
+  "lăng mộ đá"
+ ],
+ "crystal-ball": [
+  "quả cầu pha lê",
+  "quả cầu tiên tri",
+  "quả cầu bói toán"
+ ],
+ "crystal-cluster": [
+  "cụm pha lê",
+  "khối pha lê phát sáng",
+  "cụm tinh thể"
+ ],
+ "csgt-checkpoint-tent": [
+  "chốt csgt",
+  "lều cảnh sát giao thông",
+  "chốt kiểm tra giao thông"
+ ],
+ "cuoi-moon-banyan": [
+  "chú cuội cây đa",
+  "cây đa cung trăng",
+  "chú cuội ngồi gốc cây đa"
+ ],
+ "curbside-trash-bins": [
+  "thùng rác có bánh",
+  "thùng rác lề đường",
+  "hai thùng rác"
+ ],
+ "cushion-sofa": [
+  "ghế sofa",
+  "sofa nỉ",
+  "ghế sofa đôi"
+ ],
+ "cyclo": [
+  "xích lô",
+  "xe xích lô"
+ ],
+ "cypress-tree": [
+  "cây bách",
+  "cây trắc bách",
+  "cây tùng bách"
+ ],
+ "dam-gio-long-table": [
+  "mâm cỗ đám giỗ",
+  "cỗ giỗ",
+  "bàn tiệc đám giỗ"
+ ],
+ "dam-spillway-gates": [
+  "đập tràn",
+  "cửa xả đập",
+  "đập thủy điện"
+ ],
+ "dance-arcade-machine": [
+  "máy nhảy",
+  "máy nhảy điện tử",
+  "máy dance"
+ ],
+ "dart-board": [
+  "bảng phi tiêu",
+  "bia phi tiêu",
+  "phi tiêu"
+ ],
+ "day-thang-offering-tray": [
+  "mâm cúng đầy tháng",
+  "cúng đầy tháng",
+  "lễ đầy tháng"
+ ],
+ "dead-tree": [
+  "cây khô",
+  "cây chết",
+  "cây trụi lá"
+ ],
+ "deck-chair": [
+  "ghế nằm",
+  "ghế bố",
+  "ghế nằm bãi biển"
+ ],
+ "deer-pair-at-stream": [
+  "đôi hươu",
+  "hươu nai bên suối",
+  "con nai"
+ ],
+ "defendant-dock": [
+  "vành móng ngựa tòa án",
+  "bục bị cáo",
+  "chỗ đứng bị cáo"
+ ],
+ "delivery-scooter": [
+  "xe máy giao hàng",
+  "xe shipper",
+  "xe giao đồ ăn"
+ ],
+ "delivery-van": [
+  "xe tải giao hàng",
+  "xe van giao hàng",
+  "xe tải nhỏ"
+ ],
+ "dentist-chair": [
+  "ghế nha sĩ",
+  "ghế nha khoa",
+  "phòng khám răng"
+ ],
+ "departure-board": [
+  "bảng giờ tàu",
+  "bảng giờ khởi hành",
+  "bảng lịch chuyến"
+ ],
+ "desert-cactus-cluster": [
+  "cụm xương rồng sa mạc",
+  "xương rồng khổng lồ",
+  "bụi xương rồng"
+ ],
+ "desk": [
+  "bàn làm việc",
+  "bàn học",
+  "bàn viết"
+ ],
+ "desk-pc-dual": [
+  "bàn làm việc hai màn hình",
+  "bàn máy tính văn phòng"
+ ],
+ "desk-printer": [
+  "máy in",
+  "máy in văn phòng",
+  "máy in laser"
+ ],
+ "diesel-locomotive-front": [
+  "đầu máy tàu hỏa",
+  "đầu tàu",
+  "tàu hỏa"
+ ],
+ "dike-road": [
+  "bờ đê",
+  "con đê",
+  "đường đê"
+ ],
+ "diner-booth": [
+  "bàn ghế quán ăn mỹ",
+  "ghế băng quán ăn",
+  "bàn quán diner"
+ ],
+ "dining-set": [
+  "bộ bàn ăn",
+  "bàn ăn gia đình",
+  "bàn ăn hai ghế"
+ ],
+ "dining-table": [
+  "bàn ăn",
+  "mâm cơm",
+  "bàn ăn đầy món"
+ ],
+ "dinosaur-skeleton-display": [
+  "bộ xương khủng long",
+  "hóa thạch khủng long",
+  "xương khủng long bạo chúa"
+ ],
+ "dish-cupboard": [
+  "chạn bát",
+  "tủ chạn",
+  "chạn gỗ"
+ ],
+ "dish-rack": [
+  "giá úp bát",
+  "rổ úp bát",
+  "kệ chén"
+ ],
+ "dish-washing-water-tank": [
+  "bể nước rửa bát",
+  "rửa bát ngoài sân",
+  "bể nước sân"
+ ],
+ "display-case": [
+  "tủ kính trưng bày",
+  "tủ kính",
+  "quầy trang sức"
+ ],
+ "diver-helmet-relic": [
+  "mũ lặn cổ",
+  "mũ thợ lặn đồng",
+  "mũ lặn biển sâu"
+ ],
+ "diving-board-springy": [
+  "ván nhảy cầu",
+  "cầu nhảy bể bơi",
+  "ván nhún"
+ ],
+ "dj-turntable-booth": [
+  "bàn dj",
+  "bàn mix nhạc",
+  "dàn dj"
+ ],
+ "doctor-desk": [
+  "bàn bác sĩ",
+  "bàn khám bệnh",
+  "phòng khám"
+ ],
+ "dog-bed": [
+  "ổ chó",
+  "nệm thú cưng",
+  "ổ nằm cho chó"
+ ],
+ "dog-house": [
+  "chuồng chó",
+  "nhà chó",
+  "cũi chó"
+ ],
+ "dog-sleeping-doorstep": [
+  "con chó nằm ngủ",
+  "chó nằm bậc cửa",
+  "chó ngủ trước cửa"
+ ],
+ "dome-tent": [
+  "lều cắm trại",
+  "lều mái vòm",
+  "túp lều"
+ ],
+ "dong-son-drum-stand": [
+  "trống đồng trên giá",
+  "trống đồng cổ",
+  "giá trống đồng"
+ ],
+ "door": [
+  "cánh cửa",
+  "cửa",
+  "cửa ra vào"
+ ],
+ "door-slipper-pile": [
+  "đống dép trước cửa",
+  "dép tông",
+  "dép lê trước cửa"
+ ],
+ "dorm-iron-bunk-row": [
+  "giường tầng ký túc xá",
+  "giường sắt ký túc xá",
+  "phòng ký túc xá"
+ ],
+ "dorm-wash-trough": [
+  "bồn rửa ký túc xá",
+  "máng rửa mặt chung",
+  "nhà vệ sinh tập thể"
+ ],
+ "double-happiness-backdrop": [
+  "phông cưới chữ hỷ",
+  "phông chữ song hỷ",
+  "chữ hỷ"
+ ],
+ "dragon-bed-dais": [
+  "long sàng",
+  "sập rồng",
+  "giường rồng"
+ ],
+ "dragon-boat": [
+  "thuyền rồng",
+  "thuyền đầu rồng"
+ ],
+ "dragon-dance": [
+  "đầu lân",
+  "múa lân",
+  "đầu sư tử múa lân"
+ ],
+ "dragon-egg-hatching": [
+  "trứng rồng nở",
+  "quả trứng rồng",
+  "trứng rồng"
+ ],
+ "dragon-fruit-poles": [
+  "vườn thanh long",
+  "trụ thanh long",
+  "cây thanh long"
+ ],
+ "dragon-kiln-slope": [
+  "lò gốm long",
+  "lò gốm bầu",
+  "lò rồng nung gốm"
+ ],
+ "dragon-king-coral-gate": [
+  "cổng thủy cung",
+  "cổng long vương",
+  "cổng cung điện dưới biển"
+ ],
+ "dragon-nest": [
+  "tổ rồng",
+  "ổ rồng",
+  "tổ rồng đầy vàng"
+ ],
+ "dragon-pillar": [
+  "cột rồng",
+  "cột rồng cuốn",
+  "cột rồng vàng"
+ ],
+ "dragon-statue": [
+  "tượng rồng",
+  "tượng rồng đá",
+  "rồng đá"
+ ],
+ "dragonfly-reeds": [
+  "chuồn chuồn bụi sậy",
+  "chuồn chuồn",
+  "bụi cỏ nến ven ao"
+ ],
+ "drawbridge": [
+  "cầu treo lâu đài",
+  "cầu kéo",
+  "cổng cầu kéo"
+ ],
+ "dresser": [
+  "tủ ngăn kéo",
+  "tủ com mốt",
+  "tủ đựng đồ"
+ ],
+ "dressing-table": [
+  "bàn trang điểm",
+  "bàn phấn",
+  "bàn gương trang điểm"
+ ],
+ "driftwood": [
+  "khúc gỗ trôi dạt",
+  "gỗ lũa",
+  "khúc củi trôi"
+ ],
+ "drinking-fountain": [
+  "vòi nước uống công cộng",
+  "vòi uống nước"
+ ],
+ "drinks-fridge": [
+  "tủ mát",
+  "tủ mát nước ngọt",
+  "tủ lạnh đồ uống"
+ ],
+ "drought-cracked-field": [
+  "ruộng nứt nẻ",
+  "đồng khô hạn",
+  "ruộng hạn hán"
+ ],
+ "drought-dry-well": [
+  "giếng cạn",
+  "giếng khô",
+  "giếng cạn nước"
+ ],
+ "drum-kit": [
+  "bộ trống",
+  "dàn trống",
+  "trống jazz"
+ ],
+ "drying-yard": [
+  "sân phơi thóc",
+  "sân phơi lúa",
+  "sân thóc"
+ ],
+ "duck-flock": [
+  "đàn vịt",
+  "bầy vịt",
+  "vịt đi hàng"
+ ],
+ "duck-pen": [
+  "chuồng vịt",
+  "quây vịt",
+  "rào vịt"
+ ],
+ "duck-pond": [
+  "ao vịt",
+  "ao làng",
+  "cái ao"
+ ],
+ "dumpling-making-table": [
+  "bàn gói bánh",
+  "gói bánh bột lọc",
+  "nặn sủi cảo"
+ ],
+ "durian-tree": [
+  "cây sầu riêng",
+  "vườn sầu riêng"
+ ],
+ "dust-devil-swirl": [
+  "lốc bụi",
+  "cơn lốc xoáy bụi",
+  "gió lốc"
+ ],
+ "e-scooter": [
+  "xe trượt điện",
+  "xe scooter điện",
+  "xe điện đứng"
+ ],
+ "eagle-on-a-crag": [
+  "đại bàng",
+  "chim đại bàng",
+  "đại bàng trên mỏm đá"
+ ],
+ "earth-mound-grave": [
+  "mộ đất",
+  "nấm mộ",
+  "ngôi mộ"
+ ],
+ "easel": [
+  "giá vẽ",
+  "khung vẽ",
+  "giá vẽ tranh"
+ ],
+ "edict-tray-pedestal": [
+  "khay đựng chiếu chỉ",
+  "chiếu chỉ",
+  "sắc phong"
+ ],
+ "egg-tray-stack": [
+  "khay trứng",
+  "chồng khay trứng",
+  "sạp trứng"
+ ],
+ "egret-flock-in-paddy": [
+  "đàn cò trắng",
+  "cò trắng",
+  "cò lội ruộng"
+ ],
+ "electric-box-posters": [
+  "tủ điện đường phố",
+  "tủ điện dán quảng cáo",
+  "hộp điện"
+ ],
+ "electric-pole": [
+  "cột điện",
+  "cột điện dây chằng chịt",
+  "dây điện"
+ ],
+ "electric-rice-cooker": [
+  "nồi cơm điện",
+  "nồi cơm"
+ ],
+ "electric-substation": [
+  "trạm biến áp",
+  "trạm điện",
+  "máy biến áp"
+ ],
+ "elephant-with-howdah": [
+  "con voi",
+  "voi có bành",
+  "voi chiến"
+ ],
+ "elevator": [
+  "thang máy",
+  "cửa thang máy"
+ ],
+ "ema-rack": [
+  "giá treo thẻ ước",
+  "thẻ cầu nguyện",
+  "thẻ ema"
+ ],
+ "enchanted-spring": [
+  "suối thần",
+  "suối nước thần",
+  "mạch nước thần"
+ ],
+ "ergonomic-kids-study-desk": [
+  "bàn học chống gù",
+  "bàn học trẻ em",
+  "bàn học chống cận"
+ ],
+ "eroded-riverbank-roots": [
+  "bờ sông sạt lở",
+  "bờ sông lở",
+  "rễ cây lộ bờ sông"
+ ],
+ "escalator": [
+  "thang cuốn",
+  "cầu thang cuốn"
+ ],
+ "euro-house": [
+  "nhà phố châu âu",
+  "nhà cổ châu âu",
+  "nhà phố cổ"
+ ],
+ "exam-booth": [
+  "lều thi",
+  "buồng thi",
+  "ô thi hương"
+ ],
+ "exam-tent-cot": [
+  "lều chõng",
+  "lều chõng đi thi",
+  "lều thi cử"
+ ],
+ "excavator": [
+  "máy xúc",
+  "máy đào",
+  "máy múc"
+ ],
+ "exercise-bike": [
+  "xe đạp tập",
+  "xe đạp tập thể dục"
+ ],
+ "eye-chart": [
+  "bảng đo thị lực",
+  "bảng đo mắt",
+  "bảng chữ đo mắt"
+ ],
+ "factory-machine": [
+  "máy móc nhà máy",
+  "cỗ máy",
+  "máy công nghiệp"
+ ],
+ "fairy-door": [
+  "cánh cửa thần tiên",
+  "cửa tí hon",
+  "cửa gốc cây"
+ ],
+ "fairy-mushroom-house": [
+  "nhà nấm",
+  "nhà nấm tí hon",
+  "ngôi nhà cây nấm"
+ ],
+ "fairy-ring": [
+  "vòng nấm thần",
+  "vòng nấm phát sáng",
+  "vòng tiên"
+ ],
+ "fallen-log": [
+  "khúc gỗ đổ",
+  "thân cây đổ",
+  "cây đổ"
+ ],
+ "fan-flags": [
+  "cờ cổ động viên",
+  "cờ cổ vũ",
+  "góc cổ động viên"
+ ],
+ "fence": [
+  "hàng rào",
+  "rào gỗ",
+  "bờ rào"
+ ],
+ "fern": [
+  "cây dương xỉ",
+  "dương xỉ",
+  "bụi dương xỉ"
+ ],
+ "ferris-wheel": [
+  "vòng quay mặt trời",
+  "đu quay",
+  "vòng đu quay"
+ ],
+ "ferry-landing-ramp": [
+  "bến phà dốc",
+  "dốc bến phà",
+  "bến đò"
+ ],
+ "field-hut": [
+  "chòi canh ruộng",
+  "lều canh",
+  "chòi canh"
+ ],
+ "filing-cabinet": [
+  "tủ hồ sơ",
+  "tủ tài liệu",
+  "tủ hồ sơ sắt"
+ ],
+ "film-projector-reels": [
+  "máy chiếu phim",
+  "máy chiếu phim nhựa",
+  "máy chiếu cuộn phim"
+ ],
+ "fire-extinguisher": [
+  "bình chữa cháy",
+  "bình cứu hỏa"
+ ],
+ "fire-hose-cabinet": [
+  "tủ vòi chữa cháy",
+  "hộp vòi cứu hỏa",
+  "tủ cứu hỏa"
+ ],
+ "fire-hydrant": [
+  "trụ cứu hỏa",
+  "trụ nước cứu hỏa"
+ ],
+ "fire-pit": [
+  "hố lửa",
+  "bếp lửa đá",
+  "lò lửa đá"
+ ],
+ "fire-station-bay": [
+  "trạm cứu hỏa",
+  "nhà xe cứu hỏa",
+  "đội phòng cháy chữa cháy"
+ ],
+ "fire-truck": [
+  "xe cứu hỏa",
+  "xe chữa cháy",
+  "xe thang cứu hỏa"
+ ],
+ "firecracker-string": [
+  "dây pháo",
+  "tràng pháo",
+  "pháo tết"
+ ],
+ "firefighter-gear-rack": [
+  "giá quần áo cứu hỏa",
+  "đồ bảo hộ lính cứu hỏa",
+  "giá trang phục pccc"
+ ],
+ "fireplace": [
+  "lò sưởi",
+  "lò sưởi gạch",
+  "lò sưởi âm tường"
+ ],
+ "firewood-bundle-bicycle": [
+  "xe đạp chở củi",
+  "xe thồ củi",
+  "bó củi trên xe đạp"
+ ],
+ "firewood-stack": [
+  "đống củi",
+  "củi chất đống",
+  "giàn củi"
+ ],
+ "fireworks": [
+  "pháo hoa",
+  "bắn pháo hoa",
+  "pháo hoa đêm"
+ ],
+ "fireworks-battery": [
+  "giàn pháo hoa",
+  "hộp pháo hoa",
+  "dàn bắn pháo hoa"
+ ],
+ "fish-basin": [
+  "chậu cá",
+  "thau cá sống",
+  "chậu cá sống"
+ ],
+ "fish-cage-raft-farm": [
+  "lồng bè nuôi cá",
+  "bè cá",
+  "lồng nuôi cá"
+ ],
+ "fish-crate-stack": [
+  "thùng cá",
+  "chồng thùng cá",
+  "cá ướp đá"
+ ],
+ "fish-drying-rack": [
+  "giàn phơi cá",
+  "cá khô phơi",
+  "phên phơi cá"
+ ],
+ "fish-sauce-spice-shelf": [
+  "kệ gia vị nước mắm",
+  "chai nước mắm",
+  "kệ mắm muối"
+ ],
+ "fish-sauce-vats": [
+  "thùng nước mắm",
+  "nhà thùng nước mắm",
+  "thùng ủ nước mắm"
+ ],
+ "fish-sauce-wood-barrels": [
+  "thùng gỗ ủ nước mắm",
+  "nhà thùng ủ chượp",
+  "thùng chượp"
+ ],
+ "fish-school-swirl": [
+  "đàn cá",
+  "bầy cá xoáy",
+  "đàn cá biển"
+ ],
+ "fish-stall": [
+  "sạp cá",
+  "hàng cá",
+  "sạp bán cá"
+ ],
+ "fish-trap": [
+  "đó lờ",
+  "cái đó",
+  "cái lờ"
+ ],
+ "fisher-stilt-huts-water": [
+  "nhà chòi trên biển",
+  "chòi chài trên cọc",
+  "chòi ngư dân"
+ ],
+ "fishing-boat": [
+  "thuyền đánh cá",
+  "thuyền chài",
+  "ghe đánh cá"
+ ],
+ "fishing-net-rack": [
+  "lưới đánh cá",
+  "lưới phơi",
+  "giàn phơi lưới"
+ ],
+ "fitting-room-curtain": [
+  "phòng thử đồ",
+  "buồng thay đồ",
+  "rèm phòng thử"
+ ],
+ "five-fruit-tray": [
+  "mâm ngũ quả",
+  "mâm hoa quả",
+  "mâm quả ngày tết"
+ ],
+ "flag-pole": [
+  "cột cờ",
+  "cờ đuôi nheo"
+ ],
+ "flame-tree": [
+  "cây phượng",
+  "cây phượng vĩ",
+  "hoa phượng"
+ ],
+ "flame-tree-petal-rain": [
+  "phượng vĩ trổ hoa",
+  "hoa phượng rơi",
+  "cây phượng rợp đỏ"
+ ],
+ "flip-chart": [
+  "bảng lật",
+  "bảng flipchart",
+  "bảng giấy"
+ ],
+ "floating-fish-farm-house": [
+  "nhà nổi làng chài",
+  "làng chài trên vịnh",
+  "nhà bè nuôi cá"
+ ],
+ "floating-flower-lanterns": [
+  "đèn hoa đăng",
+  "thả đèn hoa đăng",
+  "hoa đăng"
+ ],
+ "floating-spellbook": [
+  "sách phép thuật",
+  "cuốn sách thần chú",
+  "sách phép bay lơ lửng"
+ ],
+ "flood-depth-gauge-post": [
+  "cột báo lũ",
+  "cột đo mực nước",
+  "cột mốc lũ"
+ ],
+ "flood-floating-junk": [
+  "rác trôi nước lũ",
+  "đồ đạc trôi",
+  "nước lũ trôi rác"
+ ],
+ "flood-lane-tin-boat": [
+  "thuyền tôn ngập lụt",
+  "thuyền trong hẻm ngập",
+  "xuồng tôn"
+ ],
+ "flood-sandbag-doorway": [
+  "bao cát chắn cửa",
+  "chắn nước lụt",
+  "cửa nhà bao cát"
+ ],
+ "flood-street-sunk-motorbike": [
+  "đường ngập",
+  "xe máy chết máy ngập nước",
+  "phố ngập nước"
+ ],
+ "flood-waves": [
+  "sóng lũ",
+  "nước lũ dâng",
+  "sóng thủy tinh"
+ ],
+ "floor-futon-bed": [
+  "nệm futon",
+  "đệm ngủ nhật",
+  "nệm trải chiếu tatami"
+ ],
+ "floor-lamp": [
+  "đèn cây",
+  "đèn đứng",
+  "đèn sàn"
+ ],
+ "floor-mattress": [
+  "nệm trải sàn",
+  "đệm dưới đất",
+  "nệm ngủ"
+ ],
+ "floor-mosquito-net-mat": [
+  "màn ngủ dưới đất",
+  "chiếu và màn",
+  "mùng trải đất"
+ ],
+ "flower-balcony": [
+  "ban công hoa",
+  "ban công",
+  "ban công chậu hoa"
+ ],
+ "flower-bed": [
+  "luống hoa",
+  "bồn hoa",
+  "vườn hoa"
+ ],
+ "flower-bicycle": [
+  "xe đạp hoa",
+  "xe đạp bán hoa",
+  "gánh hoa xe đạp"
+ ],
+ "flower-buckets": [
+  "xô hoa",
+  "hoa cắm xô",
+  "hàng hoa vỉa hè"
+ ],
+ "flower-shop-front": [
+  "shop hoa",
+  "tiệm hoa",
+  "cửa hàng hoa"
+ ],
+ "flower-stall": [
+  "sạp hoa",
+  "hàng hoa",
+  "quầy bán hoa"
+ ],
+ "flowering-bush": [
+  "bụi hoa",
+  "khóm hoa",
+  "bụi cây có hoa"
+ ],
+ "flying-carpet": [
+  "thảm bay",
+  "tấm thảm thần",
+  "thảm thần bay"
+ ],
+ "folding-drying-rack": [
+  "giá phơi đồ gấp",
+  "giá phơi quần áo",
+  "sào phơi gấp"
+ ],
+ "folding-lap-desk-laptop": [
+  "bàn gấp laptop",
+  "bàn xếp mini",
+  "bàn học trên giường"
+ ],
+ "folding-screen": [
+  "bình phong gấp",
+  "tấm bình phong",
+  "bức bình phong"
+ ],
+ "food-truck": [
+  "xe bán đồ ăn",
+  "xe food truck",
+  "xe đồ ăn lưu động"
+ ],
+ "foosball-table": [
+  "bàn bi lắc",
+  "bi lắc"
+ ],
+ "forge": [
+  "lò rèn",
+  "bễ lò rèn",
+  "lò thợ rèn"
+ ],
+ "forklift-pallet": [
+  "xe nâng",
+  "xe nâng hàng",
+  "xe nâng kho"
+ ],
+ "fortune-teller-mat": [
+  "chiếu thầy bói",
+  "thầy bói vỉa hè",
+  "chiếu xem bói"
+ ],
+ "fortune-tent": [
+  "lều bói toán",
+  "lều thầy bói",
+  "lều xem bói"
+ ],
+ "fountain": [
+  "đài phun nước",
+  "bồn phun nước",
+  "vòi phun nước"
+ ],
+ "four-poster-bed": [
+  "giường bốn cọc",
+  "giường có màn che",
+  "giường quý tộc"
+ ],
+ "frangipani-tree": [
+  "cây hoa sứ",
+  "cây đại",
+  "hoa sứ"
+ ],
+ "freezer-chest": [
+  "tủ kem",
+  "tủ đông",
+  "tủ đá"
+ ],
+ "fridge": [
+  "tủ lạnh",
+  "cái tủ lạnh"
+ ],
+ "frogs-on-lily-pads": [
+  "ếch trên lá súng",
+  "con ếch",
+  "ếch ngồi lá sen"
+ ],
+ "front-load-washer": [
+  "máy giặt",
+  "máy giặt cửa trước",
+  "máy giặt lồng ngang"
+ ],
+ "front-porch-steps": [
+  "hiên nhà mỹ",
+  "bậc thềm hiên",
+  "bậc tam cấp gỗ"
+ ],
+ "frosted-window-candle": [
+  "cửa sổ đóng băng",
+  "cửa sổ sương giá",
+  "ngọn nến bên cửa sổ"
+ ],
+ "frozen-pond": [
+  "ao đóng băng",
+  "hồ băng",
+  "mặt hồ đóng băng"
+ ],
+ "fruit-basket-stall": [
+  "gánh hoa quả",
+  "thúng trái cây",
+  "hàng trái cây vỉa hè"
+ ],
+ "fruit-pyramid-stall": [
+  "sạp trái cây",
+  "sạp hoa quả",
+  "quầy trái cây"
+ ],
+ "fuel-dispenser": [
+  "cây xăng",
+  "trụ bơm xăng",
+  "cột bơm xăng"
+ ],
+ "fuel-price-sign": [
+  "bảng giá xăng",
+  "biển cây xăng",
+  "trụ biển giá xăng"
+ ],
+ "fuel-truck": [
+  "xe bồn xăng",
+  "xe tiếp nhiên liệu",
+  "xe bồn sân bay"
+ ],
+ "funeral-wreath": [
+  "vòng hoa tang",
+  "vòng hoa viếng",
+  "kệ hoa tang"
+ ],
+ "fusuma-sliding-doors": [
+  "cửa kéo fusuma",
+  "cửa trượt vẽ tranh",
+  "cửa giấy vẽ sóng"
+ ],
+ "gallery-paintings": [
+  "tranh triển lãm",
+  "phòng tranh",
+  "dãy tranh treo tường"
+ ],
+ "gallery-wall-viewing-bench": [
+  "phòng trưng bày tranh",
+  "ghế ngắm tranh",
+  "bức tranh triển lãm"
+ ],
+ "gaming-desk": [
+  "bàn chơi game",
+  "góc gaming",
+  "bàn game"
+ ],
+ "garage-door-rollup": [
+  "cửa cuốn ga ra",
+  "cửa nhà để xe",
+  "cửa gara"
+ ],
+ "garbage-hand-cart-bell": [
+  "xe rác",
+  "xe rác đẩy tay",
+  "xe đẩy rác"
+ ],
+ "garden-pond-stone-rim": [
+  "ao vườn viền đá",
+  "ao nhỏ trong vườn",
+  "hồ nước sân vườn"
+ ],
+ "garden-shed": [
+  "nhà kho vườn",
+  "chòi để đồ làm vườn",
+  "kho dụng cụ"
+ ],
+ "garden-tools-compost-corner": [
+  "góc dụng cụ làm vườn",
+  "thùng ủ phân",
+  "cào và xẻng vườn"
+ ],
+ "gargoyle": [
+  "tượng quái thú đá",
+  "tượng gargoyle",
+  "tượng đá mái nhà thờ"
+ ],
+ "gas-bottle-rice-sack": [
+  "bình ga và bao gạo",
+  "góc bếp phòng trọ",
+  "bình ga đỏ"
+ ],
+ "gas-stove-table": [
+  "bếp ga",
+  "bếp ga đôi",
+  "bình ga"
+ ],
+ "gaslight-moths-lamp": [
+  "đèn khí cổ",
+  "cột đèn khí",
+  "đèn đường thắp khí"
+ ],
+ "gate": [
+  "cánh cổng",
+  "cổng",
+  "cổng nhà"
+ ],
+ "gatehouse-boom-barrier": [
+  "chốt bảo vệ",
+  "barie bảo vệ",
+  "phòng bảo vệ cổng"
+ ],
+ "gazebo": [
+  "chòi nghỉ",
+  "chòi nghỉ mát",
+  "vọng lâu"
+ ],
+ "geese-pair": [
+  "đôi ngỗng",
+  "con ngỗng",
+  "ngỗng trắng"
+ ],
+ "genkan": [
+  "lối vào nhà nhật",
+  "bậc cởi giày",
+  "tiền sảnh kiểu nhật"
+ ],
+ "geyser": [
+  "mạch nước phun",
+  "suối phun nước nóng",
+  "suối nước nóng phun"
+ ],
+ "giant-clam": [
+  "con trai khổng lồ",
+  "sò khổng lồ",
+  "trai ngọc"
+ ],
+ "giant-eagle-crag-nest": [
+  "tổ đại bàng tinh",
+  "đại bàng tinh",
+  "núi đá đại bàng"
+ ],
+ "giant-egg": [
+  "quả trứng khổng lồ",
+  "trứng thần",
+  "quả trứng lớn"
+ ],
+ "giant-flower": [
+  "bông hoa khổng lồ",
+  "hoa khổng lồ",
+  "bông hoa thần"
+ ],
+ "giant-gourd": [
+  "quả bầu khổng lồ",
+  "quả bí khổng lồ",
+  "quả bầu thần"
+ ],
+ "giant-kelp-forest": [
+  "rừng tảo bẹ",
+  "tảo bẹ khổng lồ",
+  "rừng rong biển"
+ ],
+ "giant-pot-firewood": [
+  "nồi bảy",
+  "nồi đồng khổng lồ",
+  "chảo đồng lớn"
+ ],
+ "giant-teacup": [
+  "tách trà khổng lồ",
+  "chén trà khổng lồ"
+ ],
+ "giant-tree-fern": [
+  "dương xỉ thân gỗ",
+  "cây dương xỉ khổng lồ",
+  "cây ráng"
+ ],
+ "gift-pile": [
+  "đống quà",
+  "quà tặng",
+  "chồng hộp quà"
+ ],
+ "gingerbread-house": [
+  "nhà bánh kẹo",
+  "ngôi nhà kẹo",
+  "nhà bánh gừng"
+ ],
+ "giong-burning-bamboo": [
+  "tre đằng ngà",
+  "bụi tre cháy",
+  "tre cháy thánh gióng"
+ ],
+ "glacier-ice-wall": [
+  "sông băng",
+  "vách băng",
+  "tường băng"
+ ],
+ "glass-bus-shelter": [
+  "nhà chờ xe buýt kính",
+  "nhà chờ kính",
+  "trạm chờ hiện đại"
+ ],
+ "glass-coffee-table": [
+  "bàn trà kính",
+  "bàn kính phòng khách",
+  "bàn sofa kính"
+ ],
+ "glass-coffin": [
+  "quan tài kính",
+  "quan tài thủy tinh"
+ ],
+ "glass-slipper-pedestal": [
+  "chiếc giày thủy tinh",
+  "giày thủy tinh",
+  "bệ giày thủy tinh"
+ ],
+ "globe": [
+  "quả địa cầu",
+  "địa cầu"
+ ],
+ "glowing-jellyfish-group": [
+  "đàn sứa",
+  "sứa phát sáng",
+  "con sứa"
+ ],
+ "glowing-mushrooms": [
+  "nấm phát sáng",
+  "cụm nấm phát sáng",
+  "nấm thần"
+ ],
+ "gnome-picket-gate": [
+  "cổng rào trắng",
+  "cổng vườn kẽo kẹt",
+  "cổng gỗ trắng"
+ ],
+ "go-board": [
+  "bàn cờ vây",
+  "cờ vây",
+  "bàn cờ thấp"
+ ],
+ "goat-on-rock": [
+  "con dê núi",
+  "dê trên tảng đá",
+  "dê núi"
+ ],
+ "gold-shop-showcase": [
+  "tiệm vàng",
+  "tủ kính tiệm vàng",
+  "quầy vàng bạc"
+ ],
+ "golden-fish-pond": [
+  "ao cá vàng",
+  "cá vàng thần",
+  "ao cá thần"
+ ],
+ "golden-ginkgo-tree": [
+  "cây bạch quả",
+  "cây ngân hạnh",
+  "bạch quả vàng"
+ ],
+ "golden-turtle-sword-rock": [
+  "rùa vàng",
+  "rùa vàng đòi gươm",
+  "rùa thần hồ gươm"
+ ],
+ "goldfish-bowl-stand": [
+  "bể cá vàng",
+  "bình cá vàng",
+  "chậu cá vàng"
+ ],
+ "golf-putting-green": [
+  "sân golf mini",
+  "lỗ golf",
+  "sân gạt golf"
+ ],
+ "gong": [
+  "cái chiêng",
+  "cồng chiêng",
+  "chiêng đồng"
+ ],
+ "gothic-door": [
+  "cửa nhà thờ gothic",
+  "cửa gỗ cổ",
+  "cửa vòm nhà thờ"
+ ],
+ "gourd-trellis": [
+  "giàn bầu bí",
+  "giàn bầu",
+  "giàn mướp"
+ ],
+ "grad-photo-wall": [
+  "phông chụp ảnh tốt nghiệp",
+  "phông tốt nghiệp",
+  "phông kỷ yếu"
+ ],
+ "grain-mill": [
+  "cối xay",
+  "cối xay đá",
+  "cối xay lúa"
+ ],
+ "grand-piano": [
+  "đàn piano",
+  "đàn dương cầm",
+  "piano lớn"
+ ],
+ "grandfather-clock": [
+  "đồng hồ quả lắc",
+  "đồng hồ cây",
+  "đồng hồ đứng"
+ ],
+ "grass-tuft": [
+  "búi cỏ",
+  "nhúm cỏ",
+  "khóm cỏ"
+ ],
+ "grave": [
+  "bia mộ",
+  "mộ bia",
+  "phần mộ"
+ ],
+ "graveyard-lantern-post": [
+  "cột đèn nghĩa địa",
+  "đèn bão nghĩa trang",
+  "cột đèn cũ"
+ ],
+ "grazing-pony": [
+  "con ngựa gặm cỏ",
+  "ngựa con",
+  "ngựa thồ gặm cỏ"
+ ],
+ "great-wall": [
+  "vạn lý trường thành",
+  "trường thành"
+ ],
+ "greek-temple": [
+  "đền hy lạp",
+  "đền cổ hy lạp",
+  "đền cột đá"
+ ],
+ "greenhouse": [
+  "nhà kính",
+  "nhà kính trồng cây",
+  "vườn ươm"
+ ],
+ "grindstone": [
+  "đá mài",
+  "bánh đá mài",
+  "đá mài dao"
+ ],
+ "ground-mist": [
+  "sương mù mặt đất",
+  "sương mù",
+  "màn sương"
+ ],
+ "guava-tree": [
+  "cây ổi",
+  "ổi chín"
+ ],
+ "guitar-amp-mic-corner": [
+  "góc ban nhạc",
+  "loa ampli guitar",
+  "sân khấu ban nhạc"
+ ],
+ "guitar-stand": [
+  "đàn guitar",
+  "cây đàn ghi ta",
+  "guitar trên giá"
+ ],
+ "gym-weights": [
+  "ghế tập tạ",
+  "tạ đòn",
+  "dụng cụ tập tạ"
+ ],
+ "hairdresser-station": [
+  "ghế salon tóc",
+  "tiệm làm tóc",
+  "bàn gương cắt tóc"
+ ],
+ "hairpin-bend-mirror": [
+  "gương cầu lồi",
+  "gương đường đèo",
+  "gương khúc cua"
+ ],
+ "halberd-rack-banners": [
+  "giá binh khí",
+  "giá giáo mác",
+  "giá vũ khí"
+ ],
+ "halong-karst-islet": [
+  "đảo đá vịnh hạ long",
+  "hòn đảo đá vôi",
+  "vịnh hạ long"
+ ],
+ "hammock": [
+  "cái võng",
+  "võng",
+  "võng mắc cột"
+ ],
+ "hand-basin": [
+  "chậu rửa mặt",
+  "bồn rửa tay",
+  "giá chậu rửa"
+ ],
+ "hand-cart": [
+  "xe kéo tay",
+  "xe ba gác kéo",
+  "xe hai bánh kéo tay"
+ ],
+ "hand-pump": [
+  "giếng bơm",
+  "giếng bơm tay",
+  "cần bơm nước"
+ ],
+ "hand-sanitizer-stand": [
+  "trụ nước rửa tay",
+  "bình sát khuẩn",
+  "cây rửa tay"
+ ],
+ "hand-tractor-trailer": [
+  "máy cày tay",
+  "công nông",
+  "máy cày kéo rơ moóc"
+ ],
+ "hanging-altar-shelf": [
+  "bàn thờ treo",
+  "trang thờ",
+  "bàn thờ treo tường"
+ ],
+ "hanging-bananas": [
+  "nải chuối treo",
+  "buồng chuối treo",
+  "giàn chuối"
+ ],
+ "hanging-chair": [
+  "ghế treo",
+  "xích đu mây",
+  "ghế trứng treo"
+ ],
+ "hanging-lamp": [
+  "đèn treo trần",
+  "đèn thả",
+  "đèn treo"
+ ],
+ "hanging-songbird-cage": [
+  "lồng chim tre",
+  "lồng chim treo",
+  "lồng chim họa mi"
+ ],
+ "hanok-gate": [
+  "cổng hanok",
+  "cổng nhà hàn quốc",
+  "cổng gỗ hàn"
+ ],
+ "harbour-beacon": [
+  "đèn hiệu cảng",
+  "tháp đèn cảng",
+  "đèn báo cửa cảng"
+ ],
+ "hardware-pegboard-wall": [
+  "tiệm kim khí",
+  "tường dụng cụ",
+  "bảng treo đồ nghề"
+ ],
+ "harp": [
+  "đàn hạc",
+  "cây đàn hạc"
+ ],
+ "harp-stand": [
+  "đàn hạc đường phố",
+  "nghệ sĩ đường phố",
+  "đàn hạc hát rong"
+ ],
+ "harvest-straw-rick": [
+  "cây rơm quấn",
+  "đụn rơm mùa gặt",
+  "cây rơm quanh cọc tre"
+ ],
+ "haunted-broken-window": [
+  "cửa sổ vỡ",
+  "cửa sổ ma ám",
+  "cửa sổ đóng ván"
+ ],
+ "haunted-dollhouse": [
+  "nhà búp bê ma",
+  "nhà búp bê cũ",
+  "nhà búp bê ma ám"
+ ],
+ "haunted-music-box": [
+  "hộp nhạc ma",
+  "hộp nhạc cũ",
+  "hộp nhạc vũ công"
+ ],
+ "haunted-portrait": [
+  "bức chân dung ma",
+  "bức tranh mắt nhìn theo",
+  "chân dung bà già"
+ ],
+ "haunted-rocking-chair": [
+  "ghế bập bênh ma",
+  "ghế bập bênh cũ",
+  "ghế tự đung đưa"
+ ],
+ "haunted-tree-swing": [
+  "xích đu ma",
+  "xích đu cây khô",
+  "xích đu tự đung đưa"
+ ],
+ "hay-bales": [
+  "kiện cỏ khô",
+  "bó rơm vuông",
+  "chồng kiện rơm"
+ ],
+ "hay-mound-pitchfork": [
+  "cây rơm",
+  "đống rơm và chĩa",
+  "cây rơm cọc tre"
+ ],
+ "haystack": [
+  "đống rơm",
+  "đụn rơm",
+  "đống cỏ khô"
+ ],
+ "heart-balloons": [
+  "bóng bay trái tim",
+  "bong bóng tim",
+  "bóng tình yêu"
+ ],
+ "hearth": [
+  "bếp kiềng",
+  "bếp củi",
+  "ba ông đầu rau"
+ ],
+ "heat-haze-mirage-road": [
+  "đường nắng nóng",
+  "ảo ảnh trên đường",
+  "đường nhựa nắng gắt"
+ ],
+ "heaven-court-cloud-gate": [
+  "cổng thiên đình",
+  "cổng trời",
+  "thiên đình"
+ ],
+ "hedge": [
+  "hàng rào cây xanh",
+  "bờ giậu",
+  "hàng cây cắt tỉa"
+ ],
+ "hedge-maze-section": [
+  "mê cung cây xanh",
+  "mê cung hàng rào cây",
+  "mê cung bụi cây"
+ ],
+ "helicopter": [
+  "máy bay trực thăng",
+  "trực thăng"
+ ],
+ "hen-chicks": [
+  "gà mẹ và đàn con",
+  "gà mái",
+  "đàn gà con"
+ ],
+ "herb-basket": [
+  "mẹt rau thơm",
+  "rổ rau thơm",
+  "rau sống"
+ ],
+ "herb-drawer-chest": [
+  "tủ thuốc đông y",
+  "tủ thuốc bắc nhiều ngăn",
+  "hiệu thuốc bắc"
+ ],
+ "herbal-wine-jar": [
+  "bình rượu ngâm",
+  "bình rượu thuốc",
+  "bình rượu sâm"
+ ],
+ "high-chair": [
+  "ghế ăn dặm",
+  "ghế cao em bé"
+ ],
+ "highway-guardrail": [
+  "lan can đường cao tốc",
+  "dải hộ lan",
+  "hộ lan tôn sóng"
+ ],
+ "hill": [
+  "ngọn đồi",
+  "đồi cỏ",
+  "quả đồi"
+ ],
+ "hoi-an-lantern-lane": [
+  "phố cổ hội an",
+  "nhà cổ hội an",
+  "phố đèn lồng"
+ ],
+ "honda-cub-tet-blossom": [
+  "xe cub chở đào",
+  "honda cub ngày tết",
+  "xe máy chở cành đào"
+ ],
+ "honour-parasols": [
+  "lọng",
+  "đôi lọng",
+  "lọng che"
+ ],
+ "hornbill-on-a-branch": [
+  "chim hồng hoàng",
+  "hồng hoàng",
+  "chim mỏ sừng"
+ ],
+ "horse-carriage": [
+  "xe ngựa",
+  "cỗ xe ngựa",
+  "xe ngựa kéo"
+ ],
+ "hospital-bed": [
+  "giường bệnh",
+  "giường bệnh viện"
+ ],
+ "hospital-bench": [
+  "hàng ghế chờ",
+  "ghế chờ bệnh viện",
+  "dãy ghế chờ"
+ ],
+ "hospital-er-entrance": [
+  "cổng bệnh viện",
+  "mặt tiền bệnh viện",
+  "bệnh viện cấp cứu"
+ ],
+ "hospital-screen": [
+  "bình phong bệnh viện",
+  "vách ngăn bệnh viện",
+  "tấm che giường bệnh"
+ ],
+ "hospital-sign": [
+  "biển chữ thập xanh",
+  "biển nhà thuốc",
+  "biển phòng khám"
+ ],
+ "hot-air-balloon": [
+  "khinh khí cầu",
+  "khinh khí cầu có giỏ"
+ ],
+ "hot-spring-steam-pool": [
+  "suối khoáng nóng",
+  "hồ khoáng nóng",
+  "suối nóng tự nhiên"
+ ],
+ "hotel-revolving-entrance": [
+  "cửa xoay khách sạn",
+  "sảnh khách sạn",
+  "cửa khách sạn"
+ ],
+ "hu-tieu-cart": [
+  "xe hủ tiếu",
+  "xe hủ tiếu gõ",
+  "xe mì"
+ ],
+ "huc-bridge-railing": [
+  "cầu thê húc",
+  "cầu son",
+  "lan can cầu đỏ"
+ ],
+ "hundred-knot-bamboo": [
+  "cây tre trăm đốt",
+  "tre trăm đốt"
+ ],
+ "hydraulic-press-machine": [
+  "máy dập thủy lực",
+  "máy ép thủy lực",
+  "máy dập"
+ ],
+ "ice-block-cart": [
+  "xe chở đá cây",
+  "xe đá",
+  "đá cây"
+ ],
+ "ice-cream-cart": [
+  "xe kem",
+  "xe đẩy bán kem",
+  "xe kem dù"
+ ],
+ "ice-cream-scoop-case": [
+  "tủ kem viên",
+  "quầy kem",
+  "tiệm kem"
+ ],
+ "ice-throne": [
+  "ngai băng",
+  "ngai vàng băng giá",
+  "ngai vàng bằng băng"
+ ],
+ "iceberg": [
+  "tảng băng trôi",
+  "núi băng"
+ ],
+ "icicle-porch-eave": [
+  "nhũ băng mái hiên",
+  "hiên nhà phủ tuyết",
+  "cột băng"
+ ],
+ "igloo": [
+  "nhà tuyết",
+  "lều tuyết",
+  "nhà băng eskimo"
+ ],
+ "incense-burner": [
+  "lư hương sân chùa",
+  "đỉnh hương",
+  "lư hương lớn"
+ ],
+ "incense-sticks-fan": [
+  "nhang phơi xòe",
+  "làng làm hương",
+  "bó nhang phơi"
+ ],
+ "indigo-dye-vats": [
+  "thùng nhuộm chàm",
+  "nhuộm chàm",
+  "chum nhuộm vải"
+ ],
+ "indoor-parked-scooter": [
+  "xe máy trong nhà",
+  "xe dắt vào nhà",
+  "xe ga để phòng khách"
+ ],
+ "induction-hob-corner": [
+  "bếp từ phòng trọ",
+  "bếp từ đơn",
+  "góc nấu phòng trọ"
+ ],
+ "iron-fence": [
+  "hàng rào sắt",
+  "lan can sắt",
+  "rào sắt"
+ ],
+ "iron-gate": [
+  "cửa sắt kéo",
+  "cửa xếp",
+  "cửa sắt nhà phố"
+ ],
+ "iron-horse": [
+  "ngựa sắt",
+  "ngựa sắt thánh gióng"
+ ],
+ "iron-truss-railway-bridge": [
+  "cầu sắt đường ray",
+  "cầu sắt",
+  "cầu đường sắt"
+ ],
+ "ironing-board": [
+  "bàn ủi đồ",
+  "bàn là",
+  "cầu là"
+ ],
+ "irrigation-sluice-gate": [
+  "cống thủy lợi",
+  "cửa cống",
+  "cống tưới tiêu"
+ ],
+ "islet-rock-lighthouse": [
+  "hải đăng đảo đá",
+  "ngọn hải đăng đảo nhỏ",
+  "hải đăng đỏ trắng"
+ ],
+ "iv-stand": [
+  "cây truyền dịch",
+  "cọc truyền nước",
+  "giá treo dịch truyền"
+ ],
+ "izakaya-lantern-counter": [
+  "quầy izakaya",
+  "quán nhậu nhật",
+  "quầy quán nhật đèn lồng"
+ ],
+ "jack-o-lantern-pile": [
+  "đống bí ngô halloween",
+  "bí ngô khắc mặt",
+  "đống bí ngô"
+ ],
+ "jack-o-lanterns": [
+  "đèn bí ngô",
+  "bí ngô halloween",
+  "ba quả bí ngô"
+ ],
+ "jackfruit-tree": [
+  "cây mít",
+  "quả mít"
+ ],
+ "japanese-bridge": [
+  "cầu nhật",
+  "cầu vòng đỏ",
+  "cầu vườn nhật"
+ ],
+ "japanese-house": [
+  "nhà nhật",
+  "nhà gỗ nhật bản",
+  "nhà truyền thống nhật"
+ ],
+ "jeep": [
+  "xe jeep",
+  "xe com-măng-ca",
+  "xe jeep quân sự"
+ ],
+ "jet-airliner": [
+  "máy bay phản lực",
+  "máy bay chở khách",
+  "máy bay"
+ ],
+ "jet-fountain": [
+  "đài phun nước công viên",
+  "vòi phun nước tròn",
+  "đài phun hai tầng"
+ ],
+ "jidohanbaiki-pair": [
+  "máy bán nước nhật",
+  "đôi máy bán nước tự động",
+  "máy bán nước đường phố nhật"
+ ],
+ "jizo-red-bib": [
+  "tượng jizo",
+  "tượng đá yếm đỏ",
+  "tượng địa tạng"
+ ],
+ "judge-bench": [
+  "bàn thẩm phán",
+  "bục xét xử",
+  "ghế quan tòa"
+ ],
+ "juice-bar-counter": [
+  "quầy sinh tố",
+  "quầy nước ép",
+  "tiệm sinh tố"
+ ],
+ "jukebox": [
+  "máy hát tự động",
+  "máy jukebox",
+  "máy nghe nhạc xu"
+ ],
+ "jungle-vines": [
+  "dây leo rừng",
+  "dây leo",
+  "cây rừng rậm"
+ ],
+ "kapok-tree": [
+  "cây gạo",
+  "hoa gạo",
+  "cây hoa gạo"
+ ],
+ "karaoke-building-neon": [
+  "quán karaoke",
+  "tòa nhà karaoke",
+  "biển karaoke neon"
+ ],
+ "karaoke-set": [
+  "dàn karaoke",
+  "góc karaoke",
+  "phòng karaoke"
+ ],
+ "karst-cliff-grotto": [
+  "hang động núi đá vôi",
+  "vách núi đá vôi",
+  "động đá vôi"
+ ],
+ "kayak": [
+  "thuyền kayak",
+  "xuồng kayak",
+  "thuyền chèo"
+ ],
+ "keg-rack": [
+  "giá thùng rượu",
+  "thùng rượu gỗ",
+  "hầm rượu"
+ ],
+ "key-cutting-stall": [
+  "sạp đánh chìa khóa",
+  "thợ làm chìa khóa",
+  "quầy chìa khóa"
+ ],
+ "khe-tree-giant-bird": [
+  "cây khế chim thần",
+  "chim ăn khế",
+  "sự tích cây khế"
+ ],
+ "kid-party-table": [
+  "bàn tiệc sinh nhật bé",
+  "tiệc sinh nhật trẻ em",
+  "bàn tiệc thiếu nhi"
+ ],
+ "kids-ball-pit": [
+  "nhà banh",
+  "hồ bóng",
+  "bể bóng trẻ em"
+ ],
+ "kids-bed": [
+  "giường trẻ em",
+  "giường ô tô",
+  "giường em bé"
+ ],
+ "kieu-sedan-chair": [
+  "kiệu",
+  "cỗ kiệu",
+  "kiệu quan"
+ ],
+ "kiln": [
+  "lò gạch",
+  "lò nung",
+  "lò bánh mì"
+ ],
+ "kimchi-fridge": [
+  "tủ lạnh kim chi",
+  "tủ kim chi"
+ ],
+ "kindergarten-lunch-table": [
+  "bàn ăn mẫu giáo",
+  "bữa trưa mầm non",
+  "bàn ăn trẻ mầm non"
+ ],
+ "kinh-loom-shuttle": [
+  "khung cửi",
+  "khung cửi làng",
+  "khung dệt gỗ"
+ ],
+ "kitchen-counter": [
+  "quầy bếp",
+  "bàn bếp",
+  "bếp nấu ăn"
+ ],
+ "kitchen-island": [
+  "đảo bếp",
+  "bàn đảo bếp",
+  "bếp hiện đại"
+ ],
+ "kitchen-wall-cupboards": [
+  "tủ bếp treo",
+  "tủ bếp trên",
+  "máy hút mùi"
+ ],
+ "kite-flying": [
+  "thả diều",
+  "con diều",
+  "diều giấy"
+ ],
+ "kite-rack": [
+  "giá treo diều",
+  "giá diều",
+  "hội diều"
+ ],
+ "knight-armor": [
+  "bộ áo giáp",
+  "áo giáp hiệp sĩ",
+  "giáp sắt"
+ ],
+ "koi-pond": [
+  "hồ cá koi",
+  "ao cá chép",
+  "hồ cá chép nhật"
+ ],
+ "koi-stone-pool": [
+  "hồ đá cá koi",
+  "ao đá nhỏ",
+  "bể cá koi viền đá"
+ ],
+ "konbini-shelf-aisle": [
+  "kệ cửa hàng tiện lợi nhật",
+  "kệ cơm nắm",
+  "kệ konbini"
+ ],
+ "kotatsu": [
+  "bàn sưởi kotatsu",
+  "bàn sưởi nhật",
+  "bàn kotatsu"
+ ],
+ "kumquat-tree": [
+  "cây quất",
+  "chậu quất",
+  "quất tết"
+ ],
+ "kumquat-tree-motorbike": [
+  "xe máy chở quất",
+  "chở cây quất ngày tết",
+  "xe chở quất"
+ ],
+ "lab-fume-hood": [
+  "tủ hút khí độc",
+  "tủ hốt",
+  "tủ hút phòng thí nghiệm"
+ ],
+ "laboratory-bench": [
+  "bàn thí nghiệm",
+  "phòng thí nghiệm",
+  "bàn hóa học"
+ ],
+ "labyrinth-wall": [
+  "mê cung",
+  "tường mê cung",
+  "mê cung đá"
+ ],
+ "lacquer-panels-rack": [
+  "xưởng sơn mài",
+  "giá tranh sơn mài",
+  "tranh sơn mài phơi"
+ ],
+ "lacquer-treasure-chest": [
+  "rương vàng",
+  "rương sơn mài",
+  "rương châu báu"
+ ],
+ "ladder": [
+  "cái thang",
+  "thang",
+  "thang gỗ"
+ ],
+ "lamp-bench": [
+  "ghế đá công viên",
+  "ghế công viên cạnh đèn",
+  "ghế gỗ công viên"
+ ],
+ "lamp-post": [
+  "đèn đường",
+  "cột đèn đường",
+  "cột đèn"
+ ],
+ "lamp-post-old": [
+  "đèn đường cổ",
+  "cột đèn gang",
+  "đèn phố cổ"
+ ],
+ "lantern-boat": [
+  "đèn trôi sông",
+  "thả đèn trên sông",
+  "đèn lồng trôi sông"
+ ],
+ "lantern-carousel": [
+  "đèn kéo quân",
+  "đèn kéo quân trung thu"
+ ],
+ "lantern-stall": [
+  "sạp đèn lồng",
+  "đèn lồng hội an",
+  "hàng đèn lồng"
+ ],
+ "lantern-tree": [
+  "cây đèn lồng",
+  "cây treo đèn lồng",
+  "cây treo đèn"
+ ],
+ "lau-hotpot-table": [
+  "bàn lẩu",
+  "nồi lẩu",
+  "lẩu uyên ương"
+ ],
+ "laundromat-washer-row": [
+  "tiệm giặt tự động",
+  "dãy máy giặt",
+  "tiệm giặt là"
+ ],
+ "laundry-basket": [
+  "giỏ đồ giặt",
+  "sọt quần áo",
+  "giỏ quần áo bẩn"
+ ],
+ "lava-field-glowing-cracks": [
+  "cánh đồng dung nham",
+  "dung nham nứt",
+  "bãi dung nham"
+ ],
+ "lazy-susan-feast-table": [
+  "bàn tròn mâm xoay",
+  "bàn tiệc mâm xoay",
+  "mâm xoay nhà hàng"
+ ],
+ "leaning-coconut-palm": [
+  "cây dừa nghiêng ra biển",
+  "dừa nghiêng",
+  "cây dừa cong"
+ ],
+ "lectern": [
+  "bục phát biểu",
+  "bục giảng",
+  "bục diễn thuyết"
+ ],
+ "led-billboard-pole": [
+  "màn hình led quảng cáo",
+  "biển led",
+  "bảng điện tử quảng cáo"
+ ],
+ "ledger-desk": [
+  "bàn thu chi",
+  "bàn tính sổ sách",
+  "bàn chủ tiệm"
+ ],
+ "library-card-catalogue": [
+  "tủ phiếu thư viện",
+  "tủ mục lục thư viện",
+  "tủ thẻ thư mục"
+ ],
+ "library-reading-carrel": [
+  "bàn học cá nhân",
+  "ô học thư viện",
+  "bàn đọc ngăn vách"
+ ],
+ "library-rolling-ladder-shelf": [
+  "giá sách có thang trượt",
+  "tủ sách cao kịch trần",
+  "thang thư viện"
+ ],
+ "library-table": [
+  "bàn đọc thư viện",
+  "bàn thư viện",
+  "thư viện"
+ ],
+ "lifebuoy-post": [
+  "phao cứu sinh",
+  "cọc phao cứu sinh",
+  "phao tròn"
+ ],
+ "lifeguard-tower": [
+  "chòi cứu hộ",
+  "tháp cứu hộ bãi biển",
+  "chòi cứu hộ bãi biển"
+ ],
+ "lift-net": [
+  "cái vó",
+  "cất vó",
+  "vó tôm"
+ ],
+ "lighthouse": [
+  "ngọn hải đăng",
+  "hải đăng",
+  "tháp đèn biển"
+ ],
+ "lilac-tree": [
+  "cây bằng lăng",
+  "hoa bằng lăng"
+ ],
+ "lion-dance-drum": [
+  "trống lân",
+  "trống múa lân",
+  "xe trống lân"
+ ],
+ "lion-dance-head": [
+  "đầu lân múa",
+  "mặt lân",
+  "ông địa và lân"
+ ],
+ "lion-dance-poles": [
+  "mai hoa thung",
+  "cột múa lân",
+  "trụ múa lân"
+ ],
+ "live-chicken-basket": [
+  "lồng gà sống",
+  "bu gà ở chợ",
+  "giỏ gà"
+ ],
+ "loa-phuong-pole": [
+  "cột loa phường",
+  "cột loa",
+  "loa phường trên cột điện"
+ ],
+ "lobster-cage-stack": [
+  "lồng tôm hùm",
+  "chồng lồng tôm",
+  "lồng bẫy tôm hùm"
+ ],
+ "lockers": [
+  "tủ đồ cá nhân",
+  "dãy tủ khóa",
+  "tủ locker"
+ ],
+ "log": [
+  "khúc gỗ",
+  "khúc gỗ nằm",
+  "cây gỗ đổ"
+ ],
+ "log-beehive": [
+  "tổ ong thân gỗ",
+  "đõ ong",
+  "tổ ong khúc gỗ"
+ ],
+ "log-bridge-over-brook": [
+  "cầu thân cây",
+  "cầu gỗ qua suối",
+  "thân cây bắc qua suối"
+ ],
+ "log-cabin": [
+  "nhà gỗ",
+  "nhà gỗ trong rừng",
+  "căn nhà gỗ ống khói"
+ ],
+ "longan-tree": [
+  "cây nhãn",
+  "cây vải",
+  "vườn nhãn"
+ ],
+ "loom": [
+  "khung dệt",
+  "máy dệt",
+  "khung dệt vải"
+ ],
+ "loom-ethnic": [
+  "khung dệt thổ cẩm",
+  "dệt thổ cẩm",
+  "khung dệt vùng cao"
+ ],
+ "lottery-cart": [
+  "xe bán vé số",
+  "tủ kính bán hàng rong",
+  "xe hàng rong"
+ ],
+ "lottery-ticket-board": [
+  "bảng vé số",
+  "vé số",
+  "kẹp vé số"
+ ],
+ "lotus-lamp": [
+  "đèn hoa sen",
+  "đèn dầu hoa sen",
+  "đèn sen chùa"
+ ],
+ "lotus-pond": [
+  "ao sen",
+  "đầm sen",
+  "hồ sen"
+ ],
+ "lotus-stem-clump": [
+  "khóm sen",
+  "bụi sen",
+  "cây sen"
+ ],
+ "lotus-water-pavilion": [
+  "thủy đình",
+  "đình giữa ao sen",
+  "nhà thủy tạ"
+ ],
+ "loudspeaker": [
+  "loa phường",
+  "loa phát thanh",
+  "loa kẻng"
+ ],
+ "loveseat": [
+  "sofa đôi",
+  "ghế tình nhân",
+  "ghế sofa nhỏ"
+ ],
+ "low-table": [
+  "bàn thấp",
+  "bàn ăn ngồi bệt",
+  "mâm cơm ngồi đất"
+ ],
+ "low-weir-overflow": [
+  "đập tràn thấp",
+  "đập dâng",
+  "nước tràn đập"
+ ],
+ "lucky-cat": [
+  "mèo thần tài",
+  "mèo vẫy tay"
+ ],
+ "lucky-money-tree": [
+  "cây treo lì xì",
+  "cây tiền vàng",
+  "cây lộc vàng"
+ ],
+ "luggage-carousel": [
+  "băng chuyền hành lý",
+  "băng tải hành lý"
+ ],
+ "luggage-trolley": [
+  "xe đẩy hành lý",
+  "xe hành lý khách sạn"
+ ],
+ "lychee-tree": [
+  "cây vải thiều",
+  "vải thiều",
+  "vườn vải"
+ ],
+ "magic-bow-shrine": [
+  "bàn thờ nỏ thần",
+  "nỏ thần",
+  "điện thờ nỏ thần"
+ ],
+ "magic-crossbow-stand": [
+  "nỏ thần an dương vương",
+  "nỏ thần móng rùa",
+  "giá nỏ thần"
+ ],
+ "magic-hourglass": [
+  "đồng hồ cát thần",
+  "đồng hồ cát",
+  "đồng hồ cát phát sáng"
+ ],
+ "magic-lamp-pedestal": [
+  "cây đèn thần",
+  "đèn thần aladdin",
+  "đèn thần"
+ ],
+ "magic-mirror": [
+  "gương thần",
+  "chiếc gương thần",
+  "gương phép"
+ ],
+ "magic-portal": [
+  "cổng phép thuật",
+  "cánh cổng thần",
+  "cổng dịch chuyển"
+ ],
+ "magnet-fridge": [
+  "tủ lạnh hai cánh",
+  "tủ lạnh dán nam châm",
+  "tủ lạnh gia đình"
+ ],
+ "mailbox": [
+  "hộp thư",
+  "thùng thư",
+  "hòm thư"
+ ],
+ "mall-glass-entrance": [
+  "trung tâm thương mại",
+  "lối vào trung tâm thương mại",
+  "cửa kính siêu thị"
+ ],
+ "mam-com-floor-tray": [
+  "mâm cơm gia đình",
+  "mâm cơm trên chiếu",
+  "bữa cơm nhà"
+ ],
+ "mango-tree": [
+  "cây xoài",
+  "cây xoài sai quả"
+ ],
+ "mangrove-roots": [
+  "cây đước",
+  "rừng ngập mặn",
+  "rễ đước"
+ ],
+ "manhole": [
+  "nắp cống",
+  "miệng cống",
+  "hố ga"
+ ],
+ "manhole-steam-vent": [
+  "nắp cống bốc hơi",
+  "cống bốc khói",
+  "hơi nước dưới cống"
+ ],
+ "mannequin-outfit": [
+  "ma nơ canh áo dài",
+  "người mẫu cửa hàng",
+  "ma nơ canh mặc đồ"
+ ],
+ "maple-tree": [
+  "cây phong",
+  "cây phong lá đỏ",
+  "lá phong mùa thu"
+ ],
+ "marble-bust-plinth": [
+  "tượng bán thân",
+  "tượng bán thân cẩm thạch",
+  "tượng đầu trên bệ"
+ ],
+ "marigold-pots-tet": [
+  "chậu cúc vạn thọ",
+  "cúc vạn thọ",
+  "vạn thọ ngày tết"
+ ],
+ "market-arch-gate": [
+  "cổng chợ",
+  "cổng vào chợ"
+ ],
+ "market-sap": [
+  "sạp chợ",
+  "quầy chợ",
+  "sạp hàng chợ"
+ ],
+ "market-scale": [
+  "cân đồng hồ",
+  "cái cân chợ",
+  "cân bàn"
+ ],
+ "market-umbrella": [
+  "ô chợ",
+  "dù che chợ",
+  "dù bán hàng"
+ ],
+ "massage-bed": [
+  "giường massage",
+  "giường spa",
+  "giường mát xa"
+ ],
+ "mast": [
+  "cột buồm",
+  "buồm",
+  "cột buồm và dây"
+ ],
+ "mat": [
+  "chiếu",
+  "tấm chiếu",
+  "chiếu cói"
+ ],
+ "medical-cart": [
+  "xe đẩy y tế",
+  "xe thuốc",
+  "xe đẩy bệnh viện"
+ ],
+ "medicine-cabinet": [
+  "tủ thuốc",
+  "tủ thuốc kính",
+  "tủ y tế"
+ ],
+ "meeting-table": [
+  "bàn họp",
+  "phòng họp",
+  "bàn hội nghị"
+ ],
+ "melted-candle-cluster": [
+  "cụm nến chảy",
+  "nến tan chảy",
+  "đám nến"
+ ],
+ "memorial-table": [
+  "bàn thờ tang",
+  "bàn thờ di ảnh",
+  "bàn tưởng niệm"
+ ],
+ "menu-lightbox": [
+  "biển hộp đèn",
+  "biển quán cơm",
+  "hộp đèn quảng cáo"
+ ],
+ "mermaid-rock": [
+  "tảng đá nàng tiên cá",
+  "đá nàng tiên cá",
+  "mỏm đá giữa biển"
+ ],
+ "meteorite-display-podium": [
+  "thiên thạch",
+  "mảnh thiên thạch",
+  "bệ thiên thạch"
+ ],
+ "metro-screen-doors": [
+  "cửa kính tàu điện ngầm",
+  "cửa chắn sân ga",
+  "cửa ke ga"
+ ],
+ "metro-seats": [
+  "ghế tàu điện",
+  "ghế tàu điện ngầm",
+  "toa tàu điện"
+ ],
+ "metro-station-entrance": [
+  "lối vào ga metro",
+  "cửa ga tàu điện ngầm",
+  "ga metro"
+ ],
+ "microphone-stand": [
+  "micro",
+  "chân micro",
+  "cây micro"
+ ],
+ "microscope-lab-desk": [
+  "kính hiển vi",
+  "bàn kính hiển vi",
+  "bàn soi tiêu bản"
+ ],
+ "mid-autumn-feast-tray": [
+  "mâm cỗ trung thu",
+  "mâm trung thu",
+  "mâm bánh trung thu"
+ ],
+ "mid-autumn-lanterns": [
+  "đèn ông sao",
+  "đèn trung thu",
+  "đèn lồng trung thu"
+ ],
+ "midnight-noodle-stool": [
+  "mì gói đêm khuya",
+  "nồi mì tôm",
+  "bữa mì khuya"
+ ],
+ "milestone": [
+  "cột cây số",
+  "cột mốc",
+  "cột km"
+ ],
+ "milk-flower-tree": [
+  "cây hoa sữa",
+  "hoa sữa"
+ ],
+ "mine-cart": [
+  "xe goòng",
+  "goòng than",
+  "xe goòng chở than"
+ ],
+ "mine-entrance": [
+  "cửa hầm mỏ",
+  "cửa lò than",
+  "hầm mỏ"
+ ],
+ "mine-props": [
+  "cột chống lò",
+  "vì chống hầm",
+  "đường hầm mỏ"
+ ],
+ "mini-fridge-rice-cooker": [
+  "tủ lạnh mini",
+  "tủ lạnh phòng trọ",
+  "tủ lạnh nhỏ"
+ ],
+ "mini-gas-stove-pot": [
+  "bếp ga mini",
+  "bếp ga du lịch",
+  "nồi lẩu bếp ga mini"
+ ],
+ "mini-mart-front": [
+  "cửa hàng tiện lợi",
+  "mặt tiền cửa hàng tiện lợi",
+  "siêu thị mini"
+ ],
+ "minsk-motorbike-mountain": [
+  "xe minsk",
+  "xe minsk vùng cao",
+  "xe máy minsk"
+ ],
+ "monkey-bridge": [
+  "cầu khỉ",
+  "cầu tre một nhịp"
+ ],
+ "monkeys-on-a-branch": [
+  "bầy khỉ",
+  "con khỉ",
+  "khỉ trên cành"
+ ],
+ "monochord-zither": [
+  "đàn bầu",
+  "cây đàn bầu"
+ ],
+ "moon-gate-wall": [
+  "cổng tròn",
+  "cổng mặt trăng",
+  "tường cổng tròn"
+ ],
+ "moon-rabbit-pounding-cloud": [
+  "thỏ ngọc",
+  "thỏ ngọc giã thuốc",
+  "thỏ cung trăng"
+ ],
+ "moon-rocks": [
+  "bề mặt mặt trăng",
+  "đá mặt trăng",
+  "miệng núi lửa mặt trăng"
+ ],
+ "moored-wooden-boat": [
+  "thuyền neo",
+  "thuyền buộc bến",
+  "con đò"
+ ],
+ "mooring-bollard": [
+  "cọc neo tàu",
+  "cột buộc tàu",
+  "bích neo"
+ ],
+ "mortar-pestle-kitchen-bench": [
+  "cối đá giã",
+  "cối chày bếp",
+  "cối giã cua"
+ ],
+ "mortar-tray-hoe": [
+  "máng vữa",
+  "hồ vữa",
+  "thùng trộn vữa"
+ ],
+ "mosque-mihrab-prayer-rugs": [
+  "thánh đường hồi giáo",
+  "thảm cầu nguyện",
+  "hốc mihrab"
+ ],
+ "mosquito-net-bed": [
+  "giường có màn",
+  "cái màn",
+  "giường mắc màn"
+ ],
+ "moss-boulder-ferns": [
+  "tảng đá rêu",
+  "đá phủ rêu",
+  "tảng đá dương xỉ"
+ ],
+ "mossy-river-rocks": [
+  "đá suối",
+  "đá rêu ven suối",
+  "ghềnh đá rêu"
+ ],
+ "mother-of-pearl-throne": [
+  "ngai xà cừ",
+  "ngai long vương xà cừ",
+  "ngai vỏ ngọc trai"
+ ],
+ "moto-parking-attendant-stand": [
+  "bãi giữ xe",
+  "điểm giữ xe",
+  "giữ xe vỉa hè"
+ ],
+ "motorbike": [
+  "xe máy",
+  "chiếc xe máy",
+  "xe gắn máy"
+ ],
+ "motorbike-repair-shopfront": [
+  "tiệm sửa xe máy",
+  "cửa hàng sửa xe",
+  "garage xe máy"
+ ],
+ "motorbike-taxi": [
+  "xe ôm",
+  "xe ôm chở khách"
+ ],
+ "mountain-god-rock": [
+  "tảng đá sơn tinh",
+  "núi đá sơn tinh",
+  "tảng đá thần núi"
+ ],
+ "mountain-pass-sign": [
+  "biển tên đèo",
+  "biển đỉnh đèo",
+  "biển độ cao đèo"
+ ],
+ "movie-poster-standee": [
+  "hộp đèn poster phim",
+  "poster phim",
+  "biển quảng cáo phim"
+ ],
+ "moving-boxes": [
+  "thùng các tông chuyển nhà",
+  "thùng chuyển nhà",
+  "chồng thùng giấy"
+ ],
+ "mud-volcano-bubbling": [
+  "núi lửa bùn",
+  "miệng bùn sôi",
+  "bùn phun"
+ ],
+ "muddy-road-ruts": [
+  "đường lầy lội",
+  "đường đất lầy",
+  "vũng lầy"
+ ],
+ "museum-pedestal": [
+  "bục trưng bày bảo tàng",
+  "tủ kính bảo tàng",
+  "hiện vật bảo tàng"
+ ],
+ "museum-rope-plaque-barrier": [
+  "dây chắn bảo tàng",
+  "cột dây chắn bảo tàng",
+  "biển chú thích hiện vật"
+ ],
+ "museum-sarcophagus-upright": [
+  "xác ướp ai cập",
+  "quan tài xác ướp",
+  "hòm xác ướp mạ vàng"
+ ],
+ "museum-vitrine-bronze-drum": [
+  "tủ kính trống đồng",
+  "trống đồng bảo tàng",
+  "hiện vật trống đồng"
+ ],
+ "mushroom-cluster": [
+  "cụm nấm rừng",
+  "nấm dại",
+  "nấm gốc cây"
+ ],
+ "mushrooms": [
+  "nấm to",
+  "nấm rừng lớn",
+  "cụm nấm khổng lồ"
+ ],
+ "music-room-instrument-wall": [
+  "phòng âm nhạc",
+  "tường nhạc cụ",
+  "lớp học nhạc"
+ ],
+ "music-stand": [
+  "giá nhạc",
+  "giá để bản nhạc"
+ ],
+ "nail-salon-table": [
+  "bàn làm móng",
+  "tiệm nail",
+  "bàn sơn móng"
+ ],
+ "narrow-tube-stairs": [
+  "cầu thang nhà ống",
+  "cầu thang hẹp",
+  "cầu thang dốc"
+ ],
+ "nativity-scene": [
+  "hang đá giáng sinh",
+  "hang đá noel",
+  "máng cỏ giáng sinh"
+ ],
+ "neighbourhood-notice-case": [
+  "bảng tin khu phố",
+  "tủ kính thông báo",
+  "bảng tin tổ dân phố"
+ ],
+ "nest-branch": [
+  "tổ chim non",
+  "tổ chim trên cành",
+  "chim non trong tổ"
+ ],
+ "newspaper-kiosk": [
+  "ki-ốt báo",
+  "sạp báo",
+  "quầy báo"
+ ],
+ "nghe-guardian-pair": [
+  "nghê đá",
+  "đôi nghê đá",
+  "cặp nghê"
+ ],
+ "nha-nghi-vertical-sign": [
+  "biển nhà nghỉ dọc",
+  "biển nhà nghỉ đèn",
+  "nhà nghỉ"
+ ],
+ "night-market-stall": [
+  "sạp chợ đêm",
+  "chợ đêm",
+  "quầy chợ đêm"
+ ],
+ "night-market-tent-row": [
+  "dãy lều chợ đêm",
+  "lều chợ đêm",
+  "chợ đêm có lều"
+ ],
+ "night-shining-pearl-stand": [
+  "dạ minh châu",
+  "viên ngọc dạ minh châu",
+  "ngọc phát sáng"
+ ],
+ "nightstand": [
+  "bàn đầu giường",
+  "tab đầu giường",
+  "tủ đầu giường đèn"
+ ],
+ "non-la-making-frame": [
+  "khuôn nón lá",
+  "làm nón lá",
+  "khung chằm nón"
+ ],
+ "noodle-drying-lines": [
+  "giàn phơi bún",
+  "phơi miến",
+  "làng làm miến"
+ ],
+ "noodle-kitchen-pass": [
+  "quầy bếp quán mì",
+  "quầy ra món",
+  "cửa bếp quán phở"
+ ],
+ "noodle-pot-street": [
+  "nồi nước dùng",
+  "nồi hủ tiếu vỉa hè",
+  "quán bún vỉa hè"
+ ],
+ "noren-entrance": [
+  "rèm noren",
+  "cửa tiệm nhật",
+  "quán ăn nhật"
+ ],
+ "nuong-charcoal-grill-table": [
+  "bàn nướng than",
+  "quán nướng vỉa hè",
+  "bếp nướng tại bàn"
+ ],
+ "oasis-well": [
+  "giếng ốc đảo",
+  "ốc đảo",
+  "giếng sa mạc"
+ ],
+ "obelisk": [
+  "tháp đá",
+  "cột tháp đá",
+  "tháp obelisk"
+ ],
+ "observatory-dome-interior": [
+  "đài thiên văn",
+  "mái vòm đài thiên văn",
+  "kính thiên văn lớn"
+ ],
+ "octopus-on-rock": [
+  "bạch tuộc",
+  "con bạch tuộc",
+  "bạch tuộc trên đá"
+ ],
+ "office-chair": [
+  "ghế xoay",
+  "ghế văn phòng",
+  "ghế xoay văn phòng"
+ ],
+ "office-cubicle": [
+  "bàn làm việc ngăn ô",
+  "ô làm việc văn phòng",
+  "bàn văn phòng"
+ ],
+ "office-desk-island": [
+  "cụm bàn văn phòng",
+  "dãy bàn làm việc",
+  "bàn văn phòng nhật"
+ ],
+ "office-lunchbox-desk": [
+  "cơm hộp văn phòng",
+  "hộp cơm trưa",
+  "bữa trưa văn phòng"
+ ],
+ "offshore-wind-turbines": [
+  "điện gió ngoài khơi",
+  "tua bin gió trên biển",
+  "cánh đồng điện gió biển"
+ ],
+ "oil-drums": [
+  "thùng phuy dầu",
+  "thùng dầu",
+  "phuy sắt"
+ ],
+ "oil-lamp": [
+  "đèn dầu",
+  "đèn dầu hỏa",
+  "đèn bão"
+ ],
+ "oil-lamp-tall-stand": [
+  "đèn dầu lạc",
+  "cây đèn dầu",
+  "đèn đĩa"
+ ],
+ "olympus-cloud": [
+  "đám mây",
+  "đám mây trên trời",
+  "mây thiên đình"
+ ],
+ "one-stop-service-counter": [
+  "bộ phận một cửa",
+  "quầy một cửa",
+  "quầy tiếp dân phường"
+ ],
+ "ong-do-tet-scroll-stall": [
+  "ông đồ cho chữ",
+  "sạp ông đồ",
+  "xin chữ ngày tết"
+ ],
+ "onggi-jars": [
+  "chum hàn quốc",
+  "chum vại hàn",
+  "chum tương"
+ ],
+ "onsen": [
+  "suối nước nóng",
+  "onsen",
+  "hồ nước nóng"
+ ],
+ "operating-table": [
+  "bàn mổ",
+  "phòng mổ",
+  "bàn phẫu thuật"
+ ],
+ "optical-eyeglass-wall": [
+  "tiệm kính mắt",
+  "tường gọng kính",
+  "quầy kính mắt"
+ ],
+ "oracle-tripod": [
+  "đỉnh tiên tri",
+  "vạc đồng tiên tri",
+  "đỉnh đồng hơi khói"
+ ],
+ "orange-tree": [
+  "cây cam",
+  "cây cam sai quả",
+  "vườn cam"
+ ],
+ "orchid-rack": [
+  "giàn lan",
+  "kệ lan",
+  "chậu lan treo"
+ ],
+ "ornate-box": [
+  "hộp trang sức",
+  "hộp gấm",
+  "hộp báu"
+ ],
+ "ottoman": [
+  "đôn bọc nệm",
+  "ghế đôn",
+  "ghế để chân"
+ ],
+ "overpass-pillar": [
+  "trụ cầu vượt",
+  "cầu vượt",
+  "chân cầu vượt"
+ ],
+ "owl-branch-perch": [
+  "con cú",
+  "cú mèo",
+  "cú đậu gốc cây"
+ ],
+ "owl-pair-in-hollow-tree": [
+  "đôi cú trong hốc cây",
+  "hốc cây có cú",
+  "cú hốc cây"
+ ],
+ "ox-cart": [
+  "xe bò",
+  "xe trâu",
+  "xe bò kéo"
+ ],
+ "pack-horse-saddlebags": [
+  "ngựa thồ",
+  "ngựa thồ vùng cao",
+  "ngựa chở hàng"
+ ],
+ "pagoda": [
+  "tháp chùa",
+  "bảo tháp",
+  "ngôi tháp nhiều tầng"
+ ],
+ "pagoda-buddha-altar": [
+  "chánh điện",
+  "bàn thờ phật",
+  "điện phật"
+ ],
+ "paifang": [
+  "cổng chào kiểu hoa",
+  "cổng bài lâu",
+  "cổng chào ba cửa"
+ ],
+ "palace-lantern-stands": [
+  "đèn lồng cung đình",
+  "cột đèn lồng đỏ",
+  "đôi đèn cung đình"
+ ],
+ "palanquin": [
+  "kiệu vua",
+  "kiệu rước",
+  "long kiệu"
+ ],
+ "pallet-racking": [
+  "kệ kho hàng",
+  "giá kệ pallet",
+  "kho hàng"
+ ],
+ "palm-tree": [
+  "cây cọ",
+  "cây cọ nhiệt đới",
+  "cây thốt nốt"
+ ],
+ "pantry-shelf": [
+  "kệ đồ khô",
+  "kệ gia vị",
+  "kệ bếp"
+ ],
+ "paper-lanterns": [
+  "đèn lồng đỏ",
+  "dây đèn lồng",
+  "đèn lồng giấy"
+ ],
+ "papyrus": [
+  "cây cói giấy",
+  "bụi cói",
+  "lau sậy sông nin"
+ ],
+ "parade-float": [
+  "xe hoa",
+  "xe hoa lễ hội",
+  "xe diễu hành"
+ ],
+ "parcel-lockers": [
+  "tủ nhận hàng",
+  "tủ gửi đồ",
+  "tủ giao hàng tự động"
+ ],
+ "parcel-stack": [
+  "chồng bưu kiện",
+  "thùng hàng",
+  "hộp hàng giao"
+ ],
+ "park-bench": [
+  "ghế công viên",
+  "băng ghế công viên",
+  "ghế có tựa"
+ ],
+ "park-gym": [
+  "máy tập công viên",
+  "dụng cụ tập thể dục ngoài trời",
+  "máy đi bộ trên không"
+ ],
+ "parked-motorbikes": [
+  "hàng xe máy",
+  "xe máy đỗ vỉa hè",
+  "dãy xe máy"
+ ],
+ "parking-entrance": [
+  "lối vào hầm gửi xe",
+  "hầm để xe",
+  "bãi đỗ xe ngầm"
+ ],
+ "parking-meter": [
+  "máy thu phí đỗ xe",
+  "trụ thu tiền đỗ xe",
+  "cột đỗ xe"
+ ],
+ "party-bunting": [
+  "dây cờ trang trí",
+  "cờ đuôi nheo tiệc",
+  "dây treo trang trí"
+ ],
+ "patient-monitor": [
+  "máy đo nhịp tim",
+  "máy theo dõi bệnh nhân",
+  "monitor bệnh viện"
+ ],
+ "pawn-shop-counter": [
+  "tiệm cầm đồ",
+  "quầy cầm đồ",
+  "hiệu cầm đồ"
+ ],
+ "pc-bang-row": [
+  "quán net",
+  "dãy máy quán game",
+  "phòng máy hàn quốc"
+ ],
+ "pea-mattress-stack": [
+  "chồng nệm",
+  "công chúa hạt đậu",
+  "chồng mười hai tấm nệm"
+ ],
+ "peach-blossom": [
+  "cây hoa đào",
+  "cây đào",
+  "hoa đào tết"
+ ],
+ "peach-branch-vase": [
+  "bình cành đào",
+  "cành đào cắm bình",
+  "bình hoa đào"
+ ],
+ "peacock-displaying-tail": [
+  "con công",
+  "công xòe đuôi",
+  "chim công"
+ ],
+ "pearl-farm-raft": [
+  "bè nuôi ngọc trai",
+  "trại ngọc trai",
+  "bè ngọc trai"
+ ],
+ "pearl-oyster-bed": [
+  "bãi trai ngọc",
+  "con trai có ngọc",
+  "bãi hàu ngọc"
+ ],
+ "pearl-shell-bed": [
+  "giường vỏ sò",
+  "giường vỏ trai",
+  "giường thủy cung"
+ ],
+ "pedestrian-signal-pole": [
+  "đèn đi bộ",
+  "đèn tín hiệu người đi bộ",
+  "cột đèn qua đường"
+ ],
+ "pendulum-wall-clock": [
+  "đồng hồ quả lắc treo tường",
+  "đồng hồ treo tường",
+  "đồng hồ quả lắc gỗ"
+ ],
+ "pepper-vine-poles": [
+  "vườn tiêu",
+  "trụ hồ tiêu",
+  "cây hồ tiêu"
+ ],
+ "periodic-table-wall-chart": [
+  "bảng tuần hoàn",
+  "bảng tuần hoàn hóa học"
+ ],
+ "pet-shop-tank-wall": [
+  "tiệm thú cưng",
+  "dãy bể cá cảnh",
+  "tiệm cá cảnh"
+ ],
+ "pharmacy-counter": [
+  "quầy thuốc",
+  "quầy nhà thuốc",
+  "quầy dược"
+ ],
+ "pharmacy-cross-shelves": [
+  "kệ nhà thuốc",
+  "bên trong hiệu thuốc",
+  "kệ thuốc chữ thập xanh"
+ ],
+ "pharmacy-shopfront": [
+  "nhà thuốc",
+  "hiệu thuốc",
+  "tiệm thuốc tây"
+ ],
+ "phin-coffee-table": [
+  "cà phê phin",
+  "bàn cà phê phin",
+  "quán cóc cà phê"
+ ],
+ "pho-shop-doorway": [
+  "tiệm phở",
+  "cửa hàng phở",
+  "quán phở bò"
+ ],
+ "pho-stall": [
+  "gánh phở",
+  "hàng phở",
+  "quán phở"
+ ],
+ "pho-stock-cauldron": [
+  "nồi nước dùng phở",
+  "nồi phở",
+  "nồi xương phở"
+ ],
+ "phone-booth": [
+  "bốt điện thoại",
+  "buồng điện thoại",
+  "trạm điện thoại đỏ"
+ ],
+ "phone-shop-showcase": [
+  "tủ kính điện thoại",
+  "cửa hàng điện thoại",
+  "quầy điện thoại"
+ ],
+ "photo-booth": [
+  "buồng chụp ảnh",
+  "máy chụp ảnh lấy ngay",
+  "photo booth"
+ ],
+ "photo-studio-backdrop": [
+  "phông studio chụp ảnh",
+  "studio chụp ảnh",
+  "phông nền giấy"
+ ],
+ "photocopier": [
+  "máy photo",
+  "máy photocopy"
+ ],
+ "piano": [
+  "đàn piano đứng",
+  "dương cầm đứng",
+  "đàn piano tường"
+ ],
+ "picket-fence": [
+  "hàng rào trắng",
+  "rào gỗ trắng",
+  "hàng rào cọc trắng"
+ ],
+ "pickle-jars": [
+  "hũ dưa muối",
+  "lọ dưa cà",
+  "hũ mắm"
+ ],
+ "picnic-blanket": [
+  "thảm dã ngoại",
+  "khăn trải picnic",
+  "tấm thảm picnic"
+ ],
+ "picnic-mat-spread": [
+  "bữa trưa picnic",
+  "thảm picnic có đồ ăn",
+  "giỏ dã ngoại"
+ ],
+ "picnic-table": [
+  "bàn dã ngoại",
+  "bàn picnic",
+  "bàn ghế gỗ công viên"
+ ],
+ "pier": [
+  "cầu tàu",
+  "bến gỗ",
+  "cầu cảng gỗ"
+ ],
+ "pig-cage-motorbike": [
+  "xe máy chở lợn",
+  "xe chở heo",
+  "lồng lợn trên xe máy"
+ ],
+ "pig-pen": [
+  "chuồng lợn",
+  "chuồng heo",
+  "máng lợn"
+ ],
+ "pigeon-loft-pole": [
+  "chuồng chim bồ câu",
+  "chuồng bồ câu",
+  "chuồng bồ câu trên cột"
+ ],
+ "piggy-bank": [
+  "heo đất",
+  "con heo đất",
+  "lợn đất"
+ ],
+ "pillar": [
+  "cây cột",
+  "cột trụ",
+  "cột"
+ ],
+ "pillory": [
+  "gông cùm",
+  "cái gông",
+  "bục đóng gông"
+ ],
+ "pinball-machine": [
+  "máy pinball",
+  "máy bắn bi",
+  "máy bi bật"
+ ],
+ "pine-tree": [
+  "cây thông",
+  "cây thông xanh",
+  "rừng thông"
+ ],
+ "ping-pong-table": [
+  "bàn bóng bàn",
+  "bóng bàn"
+ ],
+ "pinwheel-stand": [
+  "chong chóng giấy",
+  "cây chong chóng",
+  "hàng chong chóng"
+ ],
+ "pirate-ship": [
+  "tàu cướp biển",
+  "thuyền hải tặc",
+  "tàu hải tặc"
+ ],
+ "piston-bellows-forge": [
+  "lò rèn người mông",
+  "bễ thụt",
+  "lò rèn bễ gỗ"
+ ],
+ "planetarium-star-projector": [
+  "máy chiếu sao",
+  "máy chiếu cung thiên văn",
+  "nhà mô phỏng vũ trụ"
+ ],
+ "plank-bed": [
+  "tấm phản",
+  "phản gỗ",
+  "sập gỗ"
+ ],
+ "plank-footbridge-ditch": [
+  "cầu ván",
+  "tấm ván qua mương",
+  "cầu ván bắc mương"
+ ],
+ "plant-bookshelf": [
+  "kệ sách cây xanh",
+  "kệ mở",
+  "giá sách trang trí"
+ ],
+ "plant-stand": [
+  "kệ chậu cây",
+  "giá cây cảnh",
+  "kệ hoa nhiều tầng"
+ ],
+ "planter-box": [
+  "bồn cây",
+  "bồn hoa bê tông",
+  "bồn trồng cây"
+ ],
+ "plastic-basket-stack": [
+  "chồng rổ nhựa",
+  "rổ rá nhựa",
+  "hàng rổ nhựa"
+ ],
+ "plastic-box-fan": [
+  "quạt hộp",
+  "quạt hộp nhựa"
+ ],
+ "plastic-drawer-tower": [
+  "tủ nhựa",
+  "tủ nhựa ngăn kéo",
+  "tủ nhựa năm tầng"
+ ],
+ "plastic-stool": [
+  "ghế nhựa",
+  "ghế đẩu nhựa",
+  "ghế nhựa đỏ"
+ ],
+ "plastic-table": [
+  "bàn nhựa",
+  "bàn nhựa vỉa hè",
+  "bàn nhựa thấp"
+ ],
+ "platform-bench-sign": [
+  "ghế sân ga",
+  "sân ga",
+  "biển tên ga"
+ ],
+ "playground-spinner": [
+  "đu quay sân chơi",
+  "mâm xoay",
+  "đĩa quay sân chơi"
+ ],
+ "playpen": [
+  "quây cũi em bé",
+  "quây đồ chơi",
+  "cũi chơi"
+ ],
+ "plough": [
+  "cái cày",
+  "cày gỗ",
+  "lưỡi cày"
+ ],
+ "plush-toy-pile": [
+  "đống gấu bông",
+  "thú nhồi bông",
+  "gấu bông"
+ ],
+ "podium": [
+  "bục",
+  "sân khấu nhỏ",
+  "bục đứng"
+ ],
+ "pojangmacha": [
+  "lều quán hàn quốc",
+  "quán lều cam",
+  "quán pojangmacha"
+ ],
+ "police-booth": [
+  "chốt cảnh sát",
+  "bốt gác",
+  "trạm gác"
+ ],
+ "police-car": [
+  "xe cảnh sát",
+  "xe công an"
+ ],
+ "police-front-desk": [
+  "bàn tiếp dân công an",
+  "quầy trực ban",
+  "bàn trực công an"
+ ],
+ "polytunnel-greenhouse": [
+  "nhà màng",
+  "nhà lưới",
+  "nhà màng nông nghiệp"
+ ],
+ "pomelo-tree": [
+  "cây bưởi",
+  "quả bưởi",
+  "vườn bưởi"
+ ],
+ "pond-fishing-chair": [
+  "ghế câu cá",
+  "cần câu bên ao",
+  "chỗ câu cá"
+ ],
+ "pontoon-float-bridge": [
+  "cầu phao",
+  "cầu nổi",
+  "cầu phao nhựa"
+ ],
+ "pony-cart-shafts-down": [
+  "xe ngựa hà nội",
+  "xe ngựa nghỉ",
+  "xe ngựa cũ"
+ ],
+ "pool-ladder-edge": [
+  "thang bể bơi",
+  "mép bể bơi",
+  "cầu thang hồ bơi"
+ ],
+ "popcorn-cart": [
+  "xe bỏng ngô",
+  "xe bắp rang bơ",
+  "máy bắp rang"
+ ],
+ "poplar-tree": [
+  "cây dương",
+  "hàng cây dương",
+  "cây bạch dương cao"
+ ],
+ "popsicle-box-bicycle": [
+  "xe đạp bán kem",
+  "xe kem que",
+  "thùng kem xe đạp"
+ ],
+ "porch-swing": [
+  "xích đu hiên nhà",
+  "ghế xích đu",
+  "xích đu"
+ ],
+ "portcullis": [
+  "cổng lưới sắt",
+  "cổng thành lưới sắt",
+  "cửa song sắt lâu đài"
+ ],
+ "post-office-parcel-counter": [
+  "quầy bưu điện",
+  "bưu điện",
+  "quầy gửi bưu phẩm"
+ ],
+ "poster-collage-wall": [
+  "tường dán poster",
+  "tường ảnh polaroid",
+  "tường phòng tuổi teen"
+ ],
+ "pot-bellied-pig-family": [
+  "lợn ỉ",
+  "đàn lợn ỉ",
+  "heo ỉ"
+ ],
+ "potion-shelf": [
+  "kệ thuốc phù thủy",
+  "kệ bình độc dược",
+  "bình thuốc phép"
+ ],
+ "potted-plant": [
+  "chậu cây",
+  "cây cảnh chậu",
+  "chậu cây to"
+ ],
+ "pottery-wheel": [
+  "bàn xoay gốm",
+  "bàn xoay làm gốm",
+  "làm gốm"
+ ],
+ "prayer-cushion": [
+  "bồ đoàn",
+  "đệm ngồi thiền",
+  "tọa cụ"
+ ],
+ "prayer-flags": [
+  "cờ phướn cầu nguyện",
+  "dây cờ ngũ sắc",
+  "cờ cầu nguyện"
+ ],
+ "price-chalkboard": [
+  "bảng phấn giá",
+  "bảng thực đơn",
+  "bảng chữ a vỉa hè"
+ ],
+ "print-shop-counter": [
+  "tiệm photocopy",
+  "tiệm in ấn",
+  "quầy photo"
+ ],
+ "prison-bars": [
+  "song sắt nhà tù",
+  "phòng giam",
+  "song sắt"
+ ],
+ "prison-cot": [
+  "giường tù",
+  "phản trong tù",
+  "giường sắt nhà tù"
+ ],
+ "prison-visiting-booth": [
+  "phòng thăm gặp",
+  "buồng thăm nuôi",
+  "vách kính thăm phạm nhân"
+ ],
+ "prison-window-cell": [
+  "cửa sổ phòng giam",
+  "song cửa nhà lao",
+  "cửa sổ ngục"
+ ],
+ "prisoner-cage-cart": [
+  "xe cũi",
+  "xe tù",
+  "cũi giải tù"
+ ],
+ "produce-motorbike": [
+  "xe máy chở rau",
+  "xe máy chở hàng",
+  "xe chở rau ra chợ"
+ ],
+ "produce-stand": [
+  "quầy rau quả siêu thị",
+  "kệ rau củ",
+  "quầy trái cây siêu thị"
+ ],
+ "projector-screen": [
+  "màn chiếu",
+  "màn chiếu máy chiếu",
+  "màn trình chiếu"
+ ],
+ "proscenium-stage-footlights": [
+  "sân khấu kịch",
+  "đèn sân khấu",
+  "sân khấu nhà hát lớn"
+ ],
+ "puddle": [
+  "vũng nước",
+  "vũng nước mưa"
+ ],
+ "puddle-paper-boat": [
+  "thuyền giấy",
+  "thuyền giấy vũng nước",
+  "vũng nước thuyền giấy"
+ ],
+ "pufferfish-urchin-rocks": [
+  "cá nóc",
+  "nhím biển",
+  "cá nóc phình"
+ ],
+ "pulley-drying-rack": [
+  "giàn phơi thông minh",
+  "giàn phơi ròng rọc",
+  "giàn phơi ban công"
+ ],
+ "pumpkin-carriage": [
+  "cỗ xe bí ngô",
+  "xe bí ngô",
+  "xe bí ngô lọ lem"
+ ],
+ "pumpkin-patch": [
+  "ruộng bí ngô",
+  "vườn bí ngô",
+  "bí đỏ"
+ ],
+ "pumpkin-vine-trellis": [
+  "giàn bí",
+  "giàn bí đỏ",
+  "giàn bí ngô"
+ ],
+ "purple-sugarcane-clump": [
+  "mía tím",
+  "bụi mía tím",
+  "cây mía tím"
+ ],
+ "push-lawn-mower": [
+  "máy cắt cỏ",
+  "máy cắt cỏ đẩy tay"
+ ],
+ "pyeongsang": [
+  "sạp gỗ hàn quốc",
+  "phản ngồi ngoài trời",
+  "sạp ngồi"
+ ],
+ "pyramid": [
+  "kim tự tháp",
+  "kim tự tháp ai cập"
+ ],
+ "python-coiled-on-branch": [
+  "con trăn",
+  "trăn quấn cành",
+  "trăn gấm"
+ ],
+ "quan-neon-sign": [
+  "biển quán neon",
+  "biển chữ quán",
+  "biển hiệu quán"
+ ],
+ "quay-crane": [
+  "cần cẩu cảng",
+  "cẩu container",
+  "cần trục bến cảng"
+ ],
+ "queue-ticket-machine": [
+  "máy lấy số",
+  "máy bốc số thứ tự",
+  "máy xếp hàng"
+ ],
+ "rabbit-ears-tv": [
+  "tivi chân gỗ",
+  "tivi ăng ten râu",
+  "tivi đen trắng cũ"
+ ],
+ "rabbit-family-at-burrow": [
+  "gia đình thỏ",
+  "hang thỏ",
+  "con thỏ"
+ ],
+ "rabbit-lantern-cart": [
+  "đèn con thỏ",
+  "đèn thỏ kéo",
+  "đèn trung thu con thỏ"
+ ],
+ "racing-gaming-chair": [
+  "ghế gaming",
+  "ghế chơi game",
+  "ghế đua"
+ ],
+ "radio": [
+  "đài radio",
+  "cái đài",
+  "máy thu thanh"
+ ],
+ "raft": [
+  "bè tre",
+  "cái bè",
+  "bè nứa"
+ ],
+ "rail-buffer-stop": [
+  "ụ chắn cuối đường ray",
+  "cuối đường ray",
+  "trụ chắn tàu"
+ ],
+ "rail-handcar": [
+  "xe goòng đường ray",
+  "xe goòng bơm tay",
+  "xe kéo tay trên ray"
+ ],
+ "rail-signal-post": [
+  "đèn tín hiệu đường sắt",
+  "cột tín hiệu tàu",
+  "đèn báo tàu"
+ ],
+ "railway-crossing": [
+  "đường ngang",
+  "chắn tàu",
+  "điểm giao đường sắt"
+ ],
+ "rain-barrel": [
+  "thùng chứa nước",
+  "bể nước",
+  "thùng nước to"
+ ],
+ "rain-barrel-gutter": [
+  "bể hứng nước mưa",
+  "máng xối",
+  "ống máng nước mưa"
+ ],
+ "rain-puddle": [
+  "vũng nước mưa gợn",
+  "vũng mưa",
+  "vũng nước lăn tăn"
+ ],
+ "rainbow": [
+  "cầu vồng",
+  "cầu vồng bảy sắc"
+ ],
+ "raised-veg-beds": [
+  "luống rau gỗ",
+  "thùng trồng rau",
+  "bồn rau nổi"
+ ],
+ "ramen-ticket-machine": [
+  "máy bán vé ramen",
+  "máy mua phiếu ăn",
+  "máy order quán mì"
+ ],
+ "range-hood-stove": [
+  "bếp từ",
+  "bếp hút mùi",
+  "bếp nấu hiện đại"
+ ],
+ "rattan-armchair": [
+  "ghế mây",
+  "ghế bành mây",
+  "ghế mây lưng quạt"
+ ],
+ "reading-desk": [
+  "bàn đọc sách",
+  "bàn đèn xanh",
+  "bàn đọc"
+ ],
+ "rebar-bundles": [
+  "bó thép",
+  "thép cây",
+  "sắt xây dựng"
+ ],
+ "reception-desk": [
+  "quầy lễ tân",
+  "bàn lễ tân",
+  "quầy tiếp tân"
+ ],
+ "reception-sofa": [
+  "ghế sofa phòng chờ",
+  "sofa phòng chờ",
+  "sofa sảnh chờ"
+ ],
+ "recliner": [
+  "ghế ngả lưng",
+  "ghế thư giãn",
+  "ghế ông nội"
+ ],
+ "recycling-bins": [
+  "thùng rác phân loại",
+  "ba thùng rác",
+  "thùng rác tái chế"
+ ],
+ "red-fox-by-a-log": [
+  "con cáo",
+  "cáo đỏ",
+  "cáo bên khúc gỗ"
+ ],
+ "red-pillar": [
+  "cột đỏ",
+  "cột sơn son",
+  "cột son thếp vàng"
+ ],
+ "reed-clump": [
+  "bụi lau",
+  "cỏ lau",
+  "lau sậy"
+ ],
+ "reeds": [
+  "bụi sậy",
+  "cỏ nến",
+  "sậy ven nước"
+ ],
+ "reef-rock-arch-coral": [
+  "vòm đá san hô",
+  "vòm đá dưới biển",
+  "cổng san hô"
+ ],
+ "repair-bench-soldering": [
+  "bàn sửa điện thoại",
+  "bàn hàn mạch",
+  "tiệm sửa điện tử"
+ ],
+ "rice-basket-bicycle": [
+  "xe đạp chở gạo",
+  "xe đạp chở bao gạo",
+  "xe đạp thồ"
+ ],
+ "rice-bin": [
+  "thùng gạo mở nắp",
+  "thùng gạo gỗ",
+  "bồ gạo"
+ ],
+ "rice-chest": [
+  "hòm gạo",
+  "thùng gạo",
+  "thùng gạo có nắp"
+ ],
+ "rice-cooker-table": [
+  "góc bếp nồi cơm",
+  "bàn nồi cơm",
+  "phích nước"
+ ],
+ "rice-drying-mat": [
+  "nong phơi",
+  "nia phơi thóc",
+  "nong ớt"
+ ],
+ "rice-granary": [
+  "bồ thóc",
+  "cót thóc",
+  "bồ lúa"
+ ],
+ "rice-mortar": [
+  "cối giã gạo",
+  "cối chày",
+  "cối giã"
+ ],
+ "rice-paddy": [
+  "ruộng lúa",
+  "cánh đồng lúa",
+  "đồng lúa non"
+ ],
+ "rice-paper-rack": [
+  "giàn phơi bánh tráng",
+  "phơi bánh tráng",
+  "bánh đa phơi nắng"
+ ],
+ "rice-sack-display": [
+  "bao gạo",
+  "sạp gạo",
+  "hàng gạo"
+ ],
+ "rice-sacks-cart": [
+  "xe chở bao gạo",
+  "xe gạo",
+  "xe kéo bao gạo"
+ ],
+ "rice-seedling-bundles": [
+  "bó mạ",
+  "mạ non",
+  "bó mạ cấy"
+ ],
+ "rice-sheaves": [
+  "bó lúa",
+  "lượm lúa",
+  "bó lúa chín"
+ ],
+ "rice-shop-front": [
+  "tiệm gạo",
+  "cửa hàng gạo",
+  "tiệm tạp hóa gia đình"
+ ],
+ "rice-terraces": [
+  "ruộng bậc thang",
+  "ruộng lúa bậc thang"
+ ],
+ "rice-threshing-machine": [
+  "máy tuốt lúa",
+  "máy tuốt lúa đạp chân",
+  "tuốt lúa"
+ ],
+ "ring-toss-stall": [
+  "trò ném vòng",
+  "gian ném vòng",
+  "ném vòng cổ chai"
+ ],
+ "river-bridge-pier": [
+  "trụ cầu sông",
+  "trụ cầu bê tông",
+  "mố cầu"
+ ],
+ "river-dyke-revetment": [
+  "kè sông",
+  "đê sông",
+  "kè đá bờ sông"
+ ],
+ "river-rapids-boulders": [
+  "ghềnh thác",
+  "thác ghềnh",
+  "dòng sông chảy xiết"
+ ],
+ "river-skiff": [
+  "xuồng ba lá",
+  "ghe nhỏ",
+  "xuồng gỗ"
+ ],
+ "riverside-lamp-railing": [
+  "lan can bờ sông",
+  "bờ kè",
+  "đường ven sông"
+ ],
+ "road-barrier": [
+  "rào chắn đường",
+  "thanh chắn sọc",
+  "barie"
+ ],
+ "road-culvert-headwall": [
+  "cống qua đường",
+  "miệng cống hộp",
+  "cống thoát nước"
+ ],
+ "road-tunnel-portal": [
+  "cửa hầm đường bộ",
+  "hầm xuyên núi",
+  "đường hầm"
+ ],
+ "roadside-motel-sign": [
+  "biển nhà nghỉ",
+  "biển motel",
+  "biển nhà nghỉ ven đường"
+ ],
+ "roadside-tire-repair": [
+  "tiệm vá xe",
+  "vá xe ven đường",
+  "bơm vá xe"
+ ],
+ "roadworks-trench": [
+  "công trình đào đường",
+  "hố đào đường",
+  "đào đường"
+ ],
+ "roast-duck-display-oven": [
+  "tủ vịt quay",
+  "quầy vịt quay",
+  "tiệm heo quay"
+ ],
+ "robot": [
+  "người máy",
+  "rô bốt",
+  "robot khổng lồ"
+ ],
+ "robot-vacuum": [
+  "robot hút bụi",
+  "máy hút bụi tự động"
+ ],
+ "robotics-workbench-arm": [
+  "bàn lắp robot",
+  "cánh tay robot",
+  "câu lạc bộ robot"
+ ],
+ "rock": [
+  "hòn đá",
+  "tảng đá to",
+  "đá"
+ ],
+ "rock-arch": [
+  "vòm đá",
+  "cổng đá tự nhiên",
+  "vòm đá tự nhiên"
+ ],
+ "rock-outcrop": [
+  "mỏm đá núi",
+  "vách đá có cây thông",
+  "mỏm núi"
+ ],
+ "rockery": [
+  "hòn non bộ",
+  "non bộ",
+  "hòn giả sơn"
+ ],
+ "rocket": [
+  "tên lửa",
+  "tàu vũ trụ",
+  "tên lửa vũ trụ"
+ ],
+ "rockfall-net-slope": [
+  "lưới chắn đá lở",
+  "taluy lưới thép",
+  "vách đá lưới chắn"
+ ],
+ "rocking-chair": [
+  "ghế bập bênh",
+  "ghế đu gỗ",
+  "ghế lắc"
+ ],
+ "rocking-horse": [
+  "ngựa bập bênh",
+  "ngựa gỗ bập bênh",
+  "ngựa gỗ"
+ ],
+ "rocks": [
+  "đống đá",
+  "mấy hòn đá",
+  "sỏi đá"
+ ],
+ "roman-column": [
+  "cột la mã đổ",
+  "tàn tích cột đá",
+  "cột cổ gãy"
+ ],
+ "rooftop-bar-railing": [
+  "quán bar sân thượng",
+  "bar tầng thượng",
+  "sân thượng bar"
+ ],
+ "rooftop-clothesline-frame": [
+  "dây phơi sân thượng",
+  "giàn phơi sân thượng",
+  "cột phơi đồ"
+ ],
+ "rooftop-neon-letters": [
+  "chữ neon trên nóc nhà",
+  "biển chữ trên mái",
+  "chữ đèn sân thượng"
+ ],
+ "rooftop-solar-water-heater": [
+  "máy nước nóng năng lượng mặt trời",
+  "bình nóng lạnh mặt trời",
+  "ống nước nóng mặt trời"
+ ],
+ "rooftop-water-tank": [
+  "bồn nước inox",
+  "bồn nước sân thượng",
+  "téc nước"
+ ],
+ "rooster-crowing-post": [
+  "gà trống gáy",
+  "con gà trống",
+  "gà trống trên cọc rào"
+ ],
+ "rope": [
+  "sợi dây thừng",
+  "dây thừng treo",
+  "dây treo"
+ ],
+ "rope-bridge": [
+  "cầu dây",
+  "cầu treo dây thừng",
+  "cầu dây văng rừng"
+ ],
+ "rope-coil": [
+  "cuộn dây thừng",
+  "cuộn thừng",
+  "cuộn dây"
+ ],
+ "rose-arbor": [
+  "vòm hoa hồng",
+  "cổng hoa hồng",
+  "giàn hoa hồng"
+ ],
+ "rose-bush-hedge": [
+  "bụi hoa hồng",
+  "hàng hoa hồng",
+  "khóm hồng"
+ ],
+ "round-table": [
+  "bàn tròn hiệp sĩ",
+  "bàn tròn",
+  "bàn tròn gỗ sồi"
+ ],
+ "round-trampoline": [
+  "bạt nhún tròn",
+  "sàn nhún tròn",
+  "bạt nhún trẻ em"
+ ],
+ "rowboat": [
+  "thuyền chèo tay",
+  "thuyền có mái chèo",
+  "xuồng chèo"
+ ],
+ "royal-bed": [
+  "long sàng có màn",
+  "giường vua",
+  "giường hoàng gia"
+ ],
+ "royal-palm-tree": [
+  "cây cau vua",
+  "cau vua"
+ ],
+ "royal-parasol": [
+  "lọng vàng",
+  "lọng vua",
+  "tàn lọng"
+ ],
+ "royal-throne": [
+  "ngai vàng",
+  "ngai vua",
+  "ngai rồng"
+ ],
+ "rubber-tree-row": [
+  "rừng cao su",
+  "cây cao su",
+  "hàng cao su"
+ ],
+ "rug": [
+  "tấm thảm",
+  "thảm trải sàn",
+  "thảm"
+ ],
+ "ruined-wall": [
+  "tường đổ nát",
+  "bức tường đổ",
+  "phế tích"
+ ],
+ "rune-stone": [
+  "bia đá cổ",
+  "đá khắc chữ cổ",
+  "đá rune"
+ ],
+ "runway-edge-lights": [
+  "đèn đường băng",
+  "đèn viền đường băng"
+ ],
+ "ruou-can-jar": [
+  "rượu cần",
+  "ché rượu cần",
+  "bình rượu cần"
+ ],
+ "rural-mailbox-post": [
+  "hộp thư nông thôn",
+  "hộp thư trên cọc",
+  "hộp thư mỹ"
+ ],
+ "rusty-pickup-front": [
+  "xe bán tải cũ",
+  "xe bán tải gỉ sét",
+  "xe pickup cũ"
+ ],
+ "sacks": [
+  "bao tải",
+  "đống bao tải",
+  "bao lúa"
+ ],
+ "safe": [
+  "két sắt",
+  "tủ sắt",
+  "két an toàn"
+ ],
+ "sailboat": [
+  "thuyền buồm",
+  "con thuyền buồm"
+ ],
+ "saisen-bell-box": [
+  "hòm công đức đền nhật",
+  "chuông đền thần đạo",
+  "hộp tiền công đức"
+ ],
+ "sale-sign": [
+  "bảng giảm giá",
+  "biển giá viết tay",
+  "bảng giá"
+ ],
+ "salon-dryer-hood": [
+  "máy sấy tóc chụp",
+  "máy hấp tóc",
+  "máy sấy mũ chụp"
+ ],
+ "salon-tea-table": [
+  "bàn trà",
+  "bộ bàn trà",
+  "bàn uống nước"
+ ],
+ "salon-wash-basin": [
+  "ghế gội đầu",
+  "bồn gội đầu",
+  "giường gội đầu"
+ ],
+ "salt-pan-heaps": [
+  "ruộng muối có đống muối",
+  "đồng muối",
+  "ô muối"
+ ],
+ "salt-pile": [
+  "đống muối",
+  "ruộng muối",
+  "đụn muối"
+ ],
+ "samgyeopsal-soju-table": [
+  "bàn thịt nướng hàn quốc",
+  "bàn nướng soju",
+  "bàn ba chỉ nướng"
+ ],
+ "sampan": [
+  "đò",
+  "ghe",
+  "con đò mái che"
+ ],
+ "samurai-armor": [
+  "áo giáp samurai",
+  "giáp samurai",
+  "bộ giáp võ sĩ nhật"
+ ],
+ "sand-dune-ridge": [
+  "đồi cát",
+  "cồn cát",
+  "đụn cát"
+ ],
+ "sand-pile-shovel": [
+  "đống cát",
+  "cát xây dựng",
+  "đống cát và xẻng"
+ ],
+ "sandbags": [
+  "bao cát chắn",
+  "tường bao cát",
+  "ụ bao cát"
+ ],
+ "sandbox": [
+  "hố cát",
+  "bể cát",
+  "hố cát trẻ em"
+ ],
+ "sandcastle": [
+  "lâu đài cát",
+  "tòa lâu đài cát"
+ ],
+ "sandcastle-flag": [
+  "lâu đài cát cắm cờ",
+  "lâu đài cát có cờ",
+  "xô xẻng xây cát"
+ ],
+ "santa-sleigh": [
+  "xe trượt tuyết ông già noel",
+  "xe tuần lộc",
+  "xe trượt của ông già noel"
+ ],
+ "sapling": [
+  "cây non",
+  "cây con",
+  "cây giống"
+ ],
+ "sarcophagus": [
+  "quan tài ai cập",
+  "quan tài pharaoh",
+  "quách đá"
+ ],
+ "sarus-crane-pair-in-marsh": [
+  "sếu đầu đỏ",
+  "đôi sếu",
+  "chim sếu"
+ ],
+ "satellite-dish": [
+  "chảo vệ tinh",
+  "ăng ten chảo",
+  "chảo parabol"
+ ],
+ "scaffolding": [
+  "giàn giáo",
+  "giàn giáo xây dựng",
+  "công trường"
+ ],
+ "scarecrow": [
+  "bù nhìn",
+  "con bù nhìn"
+ ],
+ "scarecrow-flapping": [
+  "bù nhìn rơm",
+  "bù nhìn đội nón",
+  "bù nhìn giữa đồng"
+ ],
+ "scholar-desk": [
+  "bàn viết thấp",
+  "án thư thấp",
+  "bàn bút nghiên"
+ ],
+ "school-bag": [
+  "cặp sách",
+  "ba lô đi học",
+  "cặp đi học"
+ ],
+ "school-bike-shed": [
+  "nhà để xe trường",
+  "lán xe đạp",
+  "nhà xe học sinh"
+ ],
+ "school-blackboard": [
+  "bảng lớp học",
+  "bảng đen lớp học",
+  "bảng treo tường"
+ ],
+ "school-bus": [
+  "xe buýt trường học",
+  "xe đưa đón học sinh",
+  "xe buýt vàng"
+ ],
+ "school-desk": [
+  "bàn học sinh liền ghế",
+  "bàn ghế học sinh",
+  "bàn liền ghế"
+ ],
+ "school-drum": [
+  "trống trường",
+  "cái trống trường",
+  "trống đỏ trường học"
+ ],
+ "school-gate": [
+  "cổng trường",
+  "cổng trường học"
+ ],
+ "school-gate-guardhouse": [
+  "cổng trường tiểu học",
+  "cổng trường có phòng bảo vệ",
+  "trường tiểu học"
+ ],
+ "school-lockers-small": [
+  "kệ cặp sách",
+  "tủ để cặp",
+  "ngăn để cặp"
+ ],
+ "science-fair-volcano-table": [
+  "mô hình núi lửa",
+  "hội chợ khoa học",
+  "bàn thí nghiệm núi lửa"
+ ],
+ "scooter": [
+  "xe tay ga",
+  "xe ga"
+ ],
+ "scroll-rack": [
+  "giá sách cổ",
+  "giá cuộn thư",
+  "kệ sách thư sinh"
+ ],
+ "scroll-urn": [
+  "bình đựng tranh cuộn",
+  "bình sứ đựng thư",
+  "bình gốm men lam"
+ ],
+ "sea-cliff-crashing-waves": [
+  "vách đá biển",
+  "sóng vỗ vách đá",
+  "mũi đá"
+ ],
+ "sea-stack-arch": [
+  "vòm đá biển",
+  "cột đá biển",
+  "hòn đá trơ trọi"
+ ],
+ "seahorse-seagrass": [
+  "cá ngựa",
+  "cỏ biển",
+  "con cá ngựa"
+ ],
+ "seashell-throne": [
+  "ngai vỏ sò",
+  "ngai vua thủy tề",
+  "ngai long vương"
+ ],
+ "seaweed": [
+  "rong biển",
+  "tảo biển",
+  "rong rêu dưới biển"
+ ],
+ "seaweed-farm-ropes": [
+  "trại rong biển",
+  "dây nuôi rong",
+  "vịnh trồng rong"
+ ],
+ "security-arch": [
+  "cổng an ninh",
+  "cổng soi chiếu",
+  "cửa an ninh sân bay"
+ ],
+ "security-scanner": [
+  "cổng dò kim loại",
+  "máy soi an ninh",
+  "cổng kiểm tra an ninh"
+ ],
+ "seedling-trays": [
+  "khay mạ",
+  "khay mạ non",
+  "mạ khay"
+ ],
+ "seesaw": [
+  "bập bênh",
+  "cầu bập bênh"
+ ],
+ "seine-net-drying-poles": [
+  "lưới vây phơi",
+  "phơi lưới vây",
+  "lưới kéo phơi trên cọc"
+ ],
+ "sentry-box": [
+  "bốt gác quân đội",
+  "chòi gác lính",
+  "trạm gác lính"
+ ],
+ "server-rack": [
+  "tủ máy chủ",
+  "tủ server",
+  "máy chủ"
+ ],
+ "server-room-rack-row": [
+  "phòng máy chủ",
+  "dãy tủ máy chủ",
+  "trung tâm dữ liệu"
+ ],
+ "sewing-line-row": [
+  "chuyền may",
+  "dây chuyền may",
+  "xưởng may"
+ ],
+ "sewing-machine": [
+  "máy khâu",
+  "máy may",
+  "máy khâu đạp chân"
+ ],
+ "sewing-workstation": [
+  "bàn may",
+  "bàn thợ may",
+  "góc may vá"
+ ],
+ "shelf": [
+  "cái kệ",
+  "kệ",
+  "giá kệ"
+ ],
+ "shift-time-clock": [
+  "máy chấm công",
+  "máy bấm thẻ",
+  "chấm công"
+ ],
+ "ship-wheel": [
+  "bánh lái tàu",
+  "vô lăng tàu",
+  "bánh lái"
+ ],
+ "shipwreck": [
+  "xác tàu đắm",
+  "tàu đắm",
+  "xác tàu"
+ ],
+ "shoe-rack": [
+  "kệ giày dép",
+  "tủ giày",
+  "giá để giày"
+ ],
+ "shoe-shine": [
+  "hộp đánh giày",
+  "đồ nghề đánh giày",
+  "đánh giày"
+ ],
+ "shoe-shop-wall": [
+  "tiệm giày",
+  "kệ giày cửa hàng",
+  "tường giày"
+ ],
+ "shoeshine-stand": [
+  "ghế đánh giày",
+  "quầy đánh giày",
+  "ghế cao đánh giày"
+ ],
+ "shoji-wall": [
+  "cửa giấy shoji",
+  "cửa trượt giấy",
+  "vách giấy nhật"
+ ],
+ "shooting-gallery-stall": [
+  "trò bắn súng hội chợ",
+  "gian bắn vịt",
+  "bắn súng trúng thưởng"
+ ],
+ "shop-front": [
+  "cửa hàng nhỏ",
+  "mặt tiền cửa hàng",
+  "cửa tiệm"
+ ],
+ "shopping-cart": [
+  "xe đẩy siêu thị",
+  "xe đẩy mua hàng",
+  "xe đẩy hàng"
+ ],
+ "shower": [
+  "vòi sen",
+  "buồng tắm rèm",
+  "phòng tắm vòi sen"
+ ],
+ "shower-stall": [
+  "buồng tắm đứng",
+  "góc tắm vòi sen",
+  "vòi sen phun"
+ ],
+ "shrine": [
+  "miếu nhỏ",
+  "am thờ",
+  "miếu ven đường"
+ ],
+ "shrub": [
+  "bụi cây cắt tỉa",
+  "cây bụi tròn",
+  "bụi cây tròn"
+ ],
+ "sideboard": [
+  "tủ ly",
+  "tủ bát đĩa",
+  "tủ kính đựng ly"
+ ],
+ "sidewalk-co-tuong-crate": [
+  "cờ tướng vỉa hè",
+  "bàn cờ trên thùng",
+  "ván cờ vỉa hè"
+ ],
+ "sidewalk-tree-painted-trunk": [
+  "cây vỉa hè",
+  "cây sơn gốc trắng",
+  "cây đường phố"
+ ],
+ "sign": [
+  "biển chỉ dẫn",
+  "cột biển",
+  "tấm biển"
+ ],
+ "sign-gantry": [
+  "giàn biển báo cao tốc",
+  "biển chỉ hướng cao tốc",
+  "khung biển báo"
+ ],
+ "signpost": [
+  "biển chỉ đường",
+  "cột chỉ đường gỗ",
+  "biển chỉ lối"
+ ],
+ "silk-lantern-workshop": [
+  "xưởng đèn lồng",
+  "làm đèn lồng hội an",
+  "xưởng đèn lồng lụa"
+ ],
+ "silk-reeling-wheel": [
+  "guồng ươm tơ",
+  "guồng tơ",
+  "ươm tơ"
+ ],
+ "sinister-scarecrow": [
+  "bù nhìn ma",
+  "bù nhìn đáng sợ",
+  "bù nhìn áo đen"
+ ],
+ "sink": [
+  "bồn rửa bát",
+  "chậu rửa bát",
+  "bồn rửa"
+ ],
+ "sink-dish-rack": [
+  "bồn rửa chén",
+  "chậu rửa và giá bát",
+  "bồn rửa nhà bếp"
+ ],
+ "site-safety-sign": [
+  "biển an toàn là trên hết",
+  "bảng an toàn lao động",
+  "biển công trường"
+ ],
+ "site-worker-shack": [
+  "lán trại công nhân",
+  "lán công trường",
+  "lán thợ xây"
+ ],
+ "skate-ramp": [
+  "đường trượt ván",
+  "dốc trượt ván",
+  "sân trượt ván"
+ ],
+ "skyscraper": [
+  "tòa nhà chọc trời",
+  "nhà cao tầng",
+  "cao ốc"
+ ],
+ "sled": [
+  "xe trượt tuyết",
+  "xe trượt gỗ"
+ ],
+ "sleeper-bus-parked": [
+  "xe giường nằm",
+  "xe khách đường dài",
+  "xe khách giường nằm đỗ"
+ ],
+ "sleeping-bag": [
+  "túi ngủ",
+  "túi ngủ dã ngoại"
+ ],
+ "slide": [
+  "cầu trượt",
+  "cầu tuột"
+ ],
+ "sliding-balcony-door": [
+  "cửa kính ban công",
+  "cửa lùa ban công",
+  "cửa kính trượt"
+ ],
+ "small-plane": [
+  "máy bay cánh quạt",
+  "máy bay nhỏ",
+  "máy bay một động cơ"
+ ],
+ "smoked-meat-rack": [
+  "thịt trâu gác bếp",
+  "lạp xưởng gác bếp",
+  "giàn thịt hun khói"
+ ],
+ "snack-vending-machine": [
+  "máy bán đồ ăn vặt",
+  "máy bán bim bim",
+  "máy bán hàng tự động"
+ ],
+ "snail-stall": [
+  "quán ốc",
+  "sạp ốc",
+  "hàng ốc"
+ ],
+ "snake-plant-pot": [
+  "chậu lưỡi hổ",
+  "cây lưỡi hổ",
+  "chậu cây văn phòng"
+ ],
+ "snow-covered-car": [
+  "ô tô phủ tuyết",
+  "xe vùi tuyết",
+  "xe hơi đầy tuyết"
+ ],
+ "snow-drift-fence": [
+  "hàng rào vùi tuyết",
+  "đống tuyết",
+  "tuyết phủ hàng rào"
+ ],
+ "snow-pine": [
+  "cây thông phủ tuyết",
+  "thông tuyết",
+  "cây thông tuyết"
+ ],
+ "snowman": [
+  "người tuyết",
+  "ông già tuyết"
+ ],
+ "snowman-pair": [
+  "hai người tuyết",
+  "cặp người tuyết",
+  "người tuyết lớn nhỏ"
+ ],
+ "snowy-bare-oak": [
+  "cây sồi phủ tuyết",
+  "cây trụi lá mùa đông",
+  "cây sồi mùa đông"
+ ],
+ "snowy-bench-lamp": [
+  "ghế phủ tuyết",
+  "ghế công viên tuyết",
+  "đèn đường mùa đông"
+ ],
+ "snowy-bush": [
+  "bụi cây phủ tuyết",
+  "bụi tuyết",
+  "bụi cây tuyết"
+ ],
+ "soban": [
+  "bàn ăn thấp hàn quốc",
+  "mâm cơm hàn quốc",
+  "bàn soban"
+ ],
+ "soccer-goal": [
+  "khung thành",
+  "cầu môn",
+  "gôn bóng đá"
+ ],
+ "sofa": [
+  "ghế sô pha",
+  "sofa",
+  "trường kỷ nệm"
+ ],
+ "sofa2": [
+  "sofa dài",
+  "sofa ba chỗ",
+  "ghế sofa dài"
+ ],
+ "solar-panels": [
+  "tấm pin mặt trời",
+  "cánh đồng điện mặt trời",
+  "pin năng lượng mặt trời"
+ ],
+ "solar-system-model-stand": [
+  "mô hình hệ mặt trời",
+  "mô hình các hành tinh",
+  "hệ mặt trời mô hình"
+ ],
+ "son-tinh-mountain-ridge": [
+  "núi sơn tinh",
+  "dãy núi tản viên",
+  "núi dâng cao"
+ ],
+ "space-heater": [
+  "máy sưởi",
+  "lò sưởi điện",
+  "quạt sưởi"
+ ],
+ "speed-bag-platform": [
+  "bóng đấm tốc độ",
+  "bao đấm nhỏ",
+  "bóng tốc độ boxing"
+ ],
+ "speed-limit-sign": [
+  "biển hạn chế tốc độ",
+  "biển báo tốc độ",
+  "biển giới hạn tốc độ"
+ ],
+ "spellbook-stand": [
+  "giá sách phép",
+  "sách thần chú trên giá",
+  "sách phù thủy"
+ ],
+ "sphinx": [
+  "tượng nhân sư",
+  "nhân sư"
+ ],
+ "spice-baskets": [
+  "giỏ gia vị",
+  "thúng gia vị",
+  "hàng gia vị"
+ ],
+ "spiky-plant": [
+  "cây lá gai",
+  "cây thùa",
+  "cây dứa cảnh"
+ ],
+ "spin-exercise-bike": [
+  "xe đạp spinning",
+  "xe đạp tập spin",
+  "xe đạp tập phòng gym"
+ ],
+ "spinning-wheel": [
+  "xa quay sợi",
+  "guồng quay tơ",
+  "xa kéo sợi"
+ ],
+ "spiral-slide": [
+  "cầu trượt xoắn",
+  "cầu trượt ống",
+  "tháp cầu trượt"
+ ],
+ "spirit-board-table": [
+  "bàn cầu cơ",
+  "bàn gọi hồn",
+  "bàn phù thủy"
+ ],
+ "spirit-house-post": [
+  "miếu cột",
+  "miếu ông địa ven đường",
+  "nhà thần trên cột"
+ ],
+ "spirit-tablet-shrine": [
+  "khám thờ",
+  "bài vị",
+  "khám thờ bài vị"
+ ],
+ "spring-rider": [
+  "thú nhún lò xo",
+  "con vịt lò xo",
+  "thú nhún"
+ ],
+ "spring-roll-rolling-tray": [
+  "mâm cuốn nem",
+  "cuốn gỏi cuốn",
+  "bàn cuốn nem"
+ ],
+ "squat-toilet-flush": [
+  "bồn cầu xổm",
+  "nhà vệ sinh xổm"
+ ],
+ "squid-boat-lamps": [
+  "thuyền câu mực",
+  "thuyền mực đèn sáng",
+  "tàu câu mực"
+ ],
+ "squid-drying-line": [
+  "giàn phơi mực",
+  "mực phơi",
+  "dây phơi mực"
+ ],
+ "squid-grill-cart": [
+  "xe mực nướng",
+  "mực khô nướng",
+  "xe mực khô"
+ ],
+ "squirrel-on-tree-stump": [
+  "con sóc",
+  "sóc gặm hạt",
+  "sóc trên gốc cây"
+ ],
+ "stable": [
+  "chuồng ngựa",
+  "tàu ngựa"
+ ],
+ "stacked-chairs": [
+  "chồng ghế nhựa",
+  "ghế xếp chồng",
+  "ghế nhựa chồng"
+ ],
+ "stacked-shop-signboards": [
+  "nhà phố chi chít biển hiệu",
+  "biển hiệu chồng chéo",
+  "mặt phố biển quảng cáo"
+ ],
+ "stadium-scoreboard": [
+  "bảng tỉ số",
+  "bảng điện tử sân vận động",
+  "bảng tỷ số"
+ ],
+ "stage-curtain": [
+  "sân khấu",
+  "màn nhung đỏ",
+  "sân khấu nhà hát"
+ ],
+ "stage-podium-award": [
+  "bục trao giải",
+  "bục nhận giải",
+  "bục vinh quang"
+ ],
+ "stained-glass-window": [
+  "cửa kính màu",
+  "ô kính màu nhà thờ",
+  "cửa sổ kính màu"
+ ],
+ "stairs": [
+  "cầu thang",
+  "bậc thang",
+  "cầu thang bộ"
+ ],
+ "stairwell-electric-meters": [
+  "công tơ điện",
+  "hộp đồng hồ điện",
+  "công tơ cầu thang"
+ ],
+ "stall": [
+  "sạp hàng",
+  "quầy hàng chợ",
+  "sạp"
+ ],
+ "stall-awning": [
+  "sạp mái bạt",
+  "quầy hàng chợ phiên",
+  "sạp chợ trung đông"
+ ],
+ "standing-desk": [
+  "bàn đứng",
+  "bàn làm việc đứng"
+ ],
+ "standing-fan": [
+  "quạt cây",
+  "quạt đứng",
+  "quạt điện"
+ ],
+ "standing-mirror": [
+  "gương đứng",
+  "gương soi toàn thân",
+  "gương cây"
+ ],
+ "star-fruit-tree": [
+  "cây khế",
+  "cây khế ngọt",
+  "khế chín"
+ ],
+ "star-lantern-pole": [
+  "đèn ông sao trên cán",
+  "đèn sao năm cánh",
+  "đèn sao giấy bóng kính"
+ ],
+ "starfish-shell-sand-patch": [
+  "sao biển",
+  "bãi sao biển vỏ ốc",
+  "vỏ ốc trên cát"
+ ],
+ "station-clock-post": [
+  "đồng hồ nhà ga",
+  "cột đồng hồ ga",
+  "đồng hồ sân ga"
+ ],
+ "station-ticket-window": [
+  "quầy bán vé",
+  "quầy vé ga",
+  "phòng bán vé"
+ ],
+ "stationery-shelf": [
+  "kệ văn phòng phẩm",
+  "tiệm văn phòng phẩm",
+  "kệ sách vở"
+ ],
+ "statue": [
+  "bức tượng",
+  "tượng",
+  "pho tượng"
+ ],
+ "statue2": [
+  "tượng đồng",
+  "tượng đài",
+  "tượng người quảng trường"
+ ],
+ "steam-loco-front": [
+  "đầu tàu hơi nước",
+  "đầu máy hơi nước",
+  "tàu hơi nước cổ"
+ ],
+ "steam-train": [
+  "tàu hơi nước",
+  "tàu hỏa hơi nước",
+  "đầu máy xe lửa cổ"
+ ],
+ "stepping-stones": [
+  "đá bước qua suối",
+  "đường đá qua suối",
+  "bậc đá qua suối"
+ ],
+ "stilt-house": [
+  "nhà sàn",
+  "nhà sàn gỗ"
+ ],
+ "stone-aqueduct-arches": [
+  "cầu dẫn nước la mã",
+  "cầu máng đá",
+  "cống dẫn nước cổ"
+ ],
+ "stone-arch": [
+  "cổng đá",
+  "cổng vòm đá",
+  "cổng thành đá"
+ ],
+ "stone-bridge": [
+  "cầu đá",
+  "cầu đá vòm",
+  "cầu vòm đá"
+ ],
+ "stone-circle": [
+  "vòng đá cổ",
+  "vòng đá thiêng",
+  "bãi đá cổ"
+ ],
+ "stone-fence": [
+  "hàng rào đá",
+  "bờ rào đá",
+  "tường đá xếp"
+ ],
+ "stone-house": [
+  "nhà đá",
+  "nhà đá cổ",
+  "nhà phố đá"
+ ],
+ "stone-lantern": [
+  "đèn đá",
+  "đèn lồng đá",
+  "đèn đá nhật"
+ ],
+ "stone-lion": [
+  "sư tử đá",
+  "tượng sư tử đá",
+  "sư tử canh cửa"
+ ],
+ "stone-quern-mill": [
+  "cối xay đá hai thớt",
+  "cối đá xay bột",
+  "cối xay bột"
+ ],
+ "stone-stele": [
+  "bia đá",
+  "tấm bia đá",
+  "bia đá khắc chữ"
+ ],
+ "stone-steps": [
+  "bậc đá",
+  "bậc thềm đá",
+  "bậc đá cổ"
+ ],
+ "stool": [
+  "ghế đẩu",
+  "cái ghế đẩu"
+ ],
+ "store-patio-parasol-table": [
+  "bàn ô trước cửa hàng tiện lợi",
+  "bàn dù cửa hàng",
+  "bàn nhựa có dù"
+ ],
+ "storm-bent-palm": [
+  "dừa nghiêng trong bão",
+  "cây dừa bão",
+  "cây oằn trong bão"
+ ],
+ "storm-fallen-tree-road": [
+  "cây đổ chắn đường",
+  "cây đổ sau bão",
+  "cây bật gốc"
+ ],
+ "storm-flying-roof-sheet": [
+  "tôn bay",
+  "mái tôn bay",
+  "tấm tôn bay trong bão"
+ ],
+ "storm-leaning-power-pole": [
+  "cột điện nghiêng",
+  "cột điện đổ",
+  "cột điện sau bão"
+ ],
+ "storm-shutter-window": [
+  "cửa sổ đập trong bão",
+  "cửa chớp gỗ",
+  "cửa sổ gió bão"
+ ],
+ "storm-tied-down-roof": [
+  "nhà chằng chống bão",
+  "mái nhà chằng bao cát",
+  "nhà chống bão"
+ ],
+ "stove": [
+  "bếp nấu",
+  "cái bếp",
+  "bếp lò nấu"
+ ],
+ "straw-hut": [
+  "túp lều tranh",
+  "lều tranh",
+  "căn chòi tranh"
+ ],
+ "straw-pallet": [
+  "ổ rơm",
+  "đệm rơm",
+  "giường rơm"
+ ],
+ "stream": [
+  "dòng suối",
+  "con suối",
+  "suối nhỏ"
+ ],
+ "street-barber": [
+  "cắt tóc vỉa hè",
+  "thợ cắt tóc dạo",
+  "gương treo gốc cây"
+ ],
+ "street-cart": [
+  "xe đẩy hàng rong",
+  "xe đẩy bán đồ ăn",
+  "xe hàng rong kính"
+ ],
+ "street-flag-banner-pole": [
+  "cột đèn treo cờ",
+  "cờ đỏ sao vàng trên cột",
+  "cờ phướn ngày lễ"
+ ],
+ "street-food-table": [
+  "bàn ăn vỉa hè",
+  "quán ăn vỉa hè",
+  "quán cóc"
+ ],
+ "street-light": [
+  "đèn đường cong",
+  "cột đèn cao",
+  "đèn đường hiện đại"
+ ],
+ "street-mural-wall": [
+  "tranh tường",
+  "bức tường vẽ tranh",
+  "tường bích họa"
+ ],
+ "street-sign": [
+  "biển tên đường",
+  "biển đường phố",
+  "bảng tên phố"
+ ],
+ "street-vendor-cart": [
+  "xe đẩy trái cây",
+  "xe hàng phố cổ",
+  "xe trái cây gỗ"
+ ],
+ "street-wok-stove": [
+  "bếp chảo xào",
+  "chảo xào vỉa hè",
+  "bếp ga chảo to"
+ ],
+ "stretcher": [
+  "cáng",
+  "xe cáng",
+  "băng ca"
+ ],
+ "studio-lights": [
+  "đèn studio",
+  "đèn chụp ảnh",
+  "hai đèn softbox"
+ ],
+ "study-desk-lamp": [
+  "bàn học có đèn",
+  "góc học tập",
+  "bàn học ở nhà"
+ ],
+ "stump": [
+  "gốc cây",
+  "gốc cây cụt",
+  "mẩu gốc cây"
+ ],
+ "stupa": [
+  "bảo tháp trắng",
+  "tháp phật",
+  "tháp xá lợi"
+ ],
+ "styrofoam-veg-garden": [
+  "vườn rau thùng xốp",
+  "rau thùng xốp",
+  "vườn rau sân thượng"
+ ],
+ "submarine": [
+  "tàu ngầm",
+  "tàu ngầm vàng"
+ ],
+ "submarine-porthole-wall": [
+  "cửa sổ tàu ngầm",
+  "khoang tàu ngầm",
+  "ô cửa tròn tàu ngầm"
+ ],
+ "sugarcane": [
+  "cây mía",
+  "ruộng mía",
+  "bụi mía"
+ ],
+ "sugarcane-juice-cart": [
+  "xe nước mía",
+  "máy ép mía",
+  "quầy nước mía"
+ ],
+ "suitcases": [
+  "vali",
+  "chồng vali",
+  "hành lý"
+ ],
+ "summit-marker-cairn": [
+  "cột mốc đỉnh núi",
+  "ụ đá đỉnh núi",
+  "đỉnh núi"
+ ],
+ "sun-lounger": [
+  "ghế xếp bãi biển",
+  "ghế xếp vải sọc",
+  "ghế nằm vải bạt"
+ ],
+ "sun-rays": [
+  "mặt trời",
+  "ông mặt trời",
+  "tia nắng"
+ ],
+ "sundial": [
+  "đồng hồ mặt trời",
+  "nhật quỹ"
+ ],
+ "sunflower-giants-row": [
+  "hướng dương khổng lồ",
+  "hàng hướng dương cao",
+  "hoa hướng dương to"
+ ],
+ "sunflowers": [
+  "hoa hướng dương",
+  "hàng hướng dương",
+  "cánh đồng hướng dương"
+ ],
+ "sunken-amphora-jars": [
+  "bình gốm đắm",
+  "cổ vật tàu đắm",
+  "chum gốm dưới biển"
+ ],
+ "sunken-chest-bubbles": [
+  "rương báu dưới biển",
+  "rương chìm",
+  "rương kho báu đáy biển"
+ ],
+ "sunken-ship-bow": [
+  "mũi tàu đắm",
+  "mũi thuyền chìm",
+  "tàu buồm đắm"
+ ],
+ "supermarket-checkout": [
+  "quầy thanh toán siêu thị",
+  "quầy tính tiền siêu thị",
+  "băng chuyền thu ngân"
+ ],
+ "surf-rocks": [
+  "ghềnh đá",
+  "sóng vỗ ghềnh đá",
+  "bờ đá biển"
+ ],
+ "surfboard": [
+  "ván lướt sóng",
+  "tấm ván lướt"
+ ],
+ "surfboard-rack": [
+  "giá ván lướt sóng",
+  "giá ván lướt",
+  "kệ ván lướt sóng"
+ ],
+ "swim-starting-blocks": [
+  "bục xuất phát bơi",
+  "bệ xuất phát",
+  "bục nhảy bơi lội"
+ ],
+ "swimming-pool": [
+  "bể bơi",
+  "hồ bơi",
+  "thành bể bơi"
+ ],
+ "swimming-sea-turtle": [
+  "rùa biển",
+  "con rùa biển",
+  "rùa xanh"
+ ],
+ "swing-bucket": [
+  "gàu sòng",
+  "gàu tát nước",
+  "tát nước gàu dai"
+ ],
+ "swing-set": [
+  "xích đu sân chơi",
+  "cái xích đu",
+  "xích đu trẻ em"
+ ],
+ "sword-in-stone": [
+  "thanh kiếm cắm trong đá",
+  "kiếm trong đá",
+  "thanh gươm thần"
+ ],
+ "table": [
+  "cái bàn",
+  "bàn",
+  "bàn gỗ"
+ ],
+ "table-fan": [
+  "quạt bàn",
+  "quạt để bàn",
+  "quạt nhỏ"
+ ],
+ "tailor-cutting-table": [
+  "bàn cắt vải",
+  "bàn thợ may cắt vải",
+  "bàn cắt may"
+ ],
+ "tailor-stand": [
+  "ma nơ canh",
+  "người mẫu may đo",
+  "manocanh thợ may"
+ ],
+ "tall-grass": [
+  "cỏ cao",
+  "bãi cỏ cao",
+  "đám cỏ dại"
+ ],
+ "tam-golden-slipper-stand": [
+  "chiếc hài của tấm",
+  "hài thêu",
+  "chiếc hài"
+ ],
+ "tamarind-tree": [
+  "cây me",
+  "cây me già"
+ ],
+ "tank": [
+  "xe tăng",
+  "chiếc xe tăng"
+ ],
+ "tao-quan-offering": [
+  "lễ cúng ông công ông táo",
+  "cá chép tiễn táo quân",
+  "mâm cúng táo quân"
+ ],
+ "tap-hoa-shelf": [
+  "kệ tạp hóa đầy hàng",
+  "tiệm tạp hóa góc phố",
+  "kệ hàng tạp hóa chật"
+ ],
+ "tapestry": [
+  "tấm thảm treo tường",
+  "thảm thêu treo",
+  "thảm treo lâu đài"
+ ],
+ "tarp-canopy": [
+  "tấm bạt che",
+  "bạt che nắng",
+  "mái bạt chợ"
+ ],
+ "tavern-table": [
+  "bàn quán rượu",
+  "bàn gỗ quán trọ",
+  "quán rượu"
+ ],
+ "taxi": [
+  "xe taxi",
+  "taxi",
+  "taxi vàng"
+ ],
+ "taxi-rank-sign": [
+  "biển đón taxi",
+  "điểm đón taxi",
+  "bến taxi"
+ ],
+ "tea-basket": [
+  "gùi hái chè",
+  "cái gùi",
+  "gùi"
+ ],
+ "tea-bushes": [
+  "đồi chè",
+  "nương chè",
+  "luống chè"
+ ],
+ "tea-glass-cabinet": [
+  "tủ kính bày ấm chén",
+  "tủ chè",
+  "tủ trưng bày"
+ ],
+ "tea-set": [
+  "bộ ấm chén",
+  "bàn trà đạo",
+  "bộ trà"
+ ],
+ "tea-stall": [
+  "quán trà đá",
+  "hàng nước",
+  "quán nước chè"
+ ],
+ "tea-table": [
+  "bàn trà gỗ",
+  "bàn uống trà",
+  "ấm chén trên bàn"
+ ],
+ "teacher-desk": [
+  "bàn giáo viên",
+  "bàn cô giáo",
+  "bàn thầy giáo"
+ ],
+ "teacher-podium": [
+  "bục giảng giáo viên",
+  "bục giáo viên",
+  "bục cô giáo"
+ ],
+ "tear-off-day-calendar": [
+  "lịch bloc",
+  "lịch xé",
+  "lịch xé hàng ngày"
+ ],
+ "teepee": [
+  "lều da đỏ",
+  "lều thổ dân",
+  "lều hình nón"
+ ],
+ "telescope": [
+  "kính thiên văn",
+  "ống nhòm thiên văn"
+ ],
+ "television": [
+  "tivi màn hình phẳng",
+  "tivi trên kệ",
+  "tivi phẳng"
+ ],
+ "temple-bell": [
+  "chuông chùa",
+  "quả chuông đồng chùa",
+  "đại hồng chung"
+ ],
+ "temple-drum": [
+  "trống chùa",
+  "trống đình",
+  "trống đỏ lớn"
+ ],
+ "temple-gate": [
+  "cổng tam quan",
+  "cổng chùa",
+  "tam quan"
+ ],
+ "tennis-net": [
+  "lưới tennis",
+  "sân quần vợt",
+  "lưới quần vợt"
+ ],
+ "tent": [
+  "cái lều",
+  "lều",
+  "lều bạt"
+ ],
+ "tent-campfire": [
+  "lều và lửa trại",
+  "khu cắm trại",
+  "chỗ cắm trại"
+ ],
+ "termite-mound": [
+  "tổ mối",
+  "ụ mối",
+  "gò mối"
+ ],
+ "terrace-step-section": [
+  "bậc ruộng bậc thang",
+  "thửa ruộng bậc thang",
+  "bờ ruộng bậc thang"
+ ],
+ "tet-candy-tray": [
+  "khay mứt tết",
+  "hộp mứt tết",
+  "khay bánh kẹo tết"
+ ],
+ "tet-couplets": [
+  "câu đối tết",
+  "câu đối đỏ",
+  "đôi câu đối"
+ ],
+ "tet-feast-table": [
+  "mâm cỗ tết",
+  "bàn tiệc tết",
+  "mâm cơm ngày tết"
+ ],
+ "tet-flower-cart": [
+  "xe hoa tết",
+  "xe đạp chở đào quất",
+  "xe chở hoa tết"
+ ],
+ "tet-watermelons": [
+  "dưa hấu tết",
+  "dưa hấu khắc chữ",
+  "đống dưa hấu"
+ ],
+ "thach-sanh-banyan-hut": [
+  "túp lều thạch sanh",
+  "lều gốc đa",
+  "lều thạch sanh"
+ ],
+ "thach-sanh-magic-rice-pot": [
+  "niêu cơm thần",
+  "niêu cơm thạch sanh",
+  "niêu đất"
+ ],
+ "thi-tree-golden-fruit": [
+  "cây thị",
+  "quả thị",
+  "thị thơm"
+ ],
+ "thorn-hedge": [
+  "bụi gai",
+  "bờ rào gai",
+  "rừng gai"
+ ],
+ "throne": [
+  "cái ngai",
+  "ngai",
+  "ghế ngai"
+ ],
+ "throne-dais": [
+  "bệ ngai",
+  "bậc ngai vàng",
+  "bệ đá điện vua"
+ ],
+ "thuy-tinh-storm-wave": [
+  "sóng dữ thủy tinh",
+  "sóng thần",
+  "con sóng khổng lồ"
+ ],
+ "ticket-booth": [
+  "quầy bán vé nhỏ",
+  "phòng vé",
+  "chòi bán vé"
+ ],
+ "ticket-touch-kiosk": [
+  "máy bán vé tự động",
+  "máy mua vé rạp phim",
+  "ki ốt bán vé"
+ ],
+ "tiger-crouching-in-grass": [
+  "con hổ",
+  "hổ rình mồi",
+  "cọp"
+ ],
+ "tile-roof-covered-bridge": [
+  "cầu ngói",
+  "cầu mái ngói",
+  "cầu ngói cổ"
+ ],
+ "tiled-wash-basin-mirror": [
+  "lavabo có gương",
+  "chậu rửa mặt nhà tắm",
+  "bồn rửa gương tủ"
+ ],
+ "timber-house": [
+  "nhà khung gỗ trung cổ",
+  "nhà gỗ trung cổ",
+  "nhà khung gỗ"
+ ],
+ "tin-eave": [
+  "mái tôn",
+  "hiên mái tôn",
+  "mái hiên tôn"
+ ],
+ "tire-stack": [
+  "chồng lốp xe",
+  "lốp xe cũ",
+  "đống lốp"
+ ],
+ "tire-swing": [
+  "xích đu lốp xe",
+  "đu lốp xe",
+  "lốp xe treo"
+ ],
+ "tofu-tray": [
+  "mẹt đậu phụ",
+  "hàng đậu phụ",
+  "đậu hũ"
+ ],
+ "toilet": [
+  "bồn cầu",
+  "nhà vệ sinh",
+  "toilet"
+ ],
+ "tokonoma-alcove": [
+  "hốc tường tokonoma",
+  "góc trang trí nhật",
+  "hốc treo tranh nhật"
+ ],
+ "toll-booth": [
+  "trạm thu phí",
+  "trạm thu phí cao tốc",
+  "trạm bot"
+ ],
+ "tombstone-cross": [
+  "bia mộ thánh giá",
+  "mộ thánh giá",
+  "mộ có thập giá"
+ ],
+ "top-load-washer-lid": [
+  "máy giặt mở nắp",
+  "máy giặt nắp kính",
+  "máy giặt cửa trên mở"
+ ],
+ "torii": [
+  "cổng torii",
+  "cổng đền nhật",
+  "cổng đỏ nhật bản"
+ ],
+ "tortoise-stele": [
+  "bia đá rùa",
+  "bia tiến sĩ",
+  "bia đội rùa"
+ ],
+ "totem-pole": [
+  "cột vật tổ",
+  "cột totem",
+  "cột thờ thổ dân"
+ ],
+ "towel-rail": [
+  "giá treo khăn",
+  "thanh treo khăn tắm",
+  "sọt đồ phòng tắm"
+ ],
+ "tower-crane": [
+  "cần cẩu tháp",
+  "cẩu tháp",
+  "cần trục xây dựng"
+ ],
+ "tower-window": [
+  "tòa tháp cao",
+  "cửa sổ tháp",
+  "tháp công chúa tóc mây"
+ ],
+ "town-house": [
+  "nhà phố",
+  "nhà mặt phố",
+  "dãy nhà phố"
+ ],
+ "toy-box": [
+  "hộp đồ chơi",
+  "thùng đồ chơi",
+  "rương đồ chơi gỗ"
+ ],
+ "toy-chest": [
+  "rương đồ chơi",
+  "hòm đồ chơi sơn màu",
+  "hộp đồ chơi mở nắp"
+ ],
+ "toy-shop-shelf": [
+  "kệ đồ chơi",
+  "tiệm đồ chơi",
+  "kệ gấu bông"
+ ],
+ "tra-da-corner": [
+  "góc trà đá",
+  "trà đá vỉa hè",
+  "cốc trà đá"
+ ],
+ "tractor": [
+  "máy cày",
+  "xe máy kéo",
+  "máy kéo"
+ ],
+ "traffic-cone": [
+  "cọc tiêu",
+  "nón giao thông",
+  "cọc chóp"
+ ],
+ "traffic-light": [
+  "đèn giao thông",
+  "đèn xanh đèn đỏ",
+  "cột đèn tín hiệu"
+ ],
+ "traffic-signal-mast": [
+  "cột đèn giao thông",
+  "đèn tín hiệu ngã tư",
+  "đèn đỏ ngã tư"
+ ],
+ "train-car": [
+  "toa tàu",
+  "toa xe lửa",
+  "toa hành khách"
+ ],
+ "train-handrail-straps": [
+  "tay nắm tàu điện",
+  "tay vịn treo",
+  "quai nắm trên tàu"
+ ],
+ "tram": [
+  "tàu điện",
+  "xe điện leng keng",
+  "tàu điện cổ"
+ ],
+ "trash-can": [
+  "thùng rác",
+  "thùng rác công cộng",
+  "sọt rác"
+ ],
+ "treadle-rice-pounder": [
+  "cối giã gạo đạp chân",
+  "cối đạp",
+  "chày đạp"
+ ],
+ "treadmill": [
+  "máy chạy bộ",
+  "máy tập chạy"
+ ],
+ "treasure-chest-open": [
+  "rương kho báu",
+  "rương châu báu mở",
+  "hòm kho báu"
+ ],
+ "treasure-map-table": [
+  "bàn bản đồ kho báu",
+  "bản đồ kho báu",
+  "bàn thuyền trưởng"
+ ],
+ "treasure-pile": [
+  "đống vàng",
+  "kho báu",
+  "đống châu báu"
+ ],
+ "tree": [
+  "cái cây",
+  "cây",
+  "cây xanh"
+ ],
+ "tree-house": [
+  "nhà trên cây",
+  "ngôi nhà trên cây"
+ ],
+ "tree-stump-axe": [
+  "gốc cây cắm rìu",
+  "gốc chẻ củi",
+  "rìu chẻ củi"
+ ],
+ "tribunal-desk": [
+  "án thư công đường",
+  "bàn xử án",
+  "công đường"
+ ],
+ "trifold-foam-mattress": [
+  "nệm gấp ba",
+  "nệm mút",
+  "nệm phòng trọ"
+ ],
+ "tro-loft-bed-ladder": [
+  "gác lửng phòng trọ",
+  "gác xép",
+  "giường gác lửng"
+ ],
+ "trojan-horse": [
+  "ngựa gỗ thành troy",
+  "con ngựa gỗ khổng lồ",
+  "ngựa thành troa"
+ ],
+ "troll-bridge": [
+  "cầu đá có quỷ",
+  "cầu đá cổ",
+  "gầm cầu đá"
+ ],
+ "trolley-speaker": [
+  "loa kéo",
+  "loa kẹo kéo",
+  "loa karaoke di động"
+ ],
+ "trophy-shelf": [
+  "kệ cúp",
+  "tủ cúp huy chương",
+  "kệ cúp thưởng"
+ ],
+ "truck": [
+  "xe tải",
+  "xe tải chở hàng"
+ ],
+ "tube-house": [
+  "nhà ống",
+  "nhà phố ống",
+  "nhà ống mặt tiền"
+ ],
+ "turnstile": [
+  "cửa soát vé",
+  "cổng soát vé",
+  "cửa xoay soát vé"
+ ],
+ "turtle-tower-islet": [
+  "tháp rùa",
+  "tháp rùa hồ gươm",
+  "đảo tháp rùa"
+ ],
+ "turtles-sunning-on-log": [
+  "rùa phơi nắng",
+  "đàn rùa",
+  "rùa trên khúc gỗ"
+ ],
+ "tv": [
+  "cái tivi",
+  "tivi",
+  "ti vi"
+ ],
+ "tv-antenna": [
+  "ăng ten tivi",
+  "cột ăng ten",
+  "ăng ten xương cá"
+ ],
+ "tv-cabinet": [
+  "kệ tivi",
+  "tủ tivi",
+  "kệ tivi máy game"
+ ],
+ "tv-camera": [
+  "máy quay",
+  "máy quay truyền hình",
+  "camera trường quay"
+ ],
+ "tv-store-screen-wall": [
+  "tường tivi",
+  "cửa hàng điện máy",
+  "dãy tivi trưng bày"
+ ],
+ "ubnd-office-front": [
+  "ủy ban nhân dân",
+  "trụ sở ủy ban",
+  "ubnd phường"
+ ],
+ "ufo": [
+  "đĩa bay",
+  "vật thể bay",
+  "ufo"
+ ],
+ "umbrella-stand": [
+  "giá để ô",
+  "ống cắm ô",
+  "thùng ô dù"
+ ],
+ "vase": [
+  "lọ hoa",
+  "bình hoa",
+  "bình gốm"
+ ],
+ "ve-chai-scrap-heap": [
+  "bãi ve chai",
+  "đống phế liệu",
+  "ve chai"
+ ],
+ "vegetable-mat": [
+  "mẹt rau",
+  "rau trải vỉa hè",
+  "hàng rau"
+ ],
+ "vegetable-patch": [
+  "vườn rau",
+  "luống rau",
+  "luống bắp cải"
+ ],
+ "velvet-rope": [
+  "dây chắn nhung",
+  "cột dây chắn",
+  "rào dây nhung"
+ ],
+ "vending-machine": [
+  "máy bán nước tự động",
+  "máy bán nước",
+  "máy bán nước ngọt"
+ ],
+ "viking-ship": [
+  "thuyền viking",
+  "tàu viking",
+  "thuyền rồng bắc âu"
+ ],
+ "village-gate": [
+  "cổng làng",
+  "cổng làng mái ngói"
+ ],
+ "village-house": [
+  "nhà quê",
+  "nhà ba gian",
+  "nhà ngói làng quê"
+ ],
+ "vintage-vespa-parked": [
+  "xe vespa",
+  "vespa cổ",
+  "xe vespa cổ"
+ ],
+ "vn-pine": [
+  "cây thông ta",
+  "thông già",
+  "cây thông mấp mô"
+ ],
+ "volcano": [
+  "núi lửa",
+  "núi lửa phun",
+  "núi lửa dung nham"
+ ],
+ "vong-phu-mother-rock": [
+  "hòn vọng phu",
+  "đá vọng phu",
+  "núi vọng phu"
+ ],
+ "votive-paper-burner": [
+  "thùng đốt vàng mã",
+  "lò hóa vàng",
+  "đốt vàng mã"
+ ],
+ "waiting-chairs": [
+  "ghế chờ",
+  "dãy ghế chờ nhựa",
+  "ghế phòng chờ"
+ ],
+ "wall": [
+  "bức tường gạch",
+  "tường gạch thấp",
+  "tường rào"
+ ],
+ "wall-art-trio": [
+  "bộ tranh treo phòng khách",
+  "tranh sơn mài",
+  "ba bức tranh"
+ ],
+ "wall-calendar": [
+  "lịch treo tường",
+  "tờ lịch",
+  "lịch tường"
+ ],
+ "wall-clock": [
+  "đồng hồ treo tường tròn",
+  "đồng hồ tròn",
+  "đồng hồ tường"
+ ],
+ "wall-fan": [
+  "quạt treo tường",
+  "quạt tường"
+ ],
+ "wall-lantern": [
+  "đèn tường",
+  "đèn lồng treo tường",
+  "đèn gắn tường"
+ ],
+ "wall-map": [
+  "bản đồ treo tường",
+  "tấm bản đồ",
+  "bản đồ lớn"
+ ],
+ "wall-picture": [
+  "bức tranh treo tường",
+  "khung ảnh",
+  "bức tranh"
+ ],
+ "wall-scroll": [
+  "tranh chữ",
+  "câu đối treo",
+  "tranh thư pháp"
+ ],
+ "wall-shackles": [
+  "xiềng xích",
+  "cùm sắt",
+  "xích tường ngục"
+ ],
+ "wall-shelf": [
+  "kệ treo tường",
+  "giá treo tường",
+  "kệ nhỏ trên tường"
+ ],
+ "wall-shelf-books": [
+  "kệ sách treo tường",
+  "giá sách treo",
+  "kệ nổi"
+ ],
+ "wall-torch": [
+  "đuốc treo tường",
+  "ngọn đuốc",
+  "đuốc lâu đài"
+ ],
+ "wall-tv": [
+  "tivi treo tường",
+  "tivi phòng khách"
+ ],
+ "wall-water-heater-shower": [
+  "bình nóng lạnh",
+  "vòi sen bình nóng lạnh",
+  "nhà tắm bình nóng lạnh"
+ ],
+ "wandering-souls-offering": [
+  "mâm cúng cô hồn",
+  "cúng cô hồn",
+  "bàn cúng rằm tháng bảy"
+ ],
+ "war-banner": [
+  "cờ trận",
+  "cờ hiệu",
+  "cờ soái"
+ ],
+ "war-drum-frame": [
+  "trống trận",
+  "trống trận treo",
+  "trống chiến"
+ ],
+ "ward-police-station-front": [
+  "công an phường",
+  "trụ sở công an",
+  "đồn công an"
+ ],
+ "wardrobe": [
+  "tủ quần áo",
+  "tủ áo",
+  "tủ gỗ"
+ ],
+ "washing-line": [
+  "dây phơi đầy đồ",
+  "quần áo phơi",
+  "dây phơi giặt giũ"
+ ],
+ "washing-machine": [
+  "máy giặt cửa trên",
+  "máy giặt lồng đứng",
+  "cái máy giặt"
+ ],
+ "watch-hut": [
+  "chòi canh tranh",
+  "chòi canh đồng",
+  "lều canh ruộng"
+ ],
+ "watchtower": [
+  "tháp canh",
+  "chòi gác gỗ",
+  "vọng gác"
+ ],
+ "water-buffalo-cart": [
+  "xe chở rơm",
+  "xe trâu chở cỏ",
+  "xe cỏ khô"
+ ],
+ "water-cooler": [
+  "cây nước",
+  "bình nước văn phòng",
+  "cây nước nóng lạnh"
+ ],
+ "water-filter": [
+  "máy lọc nước",
+  "máy lọc nước ro"
+ ],
+ "water-jar": [
+  "chum nước",
+  "cái chum",
+  "vại nước"
+ ],
+ "water-jug-delivery-moto": [
+  "xe chở bình nước",
+  "xe giao nước bình",
+  "xe máy chở nước"
+ ],
+ "water-lilies": [
+  "hoa súng",
+  "ao súng",
+  "lá súng"
+ ],
+ "water-puppet-stage": [
+  "nhà thủy đình múa rối",
+  "múa rối nước",
+  "sân khấu múa rối nước"
+ ],
+ "water-rice-pounder": [
+  "cối giã gạo nước",
+  "cối nước",
+  "cối gạo chạy bằng nước"
+ ],
+ "water-tower-tank": [
+  "tháp nước",
+  "bồn nước trên tháp",
+  "tháp nước thép"
+ ],
+ "water-trough": [
+  "máng nước",
+  "máng gỗ",
+  "máng uống nước"
+ ],
+ "water-wheel": [
+  "guồng nước tre",
+  "guồng tre",
+  "bánh xe nước tre"
+ ],
+ "waterfall": [
+  "thác nước",
+  "ngọn thác",
+  "thác"
+ ],
+ "waterfall-cascade": [
+  "thác nước rêu phong",
+  "thác đổ",
+  "thác nhiều tầng"
+ ],
+ "wealth-god-altar": [
+  "bàn thờ thần tài",
+  "bàn thờ ông địa",
+  "bàn thờ thần tài thổ địa"
+ ],
+ "weapon-rack": [
+  "giá vũ khí gươm giáo",
+  "giá gươm giáo",
+  "kệ binh khí"
+ ],
+ "weather-vane": [
+  "chong chóng gió",
+  "chong chóng con gà",
+  "chỉ hướng gió"
+ ],
+ "wedding-arch": [
+  "cổng cưới",
+  "cổng hoa cưới",
+  "cổng hoa"
+ ],
+ "wedding-banquet-round-table": [
+  "bàn tiệc cưới",
+  "tiệc cưới",
+  "bàn cỗ cưới"
+ ],
+ "wedding-cake-tower": [
+  "bánh cưới",
+  "bánh cưới nhiều tầng",
+  "bánh kem cưới"
+ ],
+ "wedding-gift-trays": [
+  "mâm quả",
+  "mâm quả cưới",
+  "tráp ăn hỏi"
+ ],
+ "wedding-tent": [
+  "rạp cưới",
+  "rạp đám cưới",
+  "phông rạp cưới"
+ ],
+ "weeping-cherry-tree": [
+  "anh đào rủ",
+  "cây anh đào rủ",
+  "hoa anh đào rủ"
+ ],
+ "well": [
+  "cái giếng",
+  "giếng làng",
+  "giếng nước"
+ ],
+ "well-rice-washing-basin": [
+  "giếng vo gạo",
+  "chậu vo gạo",
+  "giếng gạch sân nhà"
+ ],
+ "well-sweep": [
+  "cần vọt",
+  "giếng cần vọt",
+  "giếng gàu"
+ ],
+ "whack-a-mole-game": [
+  "trò đập chuột",
+  "máy đập chuột",
+  "đập chuột chũi"
+ ],
+ "whale-bone-arch": [
+  "vòm xương cá voi",
+  "cổng xương cá voi",
+  "xương hàm cá voi"
+ ],
+ "whale-shrine-ca-ong": [
+  "lăng ông nam hải",
+  "miếu cá ông",
+  "lăng cá ông"
+ ],
+ "wheelbarrow": [
+  "xe cút kít",
+  "xe rùa",
+  "xe đẩy một bánh"
+ ],
+ "wheelchair": [
+  "xe lăn",
+  "chiếc xe lăn"
+ ],
+ "white-house": [
+  "nhà trắng địa trung hải",
+  "nhà quét vôi trắng",
+  "nhà trắng mái ngói đỏ"
+ ],
+ "whiteboard": [
+  "bảng trắng",
+  "bảng trắng văn phòng",
+  "bảng viết bút lông"
+ ],
+ "wild-boar-rooting": [
+  "lợn rừng",
+  "heo rừng",
+  "con lợn lòi"
+ ],
+ "wildflower-bush": [
+  "bụi hoa dại",
+  "khóm hoa dại"
+ ],
+ "wildflowers": [
+  "hoa dại",
+  "hoa cỏ dại",
+  "cỏ hoa"
+ ],
+ "will-o-wisps": [
+  "ma trơi",
+  "đốm ma trơi",
+  "lửa ma trơi"
+ ],
+ "willow-by-pond": [
+  "liễu bên ao",
+  "cây liễu già",
+  "liễu rủ bên ao"
+ ],
+ "willow-tree": [
+  "cây liễu",
+  "liễu rủ",
+  "cây liễu bên hồ"
+ ],
+ "wind-bent-grass": [
+  "cỏ gió",
+  "cỏ rạp trong gió",
+  "cỏ dại gió thổi"
+ ],
+ "wind-broken-umbrella": [
+  "ô bị lật",
+  "chiếc ô gãy",
+  "dù lật ngược"
+ ],
+ "wind-chime": [
+  "chuông gió",
+  "phong linh",
+  "chuông gió thủy tinh"
+ ],
+ "wind-turbine": [
+  "tua bin gió",
+  "cối xay điện gió",
+  "cột điện gió"
+ ],
+ "windmill": [
+  "cối xay gió",
+  "cối xay gió cổ"
+ ],
+ "window": [
+  "cửa sổ",
+  "khung cửa sổ",
+  "ô cửa sổ"
+ ],
+ "window-blinds": [
+  "rèm sáo",
+  "cửa sổ rèm lá",
+  "rèm văn phòng"
+ ],
+ "window-curtains": [
+  "cửa sổ có rèm",
+  "rèm cửa",
+  "rèm cửa sổ"
+ ],
+ "windsock": [
+  "ống gió",
+  "túi gió",
+  "ống chỉ hướng gió"
+ ],
+ "wine-press": [
+  "máy ép nho",
+  "máy ép rượu vang",
+  "bồn ép nho"
+ ],
+ "wingback-chair": [
+  "ghế bành tai",
+  "ghế bành lưng cao",
+  "ghế thư viện"
+ ],
+ "winnowing-basket": [
+  "cái nia",
+  "nia sàng gạo",
+  "mẹt sàng"
+ ],
+ "wishing-well": [
+  "giếng ước",
+  "giếng điều ước",
+  "giếng thần"
+ ],
+ "witch-broom-rack": [
+  "giá chổi phù thủy",
+  "chổi phù thủy",
+  "mũ phù thủy"
+ ],
+ "witch-hut": [
+  "túp lều phù thủy",
+  "nhà phù thủy",
+  "lều mụ phù thủy"
+ ],
+ "witness-stand": [
+  "bục nhân chứng",
+  "vành móng ngựa",
+  "bục khai"
+ ],
+ "wizard-staff-stand": [
+  "gậy phù thủy",
+  "cây gậy phép",
+  "giá gậy pháp sư"
+ ],
+ "wizard-tower": [
+  "tháp phù thủy",
+  "tháp pháp sư",
+  "tòa tháp phù thủy"
+ ],
+ "wolf-howling-on-rock": [
+  "chó sói",
+  "sói tru",
+  "sói xám"
+ ],
+ "wood-carving-bench": [
+  "bàn chạm khắc gỗ",
+  "bàn thợ chạm",
+  "xưởng điêu khắc gỗ"
+ ],
+ "wood-stove": [
+  "bếp củi nhà quê",
+  "bếp đun củi",
+  "bếp củi nồi đen"
+ ],
+ "wooden-bucket": [
+  "xô gỗ",
+  "thùng gỗ múc nước",
+  "gàu gỗ"
+ ],
+ "wooden-fence": [
+  "hàng rào gỗ",
+  "rào ván gỗ",
+  "hàng rào gỗ quê"
+ ],
+ "wooden-fish-bell-stand": [
+  "mõ",
+  "mõ và chuông",
+  "mõ tụng kinh"
+ ],
+ "wooden-house": [
+  "nhà gỗ quê",
+  "nhà gỗ mái ngói",
+  "căn nhà gỗ"
+ ],
+ "wooden-stool": [
+  "ghế gỗ thấp",
+  "ghế đẩu gỗ",
+  "ghế con"
+ ],
+ "wooden-trunk": [
+  "rương gỗ sơn mài",
+  "hòm gỗ cũ",
+  "cái rương cũ"
+ ],
+ "woodpile": [
+  "đống củi gỗ",
+  "củi gỗ",
+  "đống củi khúc"
+ ],
+ "workbench": [
+  "bàn thợ mộc",
+  "bàn mộc",
+  "bàn làm việc thợ"
+ ],
+ "xe-lam-three-wheeler": [
+  "xe lam",
+  "xe lam ba bánh"
+ ],
+ "xe-loi-mekong-motorcart": [
+  "xe lôi",
+  "xe lôi miền tây",
+  "xe máy kéo thùng"
+ ],
+ "xe-om-corner": [
+  "góc xe ôm",
+  "chỗ đợi xe ôm",
+  "bác xe ôm"
+ ],
+ "xoi-basket": [
+  "thúng xôi",
+  "mẹt xôi",
+  "hàng xôi"
+ ],
+ "xoi-steamer-clay-stove": [
+  "chõ xôi",
+  "nồi đồ xôi",
+  "bếp đồ xôi"
+ ],
+ "xray-box": [
+  "đèn đọc phim x quang",
+  "phim x quang",
+  "hộp đèn x quang"
+ ],
+ "yatai": [
+  "xe đẩy yatai",
+  "quán xe đẩy nhật",
+  "quán ramen xe đẩy"
+ ],
+ "yoga-mat-blocks": [
+  "thảm yoga",
+  "thảm tập yoga",
+  "gạch yoga"
+ ],
+ "yurt": [
+  "lều mông cổ",
+  "lều nỉ",
+  "lều du mục"
+ ],
+ "zabuton": [
+  "đệm ngồi nhật",
+  "nệm zabuton",
+  "đệm ngồi bệt"
+ ],
+ "zen-garden": [
+  "vườn đá thiền",
+  "vườn thiền",
+  "vườn cát đá nhật"
+ ],
+ "zil-soviet-truck": [
+  "xe zil",
+  "xe tải zil",
+  "xe quân sự zil"
+ ],
+ "zip-cover-wardrobe": [
+  "tủ vải khung sắt",
+  "tủ vải",
+  "tủ quần áo vải"
+ ],
+ "spaceship-control-console": [
+  "bảng điều khiển tàu vũ trụ",
+  "buồng lái tàu vũ trụ",
+  "bàn điều khiển"
+ ],
+ "scifi-captain-chair": [
+  "ghế thuyền trưởng",
+  "ghế chỉ huy tàu vũ trụ"
+ ],
+ "hologram-table": [
+  "bàn hologram",
+  "bàn chiếu ảnh 3 chiều",
+  "bản đồ ba chiều"
+ ],
+ "spaceship-porthole": [
+  "cửa sổ tàu vũ trụ",
+  "ô cửa tròn nhìn ra vũ trụ"
+ ],
+ "airlock-door": [
+  "cửa khoang tàu vũ trụ",
+  "cửa áp suất",
+  "cửa khoang"
+ ],
+ "spaceship-wall-panel": [
+  "vách tàu vũ trụ",
+  "hành lang tàu vũ trụ",
+  "trạm vũ trụ"
+ ],
+ "cryo-sleep-pod": [
+  "buồng ngủ đông",
+  "khoang ngủ đông",
+  "buồng đông lạnh"
+ ],
+ "reactor-core": [
+  "lõi năng lượng",
+  "lò phản ứng",
+  "phòng động cơ tàu"
+ ],
+ "teleporter-pad": [
+  "máy dịch chuyển",
+  "bệ dịch chuyển tức thời"
+ ],
+ "lunar-lander": [
+  "tàu đổ bộ mặt trăng",
+  "module đổ bộ"
+ ],
+ "moon-rover": [
+  "xe tự hành",
+  "xe thám hiểm mặt trăng",
+  "xe thám hiểm sao hỏa"
+ ],
+ "planted-space-flag": [
+  "lá cờ cắm trên mặt trăng",
+  "cắm cờ trên hành tinh"
+ ],
+ "impact-crater": [
+  "hố thiên thạch",
+  "miệng hố va chạm",
+  "hố mặt trăng"
+ ],
+ "glowing-alien-crystals": [
+  "tinh thể phát sáng",
+  "pha lê ngoài hành tinh",
+  "mỏ tinh thể"
+ ],
+ "alien-plant": [
+  "cây ngoài hành tinh",
+  "cây lạ phát sáng"
+ ],
+ "alien-mushroom-tree": [
+  "cây nấm khổng lồ",
+  "nấm phát sáng ngoài hành tinh"
+ ],
+ "landed-starship": [
+  "phi thuyền",
+  "tàu vũ trụ hạ cánh",
+  "con tàu vũ trụ"
+ ],
+ "planet-in-sky": [
+  "hành tinh trên trời",
+  "trái đất nhìn từ mặt trăng",
+  "hành tinh khổng lồ"
+ ],
+ "ringed-planet": [
+  "sao thổ",
+  "hành tinh có vành đai"
+ ],
+ "starfield-backdrop": [
+  "bầu trời sao",
+  "không gian vũ trụ",
+  "dải ngân hà",
+  "tinh vân"
+ ],
+ "futuristic-glass-tower": [
+  "tòa tháp tương lai",
+  "nhà chọc trời tương lai",
+  "thành phố tương lai"
+ ],
+ "hover-car": [
+  "xe bay",
+  "ô tô bay"
+ ],
+ "time-machine": [
+  "cỗ máy thời gian",
+  "máy du hành thời gian"
+ ],
+ "patrol-robot": [
+  "robot tuần tra",
+  "người máy",
+  "android"
+ ],
+ "twin-suns": [
+  "hai mặt trời",
+  "hai mặt trời trên trời",
+  "bầu trời hai mặt trời"
+ ],
+ "earth-and-sun": [
+  "trái đất cạnh mặt trời",
+  "trái đất và mặt trời",
+  "hệ mặt trời"
+ ],
+ "moon-closeup": [
+  "mặt trăng",
+  "mặt trăng khổng lồ",
+  "mặt trăng nhìn gần"
+ ],
+ "crescent-moon": [
+  "trăng khuyết",
+  "trăng lưỡi liềm"
+ ],
+ "solar-eclipse": [
+  "nhật thực",
+  "nhật thực toàn phần"
+ ],
+ "black-hole": [
+  "hố đen",
+  "hố đen vũ trụ"
+ ],
+ "comet-in-sky": [
+  "sao chổi"
+ ],
+ "meteor-shower": [
+  "mưa sao băng",
+  "sao băng"
+ ],
+ "falling-meteor": [
+  "thiên thạch rơi",
+  "thiên thạch lao xuống",
+  "thiên thạch va chạm",
+  "tiểu hành tinh rơi"
+ ],
+ "asteroid-field": [
+  "vành đai tiểu hành tinh",
+  "đá trôi trong vũ trụ",
+  "tiểu hành tinh"
+ ],
+ "exploding-planet": [
+  "hành tinh nổ tung",
+  "trái đất nổ tung",
+  "hành tinh vỡ vụn"
+ ],
+ "red-giant-sun": [
+  "mặt trời đỏ khổng lồ",
+  "sao khổng lồ đỏ",
+  "mặt trời sắp tắt"
+ ],
+ "alien-mothership": [
+  "tàu mẹ ngoài hành tinh",
+  "đĩa bay khổng lồ",
+  "người ngoài hành tinh xâm lược"
+ ],
+ "sky-laser-beam": [
+  "tia laser từ trời",
+  "tia hủy diệt",
+  "tia sáng hủy diệt"
+ ],
+ "burning-impact-crater": [
+  "hố thiên thạch đang cháy",
+  "nơi thiên thạch rơi",
+  "hố va chạm bốc khói"
+ ],
+ "ruined-city-block": [
+  "thành phố đổ nát",
+  "thành phố bị hủy diệt",
+  "tận thế",
+  "hậu tận thế",
+  "đống đổ nát"
+ ],
+ "toppled-skyscraper": [
+  "tòa nhà đổ sập",
+  "nhà chọc trời gãy đổ"
+ ],
+ "burnt-out-car": [
+  "xe cháy rụi",
+  "xác ô tô cháy"
+ ],
+ "fireball-explosion": [
+  "vụ nổ",
+  "quả cầu lửa",
+  "vụ nổ lớn"
+ ],
+ "giant-war-robot": [
+  "robot hủy diệt",
+  "robot chiến đấu khổng lồ",
+  "người máy khổng lồ"
+ ],
+ "lava-earth-crack": [
+  "mặt đất nứt toác",
+  "khe nứt dung nham",
+  "động đất nứt đất"
+ ],
+ "cave-painting-wall": [
+  "vách hang có tranh",
+  "tranh hang động",
+  "vách đá vẽ"
+ ],
+ "hide-drying-rack": [
+  "giá phơi da thú",
+  "giàn phơi da"
+ ],
+ "bone-pile": [
+  "đống xương",
+  "đống xương thú"
+ ],
+ "flint-workbench": [
+  "chỗ ghè đá",
+  "phiến đá ghè",
+  "bàn ghè đá"
+ ],
+ "mammoth-bone-hut": [
+  "lều xương voi",
+  "lều da thú",
+  "túp lều xương"
+ ],
+ "spit-roast-fire": [
+  "nướng thịt",
+  "đống lửa nướng thịt",
+  "xiên thịt nướng"
+ ],
+ "lean-to-shelter": [
+  "lều cành lá",
+  "chòi lá",
+  "lều lá"
+ ],
+ "grinding-stone": [
+  "cối đá",
+  "cối nghiền hạt",
+  "đá nghiền"
+ ],
+ "court-rank-stones": [
+  "bia phẩm",
+  "sân chầu",
+  "sân rồng"
+ ],
+ "golden-list-board": [
+  "bảng vàng",
+  "bảng yết thị kết quả",
+  "bảng đỗ"
+ ],
+ "ceremonial-fans": [
+  "quạt nghi trượng",
+  "quạt chầu"
+ ],
+ "throne-hall-columns": [
+  "điện chầu",
+  "trong điện",
+  "điện vua",
+  "cột điện rồng"
+ ]
+}

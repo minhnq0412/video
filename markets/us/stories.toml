@@ -1,0 +1,141 @@
+# Track us — Mỹ: ghost stories, urban legends and eerie mysteries, in English
+# python -m bookvid --track us story …  ·  data: markets/us/stories/<slug>/  ·  never shared with the Vietnamese channels.
+[voice]
+engine = "kokoro"           # local, Apache-2.0 (bookvid/workers/tts_kokoro.py in .venv-tts-en)
+preset = "am_michael"       # pending the listening test: am_michael, am_fenrir, af_heart, bm_george, bf_emma
+lang_code = "a"             # a = American English, b = British English
+speed = 1.0
+single_voice = true
+
+[pacing]
+lead_in = 0.3
+sentence_gap = 0.45         # between sentences INSIDE one line (each sentence is voiced separately) — the main "slow, warm" lever
+same_speaker_gap = 0.35     # next line by the same speaker
+turn_gap = 0.30             # speaker changes (dialogue ping-pong)
+punch_pause = 0.6           # extra silence before a line marked "pause" (the punchline)
+mood_pause = 0.3            # extra silence before a "dramatic" / "sad" line
+title_card = 0.0            # no chapter title cards between chapters (continuous flow)
+tail = 1.5
+words_per_minute = 159   # measured 2026-12-04 on medusa (1829 words, 11.5 min, Kokoro am_michael + sentence gaps)
+
+[length]
+min_minutes = 0             # 0 = no minimum duration for importing a story
+target_minutes = 12         # prompt target
+max_minutes = 0             # 0 = no ceiling: as long as the story needs to be complete and engaging
+short_min_seconds = 40      # the Short
+short_max_seconds = 70
+
+[captions]
+long = false                # no on-screen subtitles/transcript
+short = true                # kinetic karaoke captions on the Short
+short_words = 3
+short_chars = 18
+
+[music]
+enabled = false             # no background music on long videos
+volume = 0.07               # under the voice (music library is shared with books: music/)
+short_enabled = true        # subtle music bed on the Short
+short_volume = 0.06
+
+[puppet]
+# Human characters are vector puppets. style = "classic" (slim, full body) or "chibi" (e-comic: big head, peg body).
+style = "classic"
+
+[image]
+# Backgrounds: "ai" = generated picture, re-inked in the puppets' line ([render] ink_bg); "vector" = drawn from the prop
+# library (stories/vectorbg.py → studio VectorBg.tsx): set, puppets and props one drawing. story.toml [image] can override.
+bg_mode = "vector"
+steps = 6
+bg_width = 1920             # 16:9 backgrounds (places) for the long video: crisp ink lines need the pixels
+bg_height = 1080             # (1024×576 upscaled to 1080p looked soft; ~2 min per drawing on M1 Pro)
+bg_short_width = 1080        # 9:16 versions, drawn only for places the Short uses
+bg_short_height = 1920
+sprite_width = 512          # full-body character drawings
+sprite_height = 768
+face_size = 640             # head-and-shoulders drawings for close-ups (square)
+object_size = 768           # insert shots (a single object)
+
+# House DRAWING TECHNIQUE = Văn Vở (youtube JgTeZZADFQA, studied 2026-12-03): thin soft lines, flat fills, little shading,
+# simple sets. Technique only — the world, colours and light change with every story: the script's "art" block and each
+# place's "colors" / "light" (see prompt.py); the pastel rotation below is only the fallback when a script leaves them out.
+bg_style = """Simple hand-drawn 2D cartoon background in a clean webcomic style: bold near-black ink outlines of one even weight around every shape, \
+flat colour fills, very little shading, no gradients, no texture, simple clean shapes with low detail and plenty of open space, \
+for an eerie ghost-story and mystery YouTube storytelling cartoon. \
+A full-bleed picture that runs past every edge of the image. \
+Empty scene: absolutely no people, no characters, no animals. No text, no letters, no watermark."""
+
+# FALLBACK colour script, used only when the script gives no art.colors / place colors (2026-12-03: one fixed muted grey
+# palette made every video look the same): every place its own tint, rotated in the order places appear, each story
+# starting where the least recently used story did not. story.toml [image] palette = "…" forces one tint for the story.
+palettes = [  # neighbours contrast: the rotation never puts two yellows / two greens side by side
+  "soft mint green and cream, pale wood",
+  "blush pink and cream, rose accents",
+  "butter yellow and warm beige",
+  "pale sky blue and white",
+  "light peach and soft terracotta",
+  "soft lavender and lilac with off-white",
+  "sage green and sand",
+  "pale honey wood and ivory",
+]
+# Simple, stage-like views (Văn Vở rarely tilts the camera), rotated so two scenes in a row differ.
+views = [
+  "straight-on stage-like view, the back wall or facade parallel to the image, a wide flat floor in front",
+  "straight-on view through a doorway, hall or veranda, frames or pillars on both sides",
+  "slightly angled view into one corner of the place",
+  "straight-on wide view, buildings or furniture lined up across the middle distance, the back wall or skyline clearly visible behind them, open ground in front",
+]
+# Light per place when its description gives no time of day (night / dusk scenes keep a soft dusky pastel version).
+lights = ["pale moonlight and deep shadows", "dim warm lamplight at night", "cold overcast dusk"]
+
+sprite_style = """Crisp clean 2D digital cartoon character in webcomic style: sharp uniform black outlines, \
+clean flat warm colours, sharp edges, no blur, no gradients. Cute chibi proportions: a big round head, a small body, short stubby arms and legs. \
+BIG round expressive cartoon eyes with white eyeballs and large black pupils; the face shows the emotion \
+in an exaggerated, readable way (eyebrows, eye shape, mouth). A single character, the whole body from head to feet visible, \
+filling about 85% of the image height, centred. Isolated on a plain flat light grey background: \
+no floor, no shadow, no props unless named, no other characters, no text."""
+
+face_style = """Crisp clean 2D digital cartoon close-up portrait in webcomic style: sharp uniform black outlines, \
+clean flat warm colours, sharp edges, no blur. Head and shoulders only, the head large and filling most of the image, centred, \
+looking towards the viewer. BIG round expressive cartoon eyes with white eyeballs and large black pupils; \
+an exaggerated, very readable facial expression. Isolated on a plain flat light grey background, no text."""
+
+object_style = """Crisp clean 2D digital cartoon illustration of a single object in webcomic style: \
+sharp uniform black outlines, clean flat warm colours, sharp edges, no blur. The object is centred and fills about 70% \
+of the image. Isolated on a plain flat light grey background: no hands, no people, no shadow, no text."""
+
+# The channel mascot. Appears as "the narrator" (comments to camera, reacts) in every story.
+narrator = """the narrator, the channel mascot: a cute chibi boy with a very pale snow-white round mochi-like face \
+(white skin, not peach), soft fluffy messy black hair with a round fringe, two big perfectly round eyes with large white \
+eyeballs and small black pupils, tiny thin short eyebrows (never thick bushy eyebrows), a tiny small mouth, light pink \
+blush dots on the cheeks, wearing a mustard-yellow t-shirt with a small cute red ANT printed on the chest, dark blue \
+shorts, small white sneakers"""
+
+# Built-in place "narrator-room": where the narrator comments / analyses (drawn once, shared by every story).
+narrator_room = """a cosy small study room: a big wooden bookshelf full of colourful books on the back wall, \
+a wooden desk in the foreground with a stack of old books, a desk lamp and a cup of tea, a potted plant, warm afternoon light"""
+
+[cutout]
+model = "isnet-anime"
+
+[render]
+ink_bg = true              # re-ink backgrounds in the puppets' line style (stories/inkbg.py); false = raw picture
+concurrency = 4
+gl = "angle"               # GPU rendering (6× faster than software "swangle"); set "swangle" if a render fails
+
+[wardrobe]
+# narrator outfit + glasses change every video; thumbnails never repeat the last 4 layouts (bookvid/wardrobe.py)
+narrator = true
+
+# ── kind "book" (2026-12-04): whole books for young Americans, 7–10 min, soft music, no sound effects ─────────────
+# Only items with kind = "book" read these (stories/cli.load_cfg); myths / fairy tales keep the settings above.
+[kinds.book.length]
+min_minutes = 7
+target_minutes = 8.5
+max_minutes = 10
+
+[kinds.book.music]
+enabled = true
+volume = 0.08
+
+[kinds.book.pacing]
+sentence_gap = 0.5          # room to breathe: reflective reading

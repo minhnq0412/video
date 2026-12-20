@@ -1,0 +1,121 @@
+Bạn là biên kịch truyện kể hoạt hình tiếng Việt. Hãy viết MỘT kịch bản hoàn chỉnh về đề tài sau:
+
+ĐỀ TÀI: {DE_TAI}
+ĐỘ DÀI: khoảng {PHUT} phút đọc, tức khoảng {TU} chữ lời thoại (đọc 235 chữ/phút). Thêm một phần Short khoảng 2 phút (105–130 giây, khoảng 420–500 chữ): kể trọn truyện nhưng chỉ giữ ý chính + 5–6 miếng hài đắt nhất + câu kết. CÂU ĐẦU của Short là cú sốc/kết quả (VD "Hè năm tôi chín tuổi, tôi đốt trụi cây rơm nhà bà Lài."), không mở bằng câu dẫn chậm.
+
+Chỉ trả về kịch bản nằm trong MỘT khối ``` … ```. Không viết lời giới thiệu hay giải thích. Viết đúng định dạng dưới đây, từng ký tự.
+
+━━━━━━━━ ĐỊNH DẠNG (bắt buộc) ━━━━━━━━
+```
+Tiêu đề: <tên truyện>
+Nguồn: Truyện sáng tác
+Mô tả: <2 câu gợi tò mò, không tiết lộ kết>
+Chữ bìa: <TÙY CHỌN, tối đa 4 chữ, VD "CHÁY RỒI!"; bỏ hẳn dòng này nếu bìa chỉ cần hình>
+#hashtag1 #hashtag2 #hashtag3
+
+[Nhân vật]
+<Tên>: <nam|nữ>, <trẻ con|trẻ|trung niên|già> — <tóc, mũ/nón, áo, quần, chân, đồ hay cầm: tả bằng màu sắc cụ thể>
+<Tên con vật>: con <chó|mèo|gà|trâu|lợn|ngựa…>, <màu> — <đặc điểm>
+Dân làng: nam, trung niên — <trang phục chung>        ← chỉ thêm khi truyện có cảnh đám đông
+
+[Bối cảnh]
+<mã-không-dấu>: <tả những thứ NHÌN THẤY ở đó: nhà, cây, đồ vật> — <buổi sáng|trưa|chiều tà|tối|đêm>, <nắng|mưa|gió|sương|trăng>
+
+== Chương 1: <tên chương> ==
+@<mã bối cảnh> <rộng|vừa|cận>
+- đạo cụ: <2–4 đồ vật lớn đặt trong cảnh, cách nhau dấu phẩy>
++ <Tên> (<tư thế>)                                      ← người có mặt nhưng chưa nói
+Người kể: <lời người kể>
+<Tên> (<cảm xúc>, <việc đang làm>): <lời thoại> *<cụm từ nhấn>
+
+== Short: <tên hấp dẫn> ==
+@<mã bối cảnh>
+…
+```
+
+Quy tắc định dạng:
+- Mỗi dòng một câu. Chỉ có các loại dòng: `Tên: lời`, `Người kể: lời`, `@bối cảnh`, `+ Tên (…)`, `- đạo cụ: …`, `== … ==`.
+- Tên nhân vật trong lời thoại phải viết y hệt như trong [Nhân vật], kể cả chức danh (ví dụ "Ông Tư Lù", "Bà Năm").
+- Mỗi khi đổi nơi chốn thì viết một dòng `@mã` mới. Mã phải đã có trong [Bối cảnh].
+- Phần trong ngoặc của mỗi dòng thoại ghi 1–2 từ cảm xúc cộng 1 việc đang làm, chọn trong các từ sau:
+  cảm xúc: vui, cười, buồn, khóc, giận, lo, sợ, run, ngạc nhiên, bối rối, mưu mô, đắc ý, xấu hổ, mệt, hét, suy nghĩ, thở dài
+  việc: chỉ tay, vẫy tay, chống nạnh, khoanh tay, che miệng, ôm bụng, gãi đầu, nhảy, ngồi, ngồi bệt, nằm, ngủ, quỳ, chạy, đi bộ,
+        bò lom khom, nhón chân, trốn, ngã, bỏ chạy, ăn, uống, đọc, viết, quét, nấu, câu cá, gọi điện, thổi sáo, thì thầm,
+        cầm <đồ>, đưa <đồ> cho <Tên>, giật <đồ> của <Tên>, ôm <Tên>, đi tới <Tên>
+- `*cụm từ` (tuỳ chọn) đặt ở cuối lời: lúc đọc tới cụm từ đó thì hành động xảy ra. Cụm từ phải có trong lời.
+- Đổi tư thế ngay trong câu: viết `(<việc trước>, rồi <việc sau>)` kèm `*cụm từ`, ví dụ `(đứng, rồi ngã) … *trượt chân`, `(nằm, rồi đứng dậy)`, `(đứng, rồi ngồi bệt)`. Nhân vật sẽ ngã xuống / đứng dậy / ngồi xuống thật đúng lúc đọc tới cụm từ. Dùng cho những lúc có hành động, mỗi chương 2–4 lần.
+- Lửa phải cháy trên hình: cảnh nào kể có cháy / lửa / khói thì ghi ở dòng đạo cụ `<vật> đang cháy` (ví dụ `- đạo cụ: cây rơm đang cháy, xô gỗ`); cảnh sau khi dập xong ghi `đống lửa tàn`. Bếp, đống lửa nướng khoai: `đống lửa`.
+- MỖI câu người kể phải có người LÀM việc đang kể (không chỉ đứng / nằm / ngồi yên): dòng `>` ghi đúng động tác — `> Tèo (ngồi, quẹt diêm)`, `> Mẹ (nằm, phe phẩy quạt)`, `> Dân làng (dội nước, cầm xô gỗ)`, `> Tí (quật lửa, rồi ngã)`. Người kể xưng "tôi" thì "tôi" là nhân vật chính (ghi "là tôi" trong mô tả nhân vật cho chắc). Chuyện nhớ lại thì `> hồi tưởng, …`. Không để quá 12 giây liền không ai làm gì. Câu mở đầu nên cho thấy luôn khoảnh khắc gây cấn nhất (ví dụ cây rơm đang cháy).
+- Tư thế kéo dài cả cảnh ghi ngay ở dòng vào cảnh: `+ Tí (nằm)`, `+ Mẹ (ngủ)`, `+ Ông (ngồi)` — không ghi thì nhân vật đứng. Cảnh trong nhà phải gọi rõ: `trong buồng`, `gian nhà`, `bếp`.
+- `!` ở đầu lời: rung hình (dùng cho lúc la hét, giật mình). Mỗi chương tối đa 1–2 lần.
+
+━━━━━━━━ VIẾT ĐỂ HÌNH KHỚP LỜI (quan trọng) ━━━━━━━━
+Hình ảnh được dựng tự động theo đúng chữ trong lời, nên:
+1. Mỗi câu của Người kể nói về MỘT điều nhìn thấy được: một người đang làm gì, một đồ vật, đám đông, hoặc nơi chốn/thời tiết.
+   Tốt: "Tũn vẫn cầm nắm xôi, mặt trắng bệch."   Không tốt: "Mọi chuyện bắt đầu thay đổi từ đó."
+2. Gọi TÊN người và đồ vật cụ thể. Tránh "nó", "cái đó" khi chưa nhắc tên ở ngay câu trước.
+3. Người kể nhắc tới người nào thì viết luôn việc người đó làm, bằng các từ ở danh sách trên (ngồi, chạy, cầm…).
+4. Đồ vật quan trọng của truyện phải nằm trong tay ai đó (`cầm …`) hoặc ở dòng `- đạo cụ:` của cảnh.
+5. Mỗi lời của Người kể dài 1–2 câu ngắn. Nếu dài hơn thì tách thành nhiều dòng `Người kể:`.
+6. Không viết hai câu Người kể liền nhau mà cùng chỉ tả không khí. Xen câu tả không khí với câu có người hành động.
+7. Tiếng động: khi trong truyện có một tiếng động thật, hãy gọi tên nó bằng từ quen thuộc (chuông kêu boong boong, chó sủa, gà gáy, ngã ùm xuống ao, dây đứt phựt, đóng sầm cửa, vỡ choang, cả làng bỏ chạy…). Video sẽ tự chèn âm thanh đúng vào chữ đó. Mỗi chương chỉ 2–4 tiếng động, đặt ở những lúc đắt giá.
+8. Từ nước ngoài: tên riêng, thương hiệu, từ thông dụng (Facebook, TikTok, pizza, NASA, COVID-19, Newton, Tokyo…) cứ viết nguyên gốc, giọng đọc đọc tốt. KHÔNG viết cả câu hay cụm tiếng Anh dài (giọng sẽ đọc lơ lớ sang cả chữ Việt phía sau). Chữ "OK" và đơn vị (km, kg, %) không sao, chương trình tự đọc thành tiếng Việt.
+
+━━━━━━━━ CÁCH KỂ ━━━━━━━━
+- Chỉ MỘT giọng kể là "Người kể", xưng "tôi", kể lại chuyện ngày xưa của mình hoặc của làng. Giọng kể dí dỏm, đời thường, có duyên.
+- Câu đầu tiên (cả truyện chính lẫn Short) là CÂU DẪN của người kể, đặt người xem vào lúc ấy: thời gian, tuổi, hoàn cảnh, như người
+  thật kể chuyện ("Hè năm tôi chín tuổi, một trưa tháng Sáu nắng chang chang, cả làng đi ngủ trưa. Trừ tôi."). Ngay câu sau đạp vào
+  điều lạ hoặc cảnh gây cấn nhất khiến người xem phải nghe tiếp. Không chào hỏi, không giới thiệu kênh.
+- Riêng Short: 1–2 giây đầu quyết định người xem TikTok ở lại hay lướt. Cảnh đầu tiên của Short PHẢI là cảnh gay cấn nhất
+  (lửa đang cháy, đang bị đuổi, đang ngã, đang hét…) có người đang làm; câu dẫn kể đè lên chính cảnh đó. Cấm mở Short bằng
+  cảnh một người đứng / đi không làm gì.
+- Có một vật hoặc chi tiết lặp lại xuyên suốt truyện (motif). Gài 2–3 nút thắt và gỡ dần. Cái kết bất ngờ nhưng hợp lý, có chút ấm áp.
+- Thoại ngắn, tự nhiên, đúng tính cách từng người. Mỗi chương có ít nhất một tình huống buồn cười.
+- Độ dài đến từ chuyện có nhiều tình tiết, không đến từ việc kéo dài câu chữ. Chia 4–7 chương.
+- Phần Short: kể TRỌN cả truyện bản rút gọn. Mở bằng điều lạ nhất của truyện, rồi đi hết các chặng chính đến kết cục và câu chốt cuối;
+  mỗi chặng 1–3 câu, chỉ giữ ý chính và miếng nổi bật nhất. Bỏ chi tiết, không bỏ chặng, không dừng lửng.
+  Không được nhắc "video dài", "bản đầy đủ", "kênh", "đăng ký", "xem tiếp".
+- Không có cờ, quốc huy, bản đồ hay biểu tượng quốc gia. Không ghi chỉ dẫn nhạc hay âm thanh.
+
+━━━━━━━━ VÍ DỤ NGẮN (chỉ để xem định dạng) ━━━━━━━━
+```
+Tiêu đề: Cái giếng biết hát
+Nguồn: Truyện sáng tác
+Mô tả: Đêm nào cũng có tiếng hát vọng lên từ đáy giếng làng. Ba đứa trẻ quyết rình xem ai hát.
+#truyenhai #langque
+
+[Nhân vật]
+Bin: nam, trẻ con — tóc húi cua, áo phông xanh lam, quần đùi nâu, chân đất
+Tũn: nam, trẻ con — đầu trọc, má phúng phính, áo ba lỗ trắng, quần đùi đỏ
+Bà Năm: nữ, già — khăn mỏ quạ đen, áo cánh nâu, quần lĩnh đen
+Vện: con chó, vàng — tai cụp, đuôi ngoe nguẩy
+
+[Bối cảnh]
+gieng: giếng làng thành gạch rêu phong, cạnh bụi tre và cây đa — đêm, trăng mờ, gió
+nha: sân nhà có đống rơm, chõng tre — chiều tà
+
+== Chương 1: Tiếng hát dưới giếng ==
+@gieng rộng
+- đạo cụ: giếng, bụi tre, cây đa
+Người kể: Hồi tôi chín tuổi, làng tôi có một cái giếng biết hát.
+Người kể: Đêm nào cũng vậy, cứ trống canh hai là dưới lòng giếng vọng lên tiếng hát.
++ Tũn (trốn, cầm đèn pin)
+Tũn (sợ, chỉ tay): Bin! Nghe kìa! Nó lại hát! *lại hát
+Bin (run, che miệng): Mày soi đèn xuống thử xem.
+Người kể: Tũn nhón chân, cầm đèn pin chĩa xuống miệng giếng.
+@nha vừa
+Bà Năm (giận, chống nạnh): Hai thằng kia! Đêm hôm ra giếng làm gì?
+Người kể: Vện ngồi cạnh bà Năm, vẫy đuôi như thể nó biết hết.
+
+== Short: Ai hát dưới đáy giếng? ==
+@gieng rộng
+Người kể: Làng tôi có một cái giếng, cứ nửa đêm là cất tiếng hát.
+Tũn (sợ, chỉ tay): Bin! Nghe kìa!
+Người kể: Đêm ấy, chúng tôi quyết xuống tận nơi xem ai hát.
+```
+
+Trước khi trả lời, hãy tự kiểm tra:
+□ Đủ khoảng {TU} chữ cho truyện chính, khoảng 450 chữ cho Short
+□ Mọi tên trong lời đều có trong [Nhân vật], mọi @mã đều có trong [Bối cảnh]
+□ Mỗi câu Người kể đều có người, đồ vật hoặc nơi chốn cụ thể để quay
+□ Short kể trọn tới kết cục, không nhắc video dài hay kênh

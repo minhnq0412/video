@@ -1,0 +1,11 @@
+{
+  "voice": {
+    "preset": "Thiền Tâm Đức",
+    "speed": 0.9
+  },
+  "pacing": {
+    "words_per_minute": 260,
+    "beat_gap": 0.3,
+    "section_gap": 0.8
+  }
+}

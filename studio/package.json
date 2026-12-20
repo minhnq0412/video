@@ -1,0 +1,25 @@
+{
+  "name": "bookvid-studio",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.3.0",
+    "@remotion/cli": "4.0.546",
+    "@remotion/google-fonts": "4.0.546",
+    "@remotion/media-utils": "4.0.546",
+    "@remotion/three": "4.0.546",
+    "@remotion/transitions": "4.0.546",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.546",
+    "three": "0.178.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "@types/three": "0.178.0",
+    "typescript": "5.9.3"
+  }
+}

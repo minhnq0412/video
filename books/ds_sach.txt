@@ -1,0 +1,239 @@
+DANH SÁCH 200 CUỐN SÁCH HAY DÀNH CHO NGƯỜI TRẺ
+(Tương tự tinh thần Hoàng tử bé - Kế hoạch mỗi ngày 1 cuốn)
+Định dạng: Tên sách - Tác giả
+Làm video: mục "Sách" trên giao diện, hoặc python -m bookvid read new <slug> --title "…" --author "…" --kind …
+  --kind ideas cho PHẦN 6 và PHẦN 8 (sách tư tưởng, sống đẹp, kỹ năng); --kind novel cho các phần còn lại.
+Sửa 2026-12-04: bỏ các tựa không có thật / sai tác giả, mục trùng, và sách nội dung người lớn (kênh có người xem nhỏ tuổi);
+  thay bằng sách có thật được người trẻ Việt đọc nhiều. Bản cũ: git show HEAD:books/ds_sach.txt
+
+==================================================
+PHẦN 1: NGỤ NGÔN TRIẾT LÝ & THỨC TỈNH NỘI TÂM
+==================================================
+1. Nhà giả kim - Paulo Coelho
+2. Đứa trẻ, con chuột chũi, con cáo và con ngựa - Charlie Mackesy
+3. Cây táo yêu thương - Shel Silverstein
+4. Chàng Hải Âu Jonathan Livingston - Richard Bach
+5. Chuyện con mèo dạy hải âu bay - Luis Sepúlveda
+6. Chuyện con ốc sên muốn biết tại sao nó chậm chạp - Luis Sepúlveda
+7. Chuyện con chó tên là Trung Thành - Luis Sepúlveda
+8. Chuyện con mèo và con chuột bạn thân của nó - Luis Sepúlveda
+9. Hoàng tử bé - Antoine de Saint-Exupéry
+10. Những ngày thứ ba với thầy Morrie - Mitch Albom
+11. Đừng lựa chọn an nhàn khi còn trẻ - Cảnh Thiên
+12. Đường mây qua xứ tuyết - Anagarika Govinda (Nguyên Phong dịch)
+13. Dấu chân trên cát - Nguyên Phong
+14. Muôn kiếp nhân sinh - Nguyên Phong
+15. Bên rặng Tuyết Sơn - Nguyên Phong
+16. Nhà tiên tri - Kahlil Gibran
+17. Tiếng nói của bậc thầy - Kahlil Gibran
+18. Vườn tiên tri - Kahlil Gibran
+19. Siddhartha (Câu chuyện dòng sông) - Hermann Hesse
+20. Tuổi trẻ băn khoăn (Demian) - Hermann Hesse
+21. Hành trình về phương Đông - Baird T. Spalding (Nguyên Phong dịch)
+22. Năm người bạn gặp ở thiên đường - Mitch Albom
+23. Đêm trắng - Fyodor Dostoevsky
+24. Người xa lạ - Albert Camus
+25. Huyền thoại Sisyphus - Albert Camus
+26. Ảo ảnh (Illusions) - Richard Bach
+27. Người bán hàng vĩ đại nhất thế giới - Og Mandino
+28. Ngày xưa có một con bò - Camilo Cruz
+29. Mảnh ghép còn thiếu - Shel Silverstein
+30. Mảnh ghép còn thiếu gặp quả cầu lớn - Shel Silverstein
+
+==================================================
+PHẦN 2: TRƯỞNG THÀNH, TUỔI TRẺ & TÌM KIẾM CĂN TÍNH
+==================================================
+31. Bắt trẻ đồng xanh - J.D. Salinger
+32. Cây cam ngọt của tôi - José Mauro de Vasconcelos
+33. Hãy để mặt trời sưởi ấm tâm hồn bạn - José Mauro de Vasconcelos
+34. Thuyền trưởng dũng cảm - Rudyard Kipling
+35. Giết con chim nhại - Harper Lee
+36. Đi tìm lẽ sống - Viktor Frankl
+37. Khi hơi thở hóa thinh không - Paul Kalanithi
+38. Hạ đỏ - Nguyễn Nhật Ánh
+39. Còn chút gì để nhớ - Nguyễn Nhật Ánh
+40. Không gia đình - Hector Malot
+41. Những tấm lòng cao cả - Edmondo De Amicis
+42. Tôi nói gì khi nói về chạy bộ - Haruki Murakami
+43. Bồ câu không đưa thư - Nguyễn Nhật Ánh
+44. Mắt biếc - Nguyễn Nhật Ánh
+45. Cho tôi xin một vé đi tuổi thơ - Nguyễn Nhật Ánh
+46. Tôi thấy hoa vàng trên cỏ xanh - Nguyễn Nhật Ánh
+47. Ngày xưa có một chuyện tình - Nguyễn Nhật Ánh
+48. Ngồi khóc trên cây - Nguyễn Nhật Ánh
+49. Chúc một ngày tốt lành - Nguyễn Nhật Ánh
+50. Cô gái đến từ hôm qua - Nguyễn Nhật Ánh
+51. Có hai con mèo ngồi bên cửa sổ - Nguyễn Nhật Ánh
+52. Bong bóng lên trời - Nguyễn Nhật Ánh
+53. Chú bé rắc rối - Nguyễn Nhật Ánh
+54. Đi qua hoa cúc - Nguyễn Nhật Ánh
+55. Tôi là Bê-tô - Nguyễn Nhật Ánh
+56. Những người khốn khổ - Victor Hugo
+57. Thép đã tôi thế đấy - Nikolai Ostrovsky
+58. Ông già và biển cả - Ernest Hemingway
+59. Tiếng gọi nơi hoang dã - Jack London
+60. Nanh Trắng - Jack London
+
+==================================================
+PHẦN 3: CỔ TÍCH HIỆN ĐẠI, VĂN HỌC THIẾU NHI CHO NGƯỜI LỚN
+==================================================
+61. Alice ở xứ sở thần tiên - Lewis Carroll
+62. Nhìn qua gương soi (Alice ở xứ sở đi gương) - Lewis Carroll
+63. Peter Pan - J.M. Barrie
+64. Phù thủy xứ Oz - L. Frank Baum
+65. Chuyến phiêu lưu diệu kỳ của Edward Tulane - Kate DiCamillo
+66. Bởi vì Winn-Dixie - Kate DiCamillo
+67. Chuyện Despereaux - Kate DiCamillo
+68. Gió qua rặng liễu - Kenneth Grahame
+69. Khu vườn bí mật - Frances Hodgson Burnett
+70. Công chúa nhỏ - Frances Hodgson Burnett
+71. Pollyanna - Eleanor H. Porter
+72. Anne tóc đỏ dưới chái nhà xanh - L.M. Montgomery
+73. Anne tóc đỏ làng Avonlea - L.M. Montgomery
+74. Charlotte và Wilbur - E.B. White
+75. Chú chuột Stuart Little - E.B. White
+76. Kèn thiên nga - E.B. White
+77. Bác sĩ Dolittle - Hugh Lofting
+78. Chuyện xứ Narnia: Sư tử, Phù thủy và cái Tủ áo - C.S. Lewis
+79. Chuyện xứ Narnia: Hoàng tử Caspian - C.S. Lewis
+80. Chuyện xứ Narnia: Trên con tàu Hướng đạo sinh - C.S. Lewis
+81. Chuyện con mèo đi hia - Charles Perrault
+82. Chiếc chìa khóa vàng hay chuyện phiêu lưu của Buratino - Aleksey Nikolayevich Tolstoy
+83. Chú dế mèn phiêu lưu ký - Tô Hoài
+84. Tuổi thơ dữ dội - Phùng Quán
+85. Đất rừng phương Nam - Đoàn Giỏi
+86. Vừa nhắm mắt vừa mở cửa sổ - Nguyễn Ngọc Thuần
+87. Một thiên nằm mộng - Nguyễn Ngọc Thuần
+88. Bố con cá gai - Cho Chang In
+89. Thằng quỷ nhỏ - Nguyễn Nhật Ánh
+90. Gió lạnh đầu mùa - Thạch Lam
+
+==================================================
+PHẦN 4: VẺ ĐẸP THIÊN NHIÊN, TÌNH BẠN & SỰ GẮN KẾT
+==================================================
+91. Chuyến tàu đêm trên dải Ngân Hà - Miyazawa Kenji
+92. Nhà hàng nhiều đơn đặt hàng - Miyazawa Kenji
+93. Totto-chan bên cửa sổ - Tetsuko Kuroyanagi
+94. Nhóc Nicolas - René Goscinny
+95. Nhật ký Anne Frank - Anne Frank
+96. Một lít nước mắt - Kito Aya
+97. Tôi muốn ăn tụy của bạn - Yoru Sumino
+98. Hãy chăm sóc mẹ - Shin Kyung-sook
+99. Tiệm tạp hóa Namiya - Keigo Higashino
+100. Kẻ trộm sách - Markus Zusak
+101. Mùa hè không tên - Nguyễn Nhật Ánh
+102. Khi lỗi thuộc về những vì sao - John Green
+103. Đi tìm Alaska - John Green
+104. Harry Potter và Hòn đá Phù thủy - J.K. Rowling
+105. Tuổi thơ im lặng - Duy Khán
+106. Của chuột và người - John Steinbeck
+107. Những ngày thơ ấu - Nguyên Hồng
+108. Lão Hạc - Nam Cao
+109. Chuyến đi với Charley để tìm nước Mỹ - John Steinbeck
+110. Cuộc đời của Pi - Yann Martel
+
+==================================================
+PHẦN 5: HÀNH TRÌNH PHIÊU LƯU & TRÍ TƯỞNG TƯỢNG BAY BỔNG
+==================================================
+111. Người Hobbit - J.R.R. Tolkien
+112. Chúa tể những chiếc nhẫn (Đoàn hộ nhẫn) - J.R.R. Tolkien
+113. Chúa tể những chiếc nhẫn (Hai tòa tháp) - J.R.R. Tolkien
+114. Chúa tể những chiếc nhẫn (Sự trở về của nhà vua) - J.R.R. Tolkien
+115. Bụi sao (Stardust) - Neil Gaiman
+116. Đại dương ở cuối đường làng - Neil Gaiman
+117. Câu chuyện nghĩa địa - Neil Gaiman
+118. Coraline - Neil Gaiman
+119. Charlie và nhà máy sô-cô-la - Roald Dahl
+120. Đảo giấu vàng - Robert Louis Stevenson
+121. Hai vạn dặm dưới đáy biển - Jules Verne
+122. Vòng quanh thế giới trong 80 ngày - Jules Verne
+123. Hành trình vào tâm Trái Đất - Jules Verne
+124. Những cuộc phiêu lưu của Tom Sawyer - Mark Twain
+125. Những cuộc phiêu lưu của Huckleberry Finn - Mark Twain
+126. Hoàng tử và chú bé nghèo khổ - Mark Twain
+127. Gulliver du ký - Jonathan Swift
+128. Robinson Crusoe - Daniel Defoe
+129. Nghìn lẻ một đêm - Khuyết danh (Ả Rập)
+130. Thần thoại Hy Lạp - Edith Hamilton
+
+==================================================
+PHẦN 6: BÌNH YÊN, CHỮA LÀNH & TỰ YÊU THƯƠNG
+==================================================
+131. Hiểu về trái tim - Minh Niệm
+132. Bước chậm lại giữa thế gian vội vã - Hae Min
+133. Yêu những điều không hoàn hảo - Hae Min
+134. Không diệt không sinh đừng sợ hãi - Thích Nhất Hạnh
+135. Phép lạ của sự tỉnh thức - Thích Nhất Hạnh
+136. An lạc từng bước chân - Thích Nhất Hạnh
+137. Giận - Thích Nhất Hạnh
+138. Nẻo về của ý - Thích Nhất Hạnh
+139. Đường xưa mây trắng - Thích Nhất Hạnh
+140. Muốn an được an - Thích Nhất Hạnh
+141. Nghệ thuật sống hạnh phúc - Dalai Lama & Howard C. Cutler
+142. Làm như chơi - Minh Niệm
+143. Dám bị ghét - Kishimi Ichiro & Koga Fumitake
+144. Dám hạnh phúc - Kishimi Ichiro & Koga Fumitake
+145. Đắc nhân tâm - Dale Carnegie
+146. Bạn đắt giá bao nhiêu? - Vãn Tình
+147. Khí chất bao nhiêu, hạnh phúc bấy nhiêu - Vãn Tình
+148. Sống thực tế giữa đời thực dụng - Mễ Mông
+149. Đời ngắn đừng ngủ dài - Robin Sharma
+150. Tuổi trẻ đáng giá bao nhiêu - Rosie Nguyễn
+
+==================================================
+PHẦN 7: VĂN HỌC SUY NGẪM, NHÂN VĂN & CỔ ĐIỂN NHẸ NHÀNG
+==================================================
+151. Đồi thỏ (Watership Down) - Richard Adams
+152. Ngôi nhà nhỏ trên thảo nguyên - Laura Ingalls Wilder
+153. Những ngày tươi đẹp trên thảo nguyên - Laura Ingalls Wilder
+154. Người bà tài giỏi vùng Saga - Shimada Yoshichi
+155. Chú bò Ferdinand - Munro Leaf
+156. Những cuộc phiêu lưu của Pinocchio - Carlo Collodi
+157. Điều kỳ diệu (Wonder) - R.J. Palacio
+158. Bức chân dung của Dorian Gray - Oscar Wilde
+159. Hoàng tử hạnh phúc và các truyện khác - Oscar Wilde
+160. Ngôi nhà quả lựu - Oscar Wilde
+161. Chiếc lá cuối cùng - O. Henry
+162. Món quà của các đạo sĩ - O. Henry
+163. Ruồi trâu - Ethel Lilian Voynich
+164. Túp lều bác Tom - Harriet Beecher Stowe
+165. Hóa thân - Franz Kafka
+166. Hai số phận - Jeffrey Archer
+167. Kiêu hãnh và định kiến - Jane Austen
+168. Thư gửi bố - Franz Kafka
+169. Jane Eyre - Charlotte Brontë
+170. Đồi gió hú - Emily Brontë
+
+==================================================
+PHẦN 8: LỐI SỐNG, IKIGAI & TRÍ TUỆ TỐI GIẢN
+==================================================
+171. Ikigai: Đi tìm lý do thức dậy mỗi sáng - Hector Garcia & Francesc Miralles
+172. Lối sống tối giản của người Nhật - Sasaki Fumio
+173. Sức mạnh của thói quen - Charles Duhigg
+174. Lagom: Vừa đủ - Đẳng cấp sống của người Thụy Điển - Lola A. Åkerström
+175. Hygge: Hạnh phúc từ những điều nhỏ bé - Meik Wiking
+176. Sisu: Nghệ thuật vượt qua nghịch cảnh của người Phần Lan - Katja Pantzar
+177. Nghệ thuật sống Wabi Sabi - Beth Kempton
+178. Tinh thần Kaizen - Robert Maurer
+179. Atomic Habits: Thay đổi tí hon, hiệu quả bất ngờ - James Clear
+180. Làm ra làm, chơi ra chơi (Deep Work) - Cal Newport
+181. Tư duy nhanh và chậm - Daniel Kahneman
+182. Sức mạnh của hiện tại - Eckhart Tolle
+183. Một trái đất mới - Eckhart Tolle
+184. Nghệ thuật yêu - Erich Fromm
+185. Nhà lãnh đạo không chức danh - Robin Sharma
+186. Tự do đầu tiên và cuối cùng - Jiddu Krishnamurti
+187. Giáo dục và ý nghĩa cuộc sống - Jiddu Krishnamurti
+188. Bạn đang nghịch gì với đời mình? - Jiddu Krishnamurti
+189. Suy tưởng (Meditations) - Marcus Aurelius
+190. Bàn về sự ngắn ngủi của cuộc đời - Seneca
+191. Cẩm nang sống Epictetus - Epictetus
+192. Thuật xử thế của người xưa - Baltasar Gracián
+193. Người giàu có nhất thành Babylon - George S. Clason
+194. Trò chơi cuộc đời và cách chơi - Florence Scovel Shinn
+195. Cánh cửa bí mật dẫn đến thành công - Florence Scovel Shinn
+196. Quẳng gánh lo đi và vui sống - Dale Carnegie
+197. Tôi tài giỏi, bạn cũng thế - Adam Khoo
+198. Trước ngày em đến - Jojo Moyes
+199. Khéo ăn nói sẽ có được thiên hạ - Trác Nhã
+200. Mỗi lần vấp ngã là một lần trưởng thành - Liêu Trí Phong

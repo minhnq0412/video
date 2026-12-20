@@ -1,0 +1,403 @@
+{
+"looks": [
+"inside the passenger cabin of a 1970s jet airliner, rows of seats, small windows, afternoon",
+"the cockpit of a 1970s jet airliner at night, rain on the windshield",
+"Seattle airport tarmac at dusk, a parked jet airliner with a fuel truck, rain",
+"a dark rainy pine forest in the mountains at night",
+"a sandy riverbank of a wide river in the American Pacific Northwest, driftwood, bare cottonwood trees, winter afternoon",
+"inside a 1970s FBI field office with filing cabinets, desks, telephones and a big wall map",
+"a rainy 1970s downtown street in an American city with a newspaper kiosk and a phone booth",
+"inside a small 1970s airport terminal hall with a ticket counter and a rainy window, afternoon",
+"a misty pine forest hillside by day with a muddy trail",
+"Reno airport runway at night, a parked jet airliner with lights"
+],
+"sets": [
+{
+"mode": "in",
+"seed": 3,
+"style": "cabin",
+"night": false,
+"pieces": []
+},
+{
+"mode": "in",
+"seed": 4,
+"style": "cockpit",
+"night": true,
+"pieces": []
+},
+{
+"mode": "out",
+"seed": 5,
+"sky": "#F2BF92",
+"ground": "#CEC0A8",
+"groundKind": "paved",
+"far": "#8BAB65",
+"farKind": "hills",
+"night": false,
+"cloudy": true,
+"pieces": [
+{
+"kind": "jet-airliner",
+"x": 0.327,
+"d": 0.12,
+"flip": false,
+"v": 191579
+},
+{
+"kind": "fuel-truck",
+"x": 0.947,
+"d": 0.23,
+"flip": false,
+"v": 879508
+},
+{
+"kind": "control-tower",
+"x": 0.663,
+"d": 0.12,
+"flip": true,
+"v": 715662
+}
+],
+"path": "asphalt",
+"pathShape": "band",
+"farTrees": [
+"big-tree",
+"pine-tree",
+"poplar-tree",
+"birch-tree",
+"cypress-tree",
+"big-tree"
+]
+},
+{
+"mode": "out",
+"seed": 6,
+"sky": "#2F3D69",
+"ground": "#A2B170",
+"groundKind": "grass",
+"far": "#97A8B0",
+"farKind": "mountains",
+"night": true,
+"cloudy": true,
+"pieces": [
+{
+"kind": "pine-tree",
+"x": 0.671,
+"d": 0.49,
+"flip": false,
+"v": 518226
+},
+{
+"kind": "pine-tree",
+"x": 0.33,
+"d": 0.07,
+"flip": false,
+"v": 815320
+},
+{
+"kind": "big-tree",
+"x": 0.052,
+"d": 0.04,
+"flip": false,
+"v": 205968
+},
+{
+"kind": "big-tree",
+"x": 0.965,
+"d": 0.04,
+"flip": false,
+"v": 999233
+},
+{
+"kind": "spiky-plant",
+"x": 0.51,
+"d": 0.02,
+"s": 0.65,
+"v": 411679,
+"flip": false
+},
+{
+"kind": "flower-bed",
+"x": 0.187,
+"d": 0.04,
+"s": 0.6,
+"v": 66105,
+"flip": true
+}
+],
+"path": "dirt",
+"pathShape": "wind"
+},
+{
+"mode": "out",
+"seed": 7,
+"sky": "#AFDBEE",
+"ground": "#A1B06F",
+"groundKind": "grass",
+"far": "#70ADCA",
+"farKind": "sea",
+"night": false,
+"cloudy": false,
+"pieces": [
+{
+"kind": "dead-tree",
+"x": 0.675,
+"d": 0.31,
+"flip": false,
+"v": 395991
+},
+{
+"kind": "reeds",
+"x": 0.133,
+"d": 0.38,
+"v": 359247
+},
+{
+"kind": "stream",
+"x": 0.872,
+"d": 0.51,
+"v": 215179
+},
+{
+"kind": "wildflowers",
+"x": 0.026,
+"d": 0.05,
+"s": 0.61,
+"v": 383138,
+"flip": false
+}
+],
+"path": "dirt",
+"pathShape": "wind"
+},
+{
+"mode": "in",
+"seed": 8,
+"wall": "#D8DEDC",
+"floor": "#C4C0B5",
+"wallKind": "plain",
+"night": false,
+"pieces": [
+{
+"kind": "office-cubicle",
+"x": 0.097,
+"d": 0,
+"v": 727537
+},
+{
+"kind": "filing-cabinet",
+"x": 0.9,
+"d": 0,
+"v": 74654
+},
+{
+"kind": "water-cooler",
+"x": 0.262,
+"d": 0,
+"v": 686813
+},
+{
+"kind": "wall-picture",
+"x": 0.74,
+"d": 0,
+"v": 690600
+}
+],
+"style": "modern",
+"rug": "#B8573A",
+"door": 0.489
+},
+{
+"mode": "out",
+"seed": 9,
+"sky": "#A4CDDF",
+"ground": "#C6B9A2",
+"groundKind": "paved",
+"far": "#D1C9B8",
+"farKind": "city",
+"night": false,
+"cloudy": true,
+"pieces": [
+{
+"kind": "apartment-block",
+"x": 0.297,
+"d": 0.31,
+"flip": false,
+"v": 683068
+},
+{
+"kind": "skyscraper",
+"x": 0.855,
+"d": 0.06,
+"flip": true,
+"v": 159449
+},
+{
+"kind": "traffic-light",
+"x": 0.699,
+"d": 0.09,
+"flip": true,
+"v": 753194
+},
+{
+"kind": "colonial-house",
+"x": 0.02,
+"d": 0.22,
+"flip": false,
+"v": 148036
+}
+],
+"path": "cobble",
+"pathShape": "band"
+},
+{
+"mode": "in",
+"seed": 10,
+"wall": "#EEDBB3",
+"floor": "#A17246",
+"wallKind": "plain",
+"night": false,
+"pieces": [
+{
+"kind": "counter",
+"x": 0.127,
+"d": 0,
+"v": 798546
+},
+{
+"kind": "bench",
+"x": 0.915,
+"d": 0,
+"v": 785517
+},
+{
+"kind": "potted-plant",
+"x": 0.272,
+"d": 0,
+"v": 871767
+},
+{
+"kind": "potted-plant",
+"x": 0.715,
+"d": 0,
+"v": 836629
+}
+],
+"style": "modern",
+"rug": "#4E7A4A",
+"door": 0.494
+},
+{
+"mode": "out",
+"seed": 11,
+"sky": "#A9D4E8",
+"ground": "#ADBF79",
+"groundKind": "grass",
+"far": "#598448",
+"farKind": "forest",
+"night": false,
+"cloudy": false,
+"pieces": [
+{
+"kind": "pine-tree",
+"x": 0.281,
+"d": 0.46,
+"flip": false,
+"v": 879156
+},
+{
+"kind": "pine-tree",
+"x": 0.049,
+"d": 0.05,
+"flip": false,
+"v": 635113
+},
+{
+"kind": "big-tree",
+"x": 0.822,
+"d": 0.21,
+"flip": true,
+"v": 262260
+},
+{
+"kind": "big-tree",
+"x": 0.485,
+"d": 0.09,
+"flip": false,
+"v": 563786
+},
+{
+"kind": "shrub",
+"x": 0.101,
+"d": 0.36,
+"v": 558771
+},
+{
+"kind": "rocks",
+"x": 0.648,
+"d": 0.02,
+"s": 0.57,
+"v": 814839,
+"flip": true
+}
+],
+"path": "dirt",
+"pathShape": "wind",
+"farTrees": [
+"big-tree",
+"pine-tree",
+"poplar-tree",
+"birch-tree",
+"cypress-tree",
+"big-tree",
+"pine-tree",
+"big-tree"
+]
+},
+{
+"mode": "out",
+"seed": 12,
+"sky": "#2F3B65",
+"ground": "#C4B8A1",
+"groundKind": "paved",
+"far": "#618B48",
+"farKind": "forest",
+"night": true,
+"cloudy": false,
+"pieces": [
+{
+"kind": "jet-airliner",
+"x": 0.67,
+"d": 0.12,
+"flip": false,
+"v": 818134
+},
+{
+"kind": "fuel-truck",
+"x": 0.051,
+"d": 0.24,
+"flip": false,
+"v": 822760
+},
+{
+"kind": "control-tower",
+"x": 0.33,
+"d": 0.04,
+"flip": false,
+"v": 219542
+}
+],
+"path": "asphalt",
+"pathShape": "band",
+"farTrees": [
+"big-tree",
+"pine-tree",
+"poplar-tree",
+"birch-tree",
+"cypress-tree",
+"big-tree"
+]
+}
+]
+}

@@ -1,0 +1,90 @@
+================================================================================
+DANH SÁCH CHỦ ĐỀ VIDEO NGẮN SỨC KHOẺ (bản lọc 2026-12-03)
+Tiêu chí giữ lại: có hiểm hoạ thật, có cú lật ngược điều ai cũng tưởng đúng, hoặc đẩy cơ thể tới giới hạn sống còn.
+Gay cấn nằm ở sự thật, không nằm ở phóng đại: mỗi con số, mỗi cơ chế phải đúng khoa học.
+Đã bỏ các chủ đề nhạt (bẻ khớp, ngáp lây, nấc cụt, nhăn ngón tay, đỏ mặt, plank, hát khi tắm...).
+Bản cũ 200 ý tưởng vẫn còn trong git (commit 1ebb78d) nếu cần lấy lại.
+Định dạng: Tiêu đề / câu móc | Sự thật khoa học cốt lõi
+================================================================================
+
+[I. TỬ THẦN NGAY TRONG NHÀ]
+1. Trộn nước Javel với tẩy bồn cầu | Phản ứng giải phóng khí Clo (Cl2), loại khí từng dùng làm vũ khí hoá học, gây bỏng rát đường thở.
+2. Trộn nước Javel với nước lau kính | Javel gặp Amoniac tạo khí Chloramine, tổn thương phế quản và phổi.
+3. Đốt bếp than tổ ong trong phòng kín | Khí CO gắn với Hemoglobin mạnh gấp 200-250 lần Oxy, nạn nhân lịm dần mà không hề biết.
+4. Ngủ trong ô tô nổ máy bật điều hoà, đóng kín cửa | Khí thải CO rò ngược vào cabin ở nơi không thoáng khí, ngộ độc trong giấc ngủ.
+5. Ăn cơm nguội để ngoài cả buổi rồi hâm lại | Độc tố Cereulide của vi khuẩn Bacillus cereus bền nhiệt, lò vi sóng không phá được, gây nôn mửa dữ dội.
+6. Để đồ ăn chín ngoài nhiệt độ phòng quá 2 tiếng | Vi khuẩn có thể nhân đôi mỗi 20 phút và sinh độc tố bền nhiệt.
+7. Ăn lá sắn, củ sắn chưa nấu kỹ | Glycoside cyanogenic chuyển thành Cyanide, chặn hô hấp tế bào.
+8. Trẻ nuốt phải pin cúc áo | Dòng điện của pin tạo chất kiềm ăn mòn ngay trong thực quản, tổn thương nặng chỉ sau khoảng 2 giờ.
+9. Dầu chiên đi chiên lại nhiều lần | Oxy hoá ở nhiệt cao tạo Acrolein và các gốc peroxide, liên quan đến đột biến tế bào và xơ vữa động mạch.
+10. Chảo chống dính trầy xước đun cạn quá 260 độ C | Khói polymer bay ra gây "sốt khói polymer" giống cúm.
+
+[II. THUỐC VÀ CHẤT: RANH GIỚI GIỮA CHỮA VÀ HẠI]
+11. Uống Paracetamol quá liều (trên 4g một ngày) | Cạn Glutathione ở gan, chất chuyển hoá độc NAPQI phá huỷ hàng loạt tế bào gan.
+12. Ăn bưởi khi đang uống thuốc mỡ máu Statin | Furanocoumarin trong bưởi ức chế enzyme gan CYP3A4, nồng độ thuốc trong máu tăng gấp nhiều lần.
+13. Uống rượu khi đang dùng kháng sinh Metronidazole | Phản ứng kiểu Disulfiram: đỏ bừng mặt, tim đập nhanh, nôn dữ dội.
+14. Uống nước tăng lực pha rượu | Caffeine che lấp cảm giác say, người uống tưởng mình còn tỉnh và uống tiếp tới ngộ độc cồn.
+15. Uống cồn nguyên chất 90 độ | Làm đông tụ protein niêm mạc, bỏng thực quản, ức chế trung khu hô hấp.
+16. Hút một điếu thuốc lá | Nicotine lên tới não trong khoảng 7-10 giây, kích Dopamine tức thì nhưng co mạch vành.
+17. Nhậu liền một tối | Gan ưu tiên xử lý rượu thành Acetaldehyde cực độc trước mọi việc khác.
+18. Xịt thuốc thông mũi quá 5 ngày | Nghẹt mũi dội ngược nặng hơn trước, phụ thuộc vào thuốc.
+19. Uống kháng sinh liều cao kéo dài | Quét sạch cả vi khuẩn có lợi trong ruột, mất vài tuần tới vài tháng mới hồi phục.
+
+[III. ÉP CƠ THỂ TỚI GIỚI HẠN]
+20. Thức trắng 24 giờ | Suy giảm nhận thức tương đương nồng độ cồn trong máu 0,10%, như người say.
+21. Thức trắng 72 giờ | Não cưỡng bức "vi giấc ngủ" vài giây, xuất hiện ảo giác.
+22. Uống 3-4 lít nước trong 1 giờ | Ngộ độc nước: Natri máu bị pha loãng, não phù.
+23. Nhịn ăn hoàn toàn 72 giờ | Glycogen cạn, cơ thể chuyển sang Ketosis sâu, hormone tăng trưởng tăng mạnh để giữ cơ.
+24. Giảm 3-4 kg mỗi tuần | Leptin sụt, Ghrelin tăng vọt, cơ thể hạ trao đổi chất để sinh tồn: ăn lại là tăng cân nhanh hơn.
+25. Ngồi liền 8 tiếng không đứng dậy | Máu chi dưới trì trệ, tăng nguy cơ huyết khối tĩnh mạch sâu.
+26. Nhịn tiểu quá lâu | Bàng quang căng quá mức, tăng nguy cơ nhiễm trùng tiết niệu ngược dòng.
+27. Rặn quá mạnh khi đi vệ sinh | Nghiệm pháp Valsalva làm máu về tim giảm đột ngột, có người ngất ngay trong nhà vệ sinh.
+28. Tắm nước lạnh ngay sau khi chạy bộ kiệt sức | Co mạch ngoại vi đột ngột dồn máu về trung tâm, tăng tải cho tim.
+29. Đeo tai nghe trên 85dB hằng ngày | Tế bào lông ở ốc tai tổn thương vĩnh viễn, không bao giờ mọc lại.
+30. Thở dồn dập khi hoảng loạn | Thải quá nhiều CO2, máu kiềm hoá, tê bì đầu ngón tay, choáng váng.
+31. Tụt đường huyết đột ngột | Não thiếu Glucose khẩn cấp, Adrenaline tràn ra: run tay, vã mồ hôi lạnh, tim đập thình thịch.
+32. Uống trà sữa mỗi ngày suốt 3 tháng | Tích mỡ nội tạng, đường gắn vào Collagen (AGEs) làm da lão hoá.
+33. Lướt TikTok liền 2 tiếng | Cơ chế phần thưởng ngẫu nhiên như máy đánh bạc, sức tập trung bị bào mòn.
+34. Stress kéo dài nhiều tháng | Cortisol cao liên tục làm teo vùng hồi hải mã, nơi lưu giữ trí nhớ.
+
+[IV. NHỮNG NGỘ NHẬN CÓ THỂ GIẾT NGƯỜI]
+35. Nặn mụn ở "tam giác tử thần" trên mặt | Tĩnh mạch vùng này nối về xoang hang ở đáy sọ, nhiễm trùng có thể đi ngược vào trong.
+36. Bị rắn cắn rồi dùng miệng hút nọc | Không hút được nọc, chỉ thêm tổn thương mô và đưa độc vào miệng người hút.
+37. Garo vết thương quá chặt, quá lâu | Mô phía dưới chết vì thiếu máu, có thể phải cắt cụt chi.
+38. Bôi kem đánh răng hoặc nước mắm lên vết bỏng | Giữ nhiệt lại dưới da và tăng nguy cơ nhiễm trùng.
+39. Dẫm phải đinh gỉ | Vi khuẩn uốn ván trong vết thương sâu sinh độc tố làm cơ co cứng liên tục, cứng hàm, ưỡn cong người.
+40. Bị ong đốt và sốc phản vệ | Histamin tràn khắp cơ thể: co thắt đường thở, tụt huyết áp, đe doạ tính mạng trong vài phút.
+41. "Trúng gió" méo miệng | Thực chất là liệt dây thần kinh số 7: dây thần kinh bị phù nề, chèn ép trong ống xương hẹp.
+42. Kẹt trong thang máy có hết oxy không? | Thang máy không kín khí; thứ nguy hiểm là cơn hoảng loạn làm thở dồn dập.
+43. Thang máy rơi, nhảy lên đúng lúc chạm đất có thoát không? | Không: tốc độ nhảy lên quá nhỏ so với tốc độ rơi.
+44. Cát lún: càng vùng vẫy càng chìm | Vùng vẫy phá cấu trúc hỗn hợp cát nước, người lún nhanh hơn; nằm ngửa từ từ mới thoát.
+
+[V. CƠ THỂ VÀ TRÁI TIM]
+45. Hội chứng "trái tim tan vỡ" có thật | Cú sốc cảm xúc làm Adrenaline quá tải, tâm thất trái phình tạm thời (Takotsubo).
+46. Bóng đè: tỉnh nhưng không cử động được | Não đã thức trong khi cơ thể vẫn bị khoá cơ của giấc mơ REM.
+47. Giật mình như rơi xuống vực khi vừa thiu thiu ngủ | Não hiểu nhầm cơ bắp thả lỏng là đang ngã, phát lệnh co cơ khẩn cấp.
+48. Người không bao giờ biết đau | Hội chứng CIPA: mất hệ thống báo động, gãy xương, bỏng nặng mà không hay biết.
+49. Cánh tay đã mất nhưng vẫn đau | Bản đồ cơ thể trong não vẫn còn nguyên dù phần chi đã không còn.
+
+[VI. SINH TỒN CỰC HẠN]
+50. Ra ngoài vũ trụ không mặc đồ bảo hộ | Không nổ tung: còn khoảng 10-15 giây tỉnh táo trước khi bất tỉnh.
+51. Uống nước biển khi lênh đênh giữa đại dương | Thận phải rút nước từ tế bào để thải muối: càng uống càng chết khát nhanh.
+52. Uống nước tiểu của chính mình giữa sa mạc | Nước tiểu đặc muối và chất thải, thận càng suy kiệt nhanh hơn.
+53. Hạ thân nhiệt dưới 32 độ C | Hiện tượng nghịch lý: người sắp chết cóng lại cởi bỏ quần áo.
+54. Sốc nhiệt khi vận động dưới trời 40 độ C | Thân nhiệt lõi vượt 40 độ, hệ điều nhiệt sụp đổ, cơ thể ngừng đổ mồ hôi.
+55. Thợ lặn ngoi lên quá nhanh | Nitơ trong máu sủi bọt như mở nắp chai nước ngọt, bít tắc mạch máu.
+56. Rơi xuống nước lạnh dưới 15 độ C | Phản xạ sốc lạnh: hớp hơi không tự chủ, huyết áp vọt, nguy cơ ngừng tim.
+57. Bước vào căn phòng đầy khí Nitơ | Không có cảm giác ngạt để báo động, bất tỉnh chỉ sau vài hơi thở.
+58. Leo lên độ cao trên 3.000m quá nhanh | Oxy trong máu tụt, nguy cơ phù phổi, phù não.
+59. Nhiễm phóng xạ liều cao | DNA bị bẻ gãy hàng loạt, hội chứng bức xạ cấp.
+60. Bị sét đánh mà vẫn sống | Vết "hoa sét" Lichtenberg hằn trên da do mạch máu nhỏ bị vỡ.
+61. Nhìn thẳng vào nhật thực không kính lọc | Ánh sáng hội tụ đốt cháy hoàng điểm, mù vĩnh viễn mà không thấy đau.
+62. Sống 6 tháng trên trạm vũ trụ | Mất khoảng 1% mật độ xương mỗi tháng, cơ chân teo đi.
+63. Trọng lực Trái Đất bỗng tăng gấp đôi | Tim không đủ sức bơm máu lên não, ngất sau vài giây.
+
+================================================================================
+HƯỚNG DẪN DỰNG VIDEO:
+1. Câu móc (0-3 giây): đặt người xem vào tình huống nguy hiểm hoặc lật ngược điều họ tin là đúng.
+2. Diễn biến (3-50 giây): cơ thể phản ứng thế nào theo từng mốc thời gian, mỗi mốc một cảnh, con số thật.
+3. Kết (50-60 giây): cách xử lý đúng, ngắn gọn, đúng khuyến cáo y khoa.
+================================================================================

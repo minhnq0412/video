@@ -1,0 +1,40 @@
+# --- Môi trường & mô hình (cài lại trên máy mới) ---
+.venv*/
+models/
+voices/
+music/
+studio/node_modules/
+__pycache__/
+.p0/
+.DS_Store
+
+# --- Media: không bao giờ đưa lên git ---
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.mov
+*.webm
+*.zip
+
+# --- Truyện / video / sách đã làm: máy mới làm lại từ đầu ---
+# Chỉ giữ danh sách đề tài, cấu hình và script dùng chung.
+books/*
+!books/ds_sach.txt
+clips/*
+!clips/ds_video.txt
+!clips/_run_batch.sh
+stories/*
+!stories/.gitkeep
+reads/*
+!reads/.gitkeep
+facts/*
+!facts/.gitkeep
+markets/*/stories/*
+!markets/*/stories/.gitkeep
+review/
+ref/
+
+# Bản nháp kịch bản của các truyện đã làm
+kich-ban-*.txt
+prompt-kich-ban-ai.txt

@@ -1,0 +1,73 @@
+# Global settings for the book-video pipeline. Per-book overrides: books/<slug>/book.toml
+
+[voice]
+# Your voice clip for cloning (3–8 s, clean, no music). Leave empty to use `preset`.
+ref_audio = ""            # e.g. "voices/me.wav"
+preset = "Hải Đăng"         # VieNeu preset, same narrator as stories (2026-12-04); books read expressively, not story-telling slow
+temperature = 0.7          # lower = steadier delivery across beats
+
+[pacing]
+lead_in = 0.4              # s of silence before the first word
+beat_gap = 0.22            # s between beats inside a section
+section_gap = 0.6          # s between sections
+tail = 1.2                 # s after the last word
+words_per_minute = 205     # Hải Đăng measured 203–210 in stories; re-check on the first book
+
+[llm]
+model = "claude-opus-5-5"
+min_minutes = 8            # the script writer picks a length in this range
+max_minutes = 10           # based on how much the book has to say
+
+[image]
+model_path = "models/z-image-turbo-mflux-q8"
+width = 768
+height = 576
+steps = 4
+# ── LOCKED HOUSE STYLE — applies to every book, never override per book ──────────────
+style = """Whiteboard animation doodle illustration, clean black ink line art on a plain white background, \
+mostly black and white with only small flat color accents, simple light grey ground shadow, \
+uncluttered composition with plenty of white space. No realistic proportions, no shading, no detailed clothing textures. \
+Animals are simple line doodles. Absolutely no text, no letters, no numbers, no watermark."""
+person_style = """Human character style: simple whiteboard stick figure with a round white head, \
+dot eyes, narrow white outlined torso, thin black line arms and legs, and small black oval shoes."""
+# THE NARRATOR = the channel's storyteller/host. Locked design, identical in every video.
+# Image prompts just say "the narrator"; this description is attached automatically.
+# Story characters (prince, fox, king…) are designed per story by the script, in the same house style.
+narrator = """the narrator is a tall whiteboard stick figure man: a big round white head with black outline, \
+large round black glasses, three short spiky hair tufts on top, small dot eyes and a small simple smile, \
+a narrow white rectangular shirt torso outlined in black (as narrow as the head), a bright blue necktie, \
+arms and legs drawn as single thin straight black lines even when sitting or lying down, \
+small black round mitten hands, small black oval shoes"""
+# Same identity as a child (for flashbacks: "the narrator as a small child").
+narrator_child = """the narrator as a small child is a short whiteboard stick figure boy: a big round white head with \
+black outline, large round black glasses, three short spiky hair tufts on top, small dot eyes, \
+a short narrow white shirt torso outlined in black with no tie, arms and legs drawn as single thin straight black lines, \
+small black oval shoes. Only this one child appears, no adult version of him"""
+
+# Wide framing (people drawn smaller, more scene around them). Opt-in PER BOOK via book.toml:
+#   [image]
+#   framing = "wide"
+# New books get it automatically. Books without it keep their exact old prompts → no redraw.
+composition_wide = """Composition: wide shot seen from a distance. People are small figures in the frame, \
+each at most about 40% of the frame height, fully visible from head to feet, \
+with plenty of the scene and empty white space around them."""
+
+[render]
+concurrency = 4            # per format; TikTok + YouTube render in parallel
+
+[music]
+enabled = true             # books keep background music (2026-12-04); stories & clips stay silent
+# Library tracks are loudness-normalised to `target_lufs` on upload, so these volumes mean the same for
+# every track (voice ≈ -15 LUFS). Body chapters stay low so music never fights the narration.
+target_lufs = -14
+speech_volume = 0.08        # body chapters while speaking   ≈ 22 dB under the voice
+intro_outro_volume = 0.13   # first & last chapter           ≈ 18 dB under — a touch more presence
+gap_volume = 0.22           # longer pauses / chapter breaks ≈ 13 dB under
+crossfade = 3.0             # seconds; track changes happen at chapter starts
+
+[shorts]
+# YouTube Shorts cut from each video: the intro + body chapters (never the outro), on chapter /
+# sentence boundaries, each followed by a 2.6 s "watch the full story on the channel" card.
+count = 3                  # Shorts per book
+max_seconds = 60           # including the end card
+min_seconds = 15
